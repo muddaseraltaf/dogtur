@@ -1,9 +1,13 @@
 ---
-// Homepage: Organization + WebSite JSON-LD; topic cards; popular guides,
-// senior-dog hub and latest updates (all built from published articles).
+// Homepage: hero with breed shortcuts, tools, most-read guides (image cards),
+// recommended products, topics, senior hub and latest updates.
+// Organization + WebSite JSON-LD.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { SECTIONS } from '../data/sections';
+import { TOOLS } from '../data/tools';
+import { RECOMMENDED } from '../data/recommended';
+import ProductCard from '../components/ProductCard.astro';
 
 const SITE = 'https://dogtur.com';
 const jsonLd = [
@@ -30,6 +34,8 @@ const published = await getCollection('articles', ({ data }) => data.status === 
 const bySlug = new Map(published.map((a) => [a.data.slug, a]));
 const pick = (slugs: string[]) =>
   slugs.map((s) => bySlug.get(s)).filter((a): a is NonNullable<typeof a> => Boolean(a));
+type Entry = (typeof published)[number];
+const href = (a: Entry) => `/${a.data.sectionSlug}/${a.data.slug}/`;
 
 // Guides Google already sends the most searchers to (Search Console, Nov 2026).
 const popular = pick([
@@ -37,15 +43,24 @@ const popular = pick([
   'best-high-fiber-dog-food',
   'dog-proof-trash-cans',
   'best-waterproof-dog-collars',
+  'best-joint-supplements-senior-dogs',
   'best-dog-food-for-yorkies',
-  'best-dog-food-for-maltese',
-  'best-dog-foods-for-american-bully',
-  'best-dog-food-for-boston-terrier',
-  'best-dog-food-for-french-bulldogs',
-  'best-dog-food-for-chihuahua',
-  'best-dog-food-for-rottweilers',
-  'best-dog-food-for-corgis',
 ]);
+
+// Food-by-breed shortcuts (label = how people search).
+const breeds: [string, string][] = [
+  ['Yorkie', 'best-dog-food-for-yorkies'],
+  ['Maltese', 'best-dog-food-for-maltese'],
+  ['Chihuahua', 'best-dog-food-for-chihuahua'],
+  ['French Bulldog', 'best-dog-food-for-french-bulldogs'],
+  ['Boston Terrier', 'best-dog-food-for-boston-terrier'],
+  ['Corgi', 'best-dog-food-for-corgis'],
+  ['American Bully', 'best-dog-foods-for-american-bully'],
+  ['Rottweiler', 'best-dog-food-for-rottweilers'],
+];
+const breedLinks = breeds
+  .map(([label, slug]) => ({ label, a: bySlug.get(slug) }))
+  .filter((b): b is { label: string; a: Entry } => Boolean(b.a));
 
 const senior = pick([
   'what-age-is-a-senior-dog',
@@ -54,14 +69,14 @@ const senior = pick([
   'senior-dog-mobility-guide',
   'how-to-tell-senior-dog-in-pain',
   'dog-dementia-signs-canine-cognitive-dysfunction',
-  'senior-dog-behavior-changes-guide',
-  'essential-products-senior-dogs',
 ]);
 
-const dateOf = (a: (typeof published)[number]) =>
-  (a.data.updated ?? a.data.published ?? new Date(0)).getTime();
+const dateOf = (a: Entry) => (a.data.updated ?? a.data.published ?? new Date(0)).getTime();
 const latest = [...published].sort((a, b) => dateOf(b) - dateOf(a)).slice(0, 6);
-const href = (a: (typeof published)[number]) => `/${a.data.sectionSlug}/${a.data.slug}/`;
+const fmt = (a: Entry) =>
+  new Date(dateOf(a)).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const shortTitle = (t: string) => t.split(/:| \(| \| /)[0];
+const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
 ---
 <BaseLayout
   title="Dogtur — Dog Care Guides, Food by Breed & Honest Gear Reviews"
@@ -69,60 +84,117 @@ const href = (a: (typeof published)[number]) => `/${a.data.sectionSlug}/${a.data
   canonical={SITE + '/'}
   jsonLd={jsonLd}
 >
-  <section class="hero">
-    <div class="wrap">
-      <h1>Honest, research-based dog care.</h1>
-      <p class="lede">
-        What to feed your breed, which gear is worth the money, and what a
-        change in your dog might mean. Every guide shows its sources, and we
-        never pretend to have tested what we haven't.
-      </p>
+  <section class="home-hero">
+    <div class="wrap-wide home-hero-grid">
+      <div>
+        <h1>Honest, research-based dog care.</h1>
+        <p class="lede">
+          What to feed your breed, which gear is worth the money, and what a
+          change in your dog might mean. Every guide shows its sources, and we
+          never pretend to have tested what we haven’t.
+        </p>
+        <p class="home-breeds-label sans">Find the right food for your breed</p>
+        <ul class="chips" aria-label="Dog food guides by breed">
+          {breedLinks.map((b) => <li><a class="chip" href={href(b.a)}>{b.label}</a></li>)}
+          <li><a class="chip chip-more" href="/senior-dog-nutrition/">All food guides →</a></li>
+        </ul>
+      </div>
+      <img class="home-hero-img" src="/images/best-dog-food-senior-dogs.jpg" alt="A dog eating from its bowl while its owner pets it" width="520" height="390" />
     </div>
   </section>
 
-  <div class="wrap">
-    <h2>Popular guides</h2>
-    <ul class="article-list">
-      {popular.map((a) => (
-        <li><a href={href(a)}>{a.data.title}</a></li>
-      ))}
+  <div class="trust-bar">
+    <ul class="wrap-wide">
+      <li><strong>Sources on every guide</strong> AKC, VCA, Merck, peer-reviewed studies</li>
+      <li><strong>No fake testing</strong> We say exactly how each pick was chosen</li>
+      <li><strong>Free calculators</strong> Built on published veterinary formulas</li>
     </ul>
+  </div>
 
-    <aside class="recommended-cta" aria-label="Free dog calorie calculator">
-      <div>
-        <strong class="sans">Free dog calculators</strong>
-        <p>How much to feed (<a href="/tools/dog-calorie-calculator/">calorie calculator</a>), how old your dog is in human years (<a href="/tools/dog-age-calculator/">age calculator</a>), how long a ramp should be (<a href="/tools/dog-ramp-calculator/">ramp calculator</a>), and how dangerous the chocolate your dog just ate is (<a href="/tools/dog-chocolate-toxicity-calculator/">chocolate toxicity calculator</a>).</p>
+  <div class="wrap-wide">
+    <section class="home-block">
+      <div class="home-block-head">
+        <h2>Free dog tools</h2>
+        <a class="see-all sans" href="/tools/">All tools →</a>
       </div>
-      <a class="cta-link sans" href="/tools/">See all tools →</a>
-    </aside>
+      <div class="tool-grid">
+        {TOOLS.map((t) => (
+          <a class="tool-card" href={t.href}>
+            <span class="tool-icon" aria-hidden="true">{t.icon}</span>
+            <h3>{t.name}</h3>
+            <p>{t.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </section>
 
-    <h2>Explore by topic</h2>
-    <div class="section-grid">
-      {SECTIONS.map((s) => (
-        <a class="section-card" href={`/${s.slug}/`}>
-          <h3>{s.name}</h3>
-          <p>{s.blurb}</p>
-        </a>
-      ))}
+    <section class="home-block">
+      <h2>Most-read guides</h2>
+      <div class="guide-grid">
+        {popular.map((a) => (
+          <a class="guide-card" href={href(a)}>
+            {a.data.hero ? (
+              <img src={a.data.hero} alt="" loading="lazy" width="400" height="225" />
+            ) : (
+              <span class="guide-card-ph" aria-hidden="true">🐾</span>
+            )}
+            <span class="guide-card-body">
+              <span class="guide-card-section sans">{a.data.sectionName}</span>
+              <span class="guide-card-title">{shortTitle(a.data.title)}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {topProducts.length > 0 && (
+      <section class="home-block">
+        <div class="home-block-head">
+          <h2>Our most recommended products</h2>
+          <a class="see-all sans" href="/recommended-products/">See the full list →</a>
+        </div>
+        <p class="home-note">The top pick from each buying guide. Amazon links are affiliate links; they never decide what we recommend.</p>
+        <div class="product-grid">
+          {topProducts.map((p) => <ProductCard product={p} />)}
+        </div>
+      </section>
+    )}
+
+    <section class="home-block">
+      <h2>Explore by topic</h2>
+      <div class="section-grid">
+        {SECTIONS.map((s) => (
+          <a class="section-card" href={`/${s.slug}/`}>
+            <h3>{s.name}</h3>
+            <p>{s.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <div class="home-split">
+      <section class="home-block senior-block">
+        <h2>Caring for an older dog</h2>
+        <p>
+          Senior dogs are where Dogtur started, and still our deepest coverage:
+          when “old” begins, what changes, and how to keep an aging dog comfortable.
+        </p>
+        <ul class="article-list">
+          {senior.map((a) => <li><a href={href(a)}>{a.data.title}</a></li>)}
+        </ul>
+      </section>
+
+      <section class="home-block">
+        <h2>Recently updated</h2>
+        <ul class="latest-list">
+          {latest.map((a) => (
+            <li>
+              <a href={href(a)}>{shortTitle(a.data.title)}</a>
+              <time class="sans" datetime={new Date(dateOf(a)).toISOString().slice(0, 10)}>{fmt(a)}</time>
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
-
-    <h2>Caring for an older dog</h2>
-    <p>
-      Senior dogs are where Dogtur started, and still our deepest coverage:
-      when "old" begins, what changes, and how to keep an aging dog
-      comfortable.
-    </p>
-    <ul class="article-list">
-      {senior.map((a) => (
-        <li><a href={href(a)}>{a.data.title}</a></li>
-      ))}
-    </ul>
-
-    <h2>Recently updated</h2>
-    <ul class="article-list">
-      {latest.map((a) => (
-        <li><a href={href(a)}>{a.data.title}</a></li>
-      ))}
-    </ul>
   </div>
 </BaseLayout>

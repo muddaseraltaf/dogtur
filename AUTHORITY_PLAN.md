@@ -5,9 +5,10 @@ Started 12 Nov 2026. Continuous project.
 **Every session:** (1) read "NEXT UP" below, (2) do it, (3) tick it in the Roadmap, (4) add one dated line to the Log, (5) move NEXT UP to the next open item. When Muddaser asks "what's next?", answer from NEXT UP + Roadmap.
 
 ## NEXT UP (updated 26 Nov 2026)
-1. **Indexing, first thing on 27 Nov** (shared quota, ~8 a day): Maltese, Boston, American Bully, French Bulldog, calorie calculator, then the 26 Nov pages: chocolate calculator, puppy shampoo, age calculator (Lap Day), less-poop, joint supplements. 28 Nov: Day 2 list. 29 Nov: Day 3 list + Corgi + beef liver.
+1. **Indexing, first thing on 29 Nov** (quota is shared and runs out after ~3 when other sites go first; send as early as possible): chocolate calculator, puppy shampoo, age calculator (Lap Day), less-poop, joint supplements, then French Bulldog + calorie calculator (both already on Google, refresh only), then Day 2 list, Corgi, beef liver. Every buying guide changed on 27 Nov (Top picks box), so refreshes help but new pages come first.
 2. **29 Nov Search Console check** (Week 2): age calculator CTR after new title (was 1,044 impressions, 8 clicks site-wide), joint (19.8) and less-poop positions, which requested pages got indexed.
-3. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
+3. Affiliate rule (27 Nov): every product name in a table, "worth considering" list and Top picks box links to Amazon; new buying guides get `picks:` frontmatter; `npm run audit` fails on any Amazon link without the tag or rel="sponsored".
+4. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
 Search Console: m321 Chrome, property **URL-prefix `https://dogtur.com/`** (the `sc-domain:` property is NOT verified).
 
 ## Snapshot 12 Nov 2026 (Search Console)
@@ -55,7 +56,7 @@ Only page with real clicks: `/senior-dog-nutrition/best-dog-food-for-less-poop/`
 ## Muddaser must click (open items)
 1. Author name yes/no ("Written by Muddaser Altaf" + true bio + photo).
 2. Real-dog photos into `photos-inbox/`.
-3. Amazon SiteStripe short links (amzn.to) for these products, then a session wires the buttons in:
+3. Amazon SiteStripe short links (amzn.to) for these products. Since 27 Nov every product already links to Amazon with our tag (dogtur0f-20): known ASINs as tagged /dp/ links, the rest as tagged Amazon *search* links. SiteStripe links are still better (exact product + image for the Top picks box): swap them in when you have them:
    - French Bulldog post: Royal Canin French Bulldog Adult https://www.amazon.com/dp/B00OV5KLEA · Royal Canin French Bulldog Puppy https://www.amazon.com/dp/B0CL1BGTJP · Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice https://www.amazon.com/dp/B01EY9KPZM · Hill's Science Diet Adult Sensitive Stomach & Skin https://www.amazon.com/dp/B003MW7790
    - Chihuahua post: Royal Canin Chihuahua Adult https://www.amazon.com/dp/B00IK5SPHM · Royal Canin Chihuahua Puppy https://www.amazon.com/dp/B0074JN35Y
    - Umbrella post: PETLESO https://www.amazon.com/dp/B0G8JRFG4P · ENJOYING https://www.amazon.com/dp/B07RGWD7XM · NAMSAN https://www.amazon.com/dp/B0H28Y7D8Z · LOVEPET https://www.amazon.com/dp/B07W116BLK
@@ -127,7 +128,7 @@ Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 
 ### Month 1
 **Week 1 (21–27 Nov)**
 - [x] Indexing Day 1: homepage, high-fiber (21 Nov; quota then ran out)
-- [ ] Indexing: rest of Day 1 (8), Day 2 (10), Day 3 (5). 26 Nov: trash cans, collars, Yorkies sent; quota hit at Maltese
+- [ ] Indexing: rest of Day 1 (8), Day 2 (10), Day 3 (5). 26 Nov: trash cans, collars, Yorkies sent; quota hit at Maltese. 28 Nov: Maltese (was not on Google), Boston, American Bully (was not on Google) sent; quota hit at French Bulldog
 - [x] New post: how to cook beef liver for dogs; 301 repointed (21 Nov)
 - [x] New post: best dog food for Corgis; 301 repointed (21 Nov)
 - [x] Section pages: drop leftover "aging dogs" wording (21 Nov)
@@ -202,3 +203,5 @@ Note: Muddaser also owns puppysizecalculator.com; cross-link, don't duplicate th
 - 21 Nov 2026: indexing sent for homepage + high-fiber, then "Quota Exceeded" (shared quota). Wrote the 3-month Roadmap + NEXT UP. Fixed section-page description wording.
 - 21 Nov 2026 (later): published Corgi food + beef liver posts (old WP URLs now 301 to them; Search Console showed little demand for either, kept as breed-cluster start + common owner question). Built `npm run audit` internal-link checker; fixed 10 under-linked pages (trash cans had 0 contextual links in). 53 pages, 0 broken links.
 - 26 Nov 2026: Search Console week-on-week: impressions 2,973 (was 1,199), clicks flat at 8 = CTR problem. Age calculator 1,044 impressions at pos 9.9; joint 458 at 19.8; trash cans now 34. Indexing sent: trash cans, collars, Yorkies (quota at Maltese). Shipped (d9064e7): chocolate toxicity calculator (tool #4), Lap Day + lifespan + new title on age calculator, best puppy shampoo post (4 links in), less-poop and joint upgrades, llms.txt + homepage. Audit 0 below 3. Tools now 4.
+- 27 Nov 2026: Muddaser asked for clickable Amazon products + WordPress-style comparison tables. Shipped: every product name in tables/lists links to Amazon (157 links; 02696f5), bare amazon.com links now tagged (they earned nothing before), "Top picks" box on 22 buying guides + tables stack as cards on phones (a4ff8f7). Audit now checks Amazon tag + rel=sponsored. Fixed false "we run no affiliate programs" line.
+- 28 Nov 2026: indexing sent for Maltese, Boston, American Bully; Quota Exceeded at French Bulldog and calorie calculator (both already on Google).
