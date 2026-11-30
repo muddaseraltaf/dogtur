@@ -15,8 +15,10 @@ publishQueue: null
 originalElement: "A practical session menu (scent, lick, social, rest) written for stiff joints and short attention. Hands-on timing with senior dogs is not done yet."
 entities: ["scent games", "lick work", "short training", "rest", "cognitive change limits"]
 description: "Senior dog enrichment ideas: indoor scent games, lick work and short training for old dogs, plus when a behavior change needs a vet."
-minutes: 13
+minutes: 16
 updated: 2026-11-30
+hero: "/images/senior-dog-mental-stimulation-enrichment.jpg"
+heroAlt: "An older dog sniffing kibble scattered on a kitchen mat during a short indoor game"
 ---
 
 <aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
@@ -52,9 +54,9 @@ You do not need all of these. Pick two that fit the dog in front of you and repe
 
 ### Floor feeding, not a food bowl marathon
 
-6. **Scatter a portion of dinner** on a clean floor or a snuffle mat so the meal takes longer. A mat we opened, the PAW5 Wooly, is described in the [puzzle toy guide](/senior-dog-behavior/best-puzzle-toys-senior-dogs/). That listing was out of stock when we checked; a <a class="amazon-link" href="https://www.amazon.com/s?k=snuffle+mat+for+dogs+non-slip&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">tagged snuffle-mat search</a> is the fallback.
+6. **Scatter a portion of dinner** on a clean floor or a snuffle mat so the meal takes longer. The mat we could buy, a 26 by 16.5 inch Vivifying felt mat, is written up in [best puzzle toys for senior dogs](/senior-dog-behavior/best-puzzle-toys-senior-dogs/). The listing says it is not for large dogs who shred felt. <a class="amazon-link" href="https://www.amazon.com/dp/B0B77K8PZK?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Vivifying snuffle mat</a>.
 7. **Stuffed rubber toy.** A <a class="amazon-link" href="https://www.amazon.com/dp/B0002AR0I8?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">KONG Classic in the size that matches the dog</a>, stuffed with a spoon of the regular wet food and frozen, gives licking work during a rest. Take it away when it is empty.
-8. **Lick mat, stuck down.** <a class="amazon-link" href="https://www.amazon.com/s?k=silicone+lick+mat+for+dogs&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Search silicone lick mats</a> and choose one you can wash. Spread a thin layer. Do not use xylitol peanut butter. Many "human" nut butters now contain xylitol; read the jar.
+8. **Lick mat, on a tray.** The <a class="amazon-link" href="https://www.amazon.com/dp/B086TZSK7R?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">LickiMat Classic Soother</a> we opened is about 7.9 inches of rubber. The maker says it is not a chew toy. Spread a thin layer of the dog's own food. Do not use xylitol peanut butter. Many "human" nut butters now contain xylitol; read the jar.
 9. **Hand feeding one meal** while you practice a single cue ("touch" or "watch"). The food was going to be eaten anyway.
 10. **Slow feeder for the gulpers.** If the issue is speed rather than boredom, a slow bowl is a different tool. Our planned note is the same as the essentials pillar: slow feeding is about comfort and less gulping, not weight loss by itself.
 
@@ -102,6 +104,89 @@ Food used in games is still food. Liver, in particular, is easy to overdo. If yo
 | 6–8 | Stop, water, bed | Breathing back to normal |
 
 If that is the whole afternoon's "exercise," and the dog also got a short sniff walk it could finish, that can be an appropriate day. Longer outings, and when to bring a stroller, are in [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/).
+
+## How to choose the game for the dog you have
+
+The list above is a menu, not a quota. Match the game to the body.
+
+| The dog in front of you | Games that fit | Games to retire |
+|---|---|---|
+| Stiff getting up, still happy to sniff | Scatter, towel roll, lick mat while lying down, window sniff | Which-cup if the dog has to stand and bat hard, ball chase |
+| Missing teeth or sore gums | Lick mat, frozen dots of the regular wet food, hand feeding | Hard biscuits, plush the dog has to "kill" |
+| Gulps and then asks for more | Part of the meal in the snuffle mat or a stuffed KONG | A second dinner of treats on top of a finished bowl |
+| New night pacing or getting stuck in corners | A very easy afternoon scent game, then a quiet evening | A hard new puzzle at 9 p.m. See [dementia signs](/senior-dog-behavior/dog-dementia-signs-canine-cognitive-dysfunction/) |
+| Guards food or toys | Nothing new until a force-free trainer has seen it | Any stuffed toy left on the floor |
+| Will not tolerate booties or a slick kitchen | Games on a rug. Traction is [non-slip flooring](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/) | Asking the dog to spin on tile |
+
+If you only buy two objects, buy the mat or the lick mat, and use the dog's own food. The product comparison, including who should skip each one, is the [puzzle toy guide](/senior-dog-behavior/best-puzzle-toys-senior-dogs/). This page is the routine around those objects.
+
+## A worked example: a 15-minute kitchen session
+
+This is one pattern, not a prescription. Throw it out if your vet has limited activity after surgery or a heart diagnosis.
+
+1. **Minute 0.** Dog on a rubber mat or a runner. You sit. If standing up is the hard part, bring the mat to the dog instead of calling the dog across the room.
+2. **Minutes 1–4.** Ten pieces of the regular kibble on the Vivifying mat, three of them in plain sight. You stay there. The session ends if the dog mouths the felt.
+3. **Minutes 4–7.** Three reps of a cue the dog already knows, paid with the same kibble. For a dog who cannot hold a sit, the cue is "chin on the pillow" or "look at me."
+4. **Minutes 7–10.** Lick mat with a teaspoon of the usual wet food, or stop if the dog is already done. The LickiMat page says to supervise and not to leave a chewer with the classic rubber.
+5. **Minutes 10–15.** Water, then the bed. You are done. Do not add a ball because the dog still looks willing. Willingness is not the same as joints that will feel fine tonight.
+
+Count those kibbles as part of dinner if you held them back from the bowl. If they were extra, they belong in the [calorie calculator](/tools/dog-calorie-calculator/) total. Soft pieces, if you need them, are in [soft treats for senior dogs](/senior-dog-nutrition/best-soft-treats-senior-dogs/).
+
+## What "mental stimulation" is not
+
+It is not a promise that 15 minutes of sniffing replaces a walk. The manufacturer text on some puzzle listings says mental work equals a certain number of minutes of exercise. Those pages do not cite a study, and we are not repeating the arithmetic. Sniffing is real work. It is still not the same as moving stiff legs through a gentle range. Walks, and when to stop them, are in [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/).
+
+It is not a treatment for canine cognitive dysfunction, anxiety, or arthritis. A calm, predictable game can sit inside a day that also includes a veterinary plan. It does not replace the plan. **Do not give ibuprofen, acetaminophen, or aspirin** because a dog seems bored or sore. The same warning is in the [joint supplement guide](/senior-dog-mobility/best-joint-supplements-senior-dogs/).
+
+It is not a reason to add a new calorie source every afternoon. Liver, in particular, is easy to overdo. If you cook it, use [how to cook beef liver for dogs](/senior-dog-nutrition/how-to-cook-beef-liver-for-dogs/) and keep the portion small.
+
+## Troubleshooting the session
+
+| What happens | Likely reason | Change |
+|---|---|---|
+| The dog will not sniff the mat | Food is buried too deep, or the nose is stuffed, or the mat smells like detergent | Three pieces on top. Skip scented detergent. If appetite for meals is also gone, call the vet |
+| The dog eats the mat | Felt is not a toy for that mouth | Switch to the lick mat or a size-correct KONG. Throw the mat away if it is torn |
+| Barking at the cups | The game is too hard | Lift the right cup yourself for a week |
+| Slipping when the dog turns | The floor, not the dog's attitude | Rug first. [Non-slip flooring](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/) |
+| Panting that does not settle | Too long, too warm, or pain | End the day. Mention it to the clinic if it is new |
+| The dog is worse at night after evening games | Stimulation late in the day | Move games to late morning. Night pacing still needs a medical look |
+| You are bored and the dog is not | That is fine | Repeat the same easy game. Novelty is for you. Success is for the dog |
+
+## A week that does not require new gear
+
+Monday: scatter part of breakfast. Tuesday: three known cues, paid. Wednesday: towel roll. Thursday: window sniff and a rest. Friday: lick mat with the usual wet food. Saturday: the short sniff walk from the exercise guide, plus nothing else if the dog is tired. Sunday: hand-feed one meal and skip the project.
+
+If that week is calm, you have the routine. A purchase is optional. If the week falls apart because the dog cannot get up, will not eat, or seems lost, stop the menu and use the [health guide](/senior-dog-health/senior-dog-health-guide/).
+
+## How a household of two dogs changes the game
+
+Feed the games separately if one dog is older, smaller, or a gulper. A snuffle mat on the floor is a race the younger dog wins, and a resource-guarding incident waiting to happen if either dog cares about food. Put the senior in a quiet room with the lick mat. Put the other dog's meal in another room. Do not "let them work it out" over a stuffed toy.
+
+A new puppy in the house is not an enrichment plan for the senior. The collision is its own article, [introducing a puppy to a senior dog](/senior-dog-behavior/introducing-new-puppy-to-senior-dog/), once you are actually doing that. Until then, protect the old dog's rest. Rest is one of the twenty ideas on purpose.
+
+Guests who want to "play with the old dog" should be given the three-rep cue, not a wrestle. If the dog leaves the room, that is the dog ending the session. Believe it.
+
+## What to write down for the vet
+
+If you are using games because something changed, take notes instead of buying a third toy.
+
+- When the change started, and whether it is worse at night.
+- Whether the dog still eats the regular meal, or only the game food.
+- Whether standing up, stairs, or the car got harder in the same month.
+- What you already tried: shorter walks, a mat, a lick session, and what happened.
+
+That note is more useful than a product review. The behavior map is the [senior dog behavior guide](/senior-dog-behavior/senior-dog-behavior-changes-guide/). The age label, if you are arguing about whether the dog is "old enough" for these limits, is [what age is a senior dog](/senior-dog-health/what-age-is-a-senior-dog/) and the [dog age calculator](/tools/dog-age-calculator/).
+
+## Scent games that use no extra food
+
+If the calorie budget is already spent, the game can be smell without a new calorie.
+
+- Take the dog to the door and let them read the air for two minutes. You do not have to walk the block.
+- Hide a toy the dog already owns, not a new one, one room away, and help the dog find it the first times.
+- Hand over a clean cardboard box with nothing in it but the dog's own toy. No tape, no staples. Recycle it when the session ends.
+- Sit on the floor and let the dog sniff your hands. Some seniors want the person more than the puzzle.
+
+These are still enrichment. They are also the right choice on a day the dog already ate the treat allowance. The [nutrition guide](/senior-dog-nutrition/senior-dog-nutrition-guide/) is where the day's food is decided. This page should not quietly add a second dinner.
 
 ## Frequently asked questions
 

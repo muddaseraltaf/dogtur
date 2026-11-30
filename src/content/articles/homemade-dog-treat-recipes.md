@@ -15,8 +15,10 @@ publishQueue: null
 originalElement: "Plain recipes with explicit toxic-food exclusions and a 10% treat-budget reminder. Not kitchen-tested by Dogtur; not a homemade diet."
 entities: ["pumpkin oat treats", "banana oat treats", "xylitol", "onion and garlic", "10% treat rule", "silicone molds", "dehydrator"]
 description: "Homemade dog treats: pumpkin and banana recipes, the bake tools worth having, and the ingredients (xylitol, onion, garlic, excess liver) to leave out."
-minutes: 13
+minutes: 16
 updated: 2026-11-30
+hero: "/images/homemade-dog-treat-recipes.jpg"
+heroAlt: "Small pumpkin oat dog treats cooling on a parchment-lined baking sheet"
 ---
 
 <aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
@@ -99,7 +101,7 @@ For sore mouths and hot days, skip the oven.
 2. Spoon dots onto parchment or into a silicone mold.
 3. Freeze until solid. Pop them into a freezer bag.
 
-They melt. Use them in the kitchen, not in a pocket on a long walk. A <a class="amazon-link" href="https://www.amazon.com/s?k=dog+treat+pouch&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">treat pouch</a> is for the dry biscuits.
+They melt. Use them in the kitchen, not in a pocket on a long walk. A treat pouch is the right idea for dry biscuits. The Outward Hound totes we opened (including B0081XINMA and B0081XINDE) had no offer, so we are not linking a pouch. A small tin you already own works until a listing is actually for sale.
 
 ## What we are not giving you: a liver recipe
 
@@ -111,16 +113,38 @@ Dried liver is the easiest to overfeed, because the water is gone and the vitami
 
 We did not lock a single mold or dehydrator ASIN. Models change, and a search is more honest than a dead product page. Every link below is a tagged Amazon search.
 
-| Tool | When it is worth it | Search |
+| Tool | When it is worth it | The page we opened |
 |---|---|---|
-| Silicone treat mold or a mini muffin tray you already own | You want even training-size pieces | <a class="amazon-link" href="https://www.amazon.com/s?k=silicone+dog+treat+mold&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">silicone dog treat molds</a> |
-| Half sheet pan and parchment | The actual bake surface. Parchment saves scrubbing | <a class="amazon-link" href="https://www.amazon.com/s?k=half+sheet+pan+parchment+paper&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">sheet pan and parchment</a> |
-| Airtight jar or freezer bags | Keeps baked treats from going soft in humid weather | <a class="amazon-link" href="https://www.amazon.com/s?k=airtight+glass+jar&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">airtight jars</a> |
-| Treat pouch | Walks. Not for frozen dots | <a class="amazon-link" href="https://www.amazon.com/s?k=dog+treat+pouch&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">treat pouches</a> |
-| Dehydrator | Only after the food is cooked, for liver or meat you already know how to handle | <a class="amazon-link" href="https://www.amazon.com/s?k=food+dehydrator&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">food dehydrators</a> |
+| Silicone paw-and-bone mold | You want even small pieces. A teaspoon on parchment also works | <a class="amazon-link" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">POPBLOSSOM paw and bone mold</a> |
+| Half sheet pan | The pan that keeps a floppy mold from spilling | <a class="amazon-link" href="https://www.amazon.com/dp/B0FCZR6B5Z?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Nordic Ware half sheet</a> |
+| Airtight container you already own | Fridge or freezer storage | No new product. Any clean jar with a lid |
+| Dehydrator | Only after the food is cooked | <a class="amazon-link" href="https://www.amazon.com/dp/B09GFVL7QX?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Cosori 5-tray dehydrator</a> |
+
+### POPBLOSSOM paw and bone mold
+
+ASIN B07GRGD52Q was in stock when we opened it, with a small remaining quantity. It is a two-piece silicone set, paw and bone, listed as BPA-free and as oven, freezer, microwave, and dishwasher safe, with a stated temperature range from about −40 °F to 446 °F. The page showed about 4.6 stars from roughly 1,900 ratings. Reviewers like how treats release and also call the silicone thin, so set the mold on a sheet pan before you fill it. A different 28-cavity mold (TYH, B07FS7185V) was the right category and **unavailable**. A Messy Mutts tray (B0FQCLRFDZ) had no featured offer. This is the one that had a cart.
 
 <div class="product-cta">
-  <p><a class="affiliate-btn" href="https://www.amazon.com/s?k=silicone+dog+treat+mold&tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
+  <a class="product-cta-img" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B07GRGD52Q.01._SCLZZZZZZZ_SX300_.jpg" alt="Silicone paw and bone dog treat mold" width="120" height="120" loading="lazy" /></a>
+  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
+</div>
+
+### Nordic Ware half sheet
+
+ASIN B0FCZR6B5Z was in stock. The listing describes one uncoated aluminum half sheet, exterior about 17.9 by 12.9 by 1 inch, interior about 17.1 by 12.1 inches, with a galvanized steel rim. It showed about 4.7 stars from roughly 311 ratings. The page says hand wash, and that a dishwasher can discolor the metal. A sentence in the description also says the set includes two pans; the title says one. Read the option you add to the cart. Use parchment. The pan is for carrying the mold and for baking, not a dog bowl.
+
+<div class="product-cta">
+  <a class="product-cta-img" href="https://www.amazon.com/dp/B0FCZR6B5Z?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0FCZR6B5Z.01._SCLZZZZZZZ_SX300_.jpg" alt="Nordic Ware aluminum half sheet pan" width="120" height="120" loading="lazy" /></a>
+  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B0FCZR6B5Z?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
+</div>
+
+### Cosori dehydrator
+
+ASIN B09GFVL7QX was in stock. The listing describes five BPA-free trays, a temperature range of about 95–165 °F, a timer up to 48 hours, and about 350 watts. The title mentions dog treats. That does not make drying raw meat safe. Cook first, then dry, and remember dried food is more calories per gram. The page showed about 4.6 stars from roughly 9,582 ratings. You do not need this machine for the pumpkin or banana recipes.
+
+<div class="product-cta">
+  <a class="product-cta-img" href="https://www.amazon.com/dp/B09GFVL7QX?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B09GFVL7QX.01._SCLZZZZZZZ_SX300_.jpg" alt="Cosori food dehydrator" width="120" height="120" loading="lazy" /></a>
+  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B09GFVL7QX?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 </div>
 
 A dehydrator does not make a treat healthier. It removes water, so each gram has more calories than the baked version of the same food. Weigh before you dry if you are tracking intake.
@@ -138,6 +162,61 @@ Wash molds and pans like any food dish. A mat that held wet pumpkin and sat in a
 Homemade treats do not balance a diet. If you are trying to cook the dog's actual meals, that is a different project with a veterinary nutritionist, not this page. The planned homemade-diet brief on this site (`homemade-senior-dog-food-recipes`) is the place for that conversation when it is published. Until then, do not scale these biscuits up into dinner.
 
 Senior dogs who are picky at meals sometimes do better with a topper than with more biscuits. That is [food toppers for picky senior dogs](/senior-dog-nutrition/best-dog-food-toppers-picky-senior-dogs/). Biscuits are training. Toppers are the bowl. Mixing the two jobs is how calorie budgets disappear.
+
+## A weekend bake, in order
+
+This is the pumpkin batch with the tools above. It is still a treat, not a diet.
+
+1. Read every label in the bowl. Pumpkin puree, not pie filling. Oats. Egg only if your vet is fine with egg for this dog. Peanut butter only if xylitol is absent. The FDA page on xylitol is the reason that last check exists ([FDA](https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs)).
+2. Heat the oven to 175 °C / 350 °F. Put the POPBLOSSOM mold on the Nordic Ware sheet before you fill it. Reviewers say the silicone is floppy. Carrying a full mold without a pan is how the batch hits the floor.
+3. Stir about 1 cup of plain pumpkin with the egg if you are using it, then oat flour until the dough holds a shape. Press it into the cavities. Do not overfill. Training size is the point.
+4. Bake until the center is set. Thin pieces can be done around 15 minutes. Thicker ones take longer. We have not lab-tested a time. Judge the center, not the clock. If you need them soft for a dog with few teeth, pull them earlier and refrigerate, and use them within a couple of days.
+5. Cool on the pan. Pop the treats out by pressing the back of the silicone, not by cutting inside the mold.
+6. Store airtight in the fridge for a few days or freeze. We are not quoting a storage chart we did not open for this exact biscuit. If it smells off, it is trash.
+7. Feed a small piece and watch the stool. A new food can loosen the stool even when every ingredient is allowed. Stop and call the vet if there is blood, vomiting, or a dog who seems weak.
+
+Frozen dots skip the oven. Spoon the same pumpkin, thinner, into the mold and freeze. They melt in a pocket. They belong in the kitchen.
+
+## Who should not get this batch
+
+| Situation | What to do instead |
+|---|---|
+| Pancreatitis history, or a low-fat veterinary diet | Ask before any new biscuit. Peanut butter and egg are the first things to drop |
+| A food trial for itching | Do not add oats or a new protein. Use the food already prescribed |
+| Kidney diet or a calorie plan with a number from the clinic | The clinic's number wins. A "healthy" pumpkin treat is still calories. Use the [calorie calculator](/tools/dog-calorie-calculator/) only as a sketch |
+| A dog who inhales food whole | Smaller pieces, or the frozen dot, and supervision. A mold does not make a treat safe to gulp |
+| You wanted liver in every biscuit | Don't. Liver portions are in [how to cook beef liver for dogs](/senior-dog-nutrition/how-to-cook-beef-liver-for-dogs/) |
+
+Store-bought soft pieces, if baking is not the plan, are in [soft treats for senior dogs](/senior-dog-nutrition/best-soft-treats-senior-dogs/). The meal under the treats is the [nutrition guide](/senior-dog-nutrition/senior-dog-nutrition-guide/).
+
+## Troubleshooting the batch
+
+| What went wrong | Why | Fix |
+|---|---|---|
+| Dough is soup | Too much pumpkin | Add oat flour a spoon at a time |
+| Dough crumbles | Too dry | A spoon of pumpkin or water, not oil |
+| Treats are rocks | Over-baked, or dried | Shorter time, or accept they are too hard for a sore mouth and start again |
+| Mold slumped | Silicone was carried full | Sheet pan under it next time |
+| Pan looks stained | Uncoated aluminum and a dishwasher, which Nordic Ware's page warns about | Hand wash. The stain is cosmetic on their account, not a reason to feed off a corroded pan |
+| Dog refuses the biscuit | It is a new smell, or it is too hard | Offer a pea-sized piece of the same dough baked less, or go back to the regular kibble as the reward |
+| Stool is soft the next day | New food | Stop the batch. If it continues or there is blood, call the vet |
+
+## What the dehydrator is for, and what it is not
+
+Use the Cosori only after the food is already cooked through. Dry thin slices of the cooked liver from the liver guide, or dry a baked biscuit you want to store longer. Do not put raw meat in it and call the result a treat. The CDC's point, which we already use on the liver page, is that drying does not make raw meat safe.
+
+Drying removes water. The same gram weighs less and carries more calories and, for liver, more vitamin A. Weigh before you dry if you are counting. A dehydrator is optional. The pumpkin recipe does not need one.
+
+## Portion size without pretending we measured your dog
+
+We did not send this dough to a lab, so we will not print a calorie number for a pumpkin biscuit. Use the shape instead.
+
+- Training piece: about the size of a pea for a small dog, a chickpea for a medium dog, and still small for a large dog. The mold cavities on the POPBLOSSOM set are already small. If a piece looks like a cookie, break it.
+- The 10% idea is a ceiling for all treats together, not a target for this batch. The [calorie calculator](/tools/dog-calorie-calculator/) gives the day's calories. Take a small share of that for everything that is not the bowl.
+- If the dog is overweight, calculate at the target weight your vet named, not at the current weight, and then ask the vet if even that is too much.
+- One biscuit after a short cue is a treat. A stack of biscuits because the batch smells good is a meal you did not balance.
+
+Soft commercial pieces, if you would rather not bake, are compared in [best soft treats for senior dogs](/senior-dog-nutrition/best-soft-treats-senior-dogs/). They have printed calorie lines. These biscuits do not, until you weigh a batch and do the math yourself. We are not going to invent that math.
 
 ## Frequently asked questions
 
