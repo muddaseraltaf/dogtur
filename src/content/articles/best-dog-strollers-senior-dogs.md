@@ -6,11 +6,12 @@ sectionName: "Dog Gear & Products"
 type: review
 intent: "Commercial investigation"
 flags: ["review"]
-status: planned
+status: published
+published: 2026-11-30
 targetQuery: "best dog stroller for senior dogs / dog stroller for large dogs / folding dog stroller"
 macroContext: "How to choose a dog stroller when the point is rest-and-ride for an older dog: weight limit, entry, fold, and wheels, from listings we opened rather than from a road test."
 hub: "essential-products-senior-dogs"
-siblings: ["best-dog-ramps-senior-dogs", "how-to-exercise-senior-dog-safely", "best-lift-harnesses-slings-senior-dogs"]
+siblings: ["best-dog-ramps-senior-dogs", "essential-products-senior-dogs", "how-to-tell-senior-dog-in-pain", "senior-dog-mobility-guide"]
 publishQueue: null
 originalElement: "Listing comparison (weight rating, entry style, stated interior or product weight) from Amazon pages opened 30 November 2026. No fold or pavement test yet."
 entities: ["weight capacity", "dual entry", "fold", "wheel type", "interior tether"]
@@ -18,16 +19,16 @@ description: "Best dog strollers for senior dogs: weight limits, zipperless entr
 minutes: 16
 updated: 2026-11-30
 hero: "/images/best-dog-strollers-senior-dogs.jpg"
-heroAlt: "A senior dog resting inside a folding pet stroller on a sidewalk"
+heroAlt: "A cream-and-white senior dog with a grey muzzle sits in a grey four-wheel pet stroller on a leaf-strewn park path in late-afternoon light."
 picks:
   - label: "Best for: Large seniors who should not be lifted"
-    name: "Pet Gear No-Zip Expedition"
-    url: "https://www.amazon.com/dp/B073WXCYKH?tag=dogtur0f-20"
-    image: "https://m.media-amazon.com/images/P/B073WXCYKH.01._SCLZZZZZZZ_SX300_.jpg"
-  - label: "Best for: Medium dogs, carrier comes off"
-    name: "HPZ Pet Rover Prime"
-    url: "https://www.amazon.com/dp/B07HYZGS53?tag=dogtur0f-20"
-    image: "https://m.media-amazon.com/images/P/B07HYZGS53.01._SCLZZZZZZZ_SX300_.jpg"
+    name: "Pet Gear No-Zip Expedition, Dark Lilac"
+    url: "https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20"
+    image: "https://m.media-amazon.com/images/P/B0GZ8Y5C3P.01._SCLZZZZZZZ_SX300_.jpg"
+  - label: "Best for: Most seniors under 40 lb, dual entry"
+    name: "Pet Gear NO-Zip, Mountain Lilac"
+    url: "https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20"
+    image: "https://m.media-amazon.com/images/P/B09BBSBJTR.01._SCLZZZZZZZ_SX300_.jpg"
   - label: "Best for: Smaller seniors, easier fold"
     name: "Pet Gear No-Zip Happy Trails, Cotton Candy"
     url: "https://www.amazon.com/dp/B0GQW8S5ZL?tag=dogtur0f-20"
@@ -40,13 +41,13 @@ picks:
 
 The best dog stroller for a senior dog is the one the dog can enter without being lifted over a high lip, with a posted weight limit above the dog's weight, a tether inside, and a fold you will actually do. For a large, stiff dog, that usually means a dual-entry stroller rather than a small cabin you have to hoist the dog into.
 
-A stroller does not replace pain care. It lets a dog who still wants to be outside stop walking before the limp starts. Pair it with [ramps](/senior-dog-gear/best-dog-ramps-senior-dogs/) for cars and sofas, the [exercise guide](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/), and [lift harnesses](/senior-dog-gear/best-lift-harnesses-slings-senior-dogs/) if you still have to help the dog stand. The wider shopping list is the [essential products guide](/senior-dog-gear/essential-products-senior-dogs/). The slope math for a ramp, if you are choosing between "ride" and "ramp," is in the [dog ramp calculator](/tools/dog-ramp-calculator/).
+A stroller does not replace pain care. It lets a dog who still wants to be outside stop walking before the limp starts. Pair it with [ramps](/senior-dog-gear/best-dog-ramps-senior-dogs/) for cars and sofas, a shorter walk if the dog is lame, and a rear sling if you still have to help the dog stand. The wider shopping list is the [essential products guide](/senior-dog-gear/essential-products-senior-dogs/). The slope math for a ramp, if you are choosing between "ride" and "ramp," is in the [dog ramp calculator](/tools/dog-ramp-calculator/).
 
 ## Key takeaways
 
 - Buy under the weight limit, not at it. A 48-pound dog does not belong in a stroller rated to 50 pounds once you add a bed and a water bottle.
-- Entry matters more than cup holders. Pet Gear's No-Zip Expedition listing describes front and rear doors so the dog does not have to turn around inside, and a maximum of 150 pounds.
-- The Expedition page we opened had no featured offer and a "high price" notice. The product page was real. Confirm a seller is actually selling it before you plan around it.
+- Entry matters more than cup holders. The Dark Lilac No-Zip Expedition that was in stock lists front and rear doors and a 150-pound maximum.
+- The older Fog Expedition page (B073WXCYKH) has the large review count and no cart. The Pet Rover Prime colors we opened were unavailable or 404. Those are not the buttons.
 - A detachable carrier is not an airline cabin bag unless the listing says it is approved. The HPZ Pet Rover Prime text we read says the carrier is **not** for airline in-cabin travel.
 - Jogging strollers are for pavement and your fitness, not for a dog who is unsteady. Confirm tire type on the live page. Listings contradict each other.
 - Never give human painkillers so a dog can "make it" without the stroller.
@@ -57,10 +58,10 @@ We have not pushed these strollers. Specs are from the product pages we could re
 
 | Stroller | Best for | What the listing actually says | Watch out for |
 |-----|----------|--------------------------------|---------------|
-| <a class="amazon-link" href="https://www.amazon.com/dp/B073WXCYKH?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Pet Gear No-Zip Expedition</a> | Large or injured dogs | Zipperless front and rear entry; listed maximum 150 lb; about 26 lb stroller; two tethers; removable liner; gel-filled tires | Heavy to lift into a car; availability was poor when we looked; owner comments mention wheel failures |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B07HYZGS53?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">HPZ Pet Rover Prime</a> | Medium dogs, around-town | Listed capacity 50 lb; detachable carrier; aluminum frame; pump-free rubber tires; about 21 lb; reversible handle | Carrier is not airline in-cabin; 50 lb is a ceiling, not a target |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Expedition, Dark Lilac</a> | Large or injured dogs | In stock with a cart when we opened it; dual zipperless entry; listed 150 lb maximum; about 26 lb; gel-filled tires | This color has only a handful of ratings. The Fog listing has far more reviews and no offer |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Pet Gear NO-Zip, Mountain Lilac</a> | Seniors under 40 lb who need two doors | In stock with a price; dual entry; listed 40 lb maximum; cabin about 26 x 15 x 20 in | About 4.9 stars from only about 22 ratings on this color. 40 lb is a ceiling |
 | <a class="amazon-link" href="https://www.amazon.com/dp/B0GQW8S5ZL?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Happy Trails No-Zip, Cotton Candy</a> | Dogs under 30 lb | In stock when we opened it; zipperless; listed 30 lb maximum; about 14 lb; 24 x 11 x 22 in on the spec table | This color had about 5 ratings. A 30 lb limit is a ceiling |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B0GH8XDGN1?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Jogger, extra large</a> | A wider three-wheel frame | In stock; listed 90 lb maximum; about 35 lb; no-zip; 12 in front wheel | The title says airless tires and a bullet says air-filled. Confirm which tire you are buying. About 12 ratings |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0GH8XDGN1?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Jogger, extra large</a> | A wider three-wheel frame | In stock; listed 90 lb maximum; about 35 lb; no-zip; 12 in front wheel | The listing disagrees with itself on whether the tires are airless or air-filled. About 12 ratings |
 
 ## How we picked: an honest note
 
@@ -73,7 +74,7 @@ Hands-on fold and curb tests are the original element still missing. Until then,
 1. **Dog weight today,** not last year. Write it down. The stroller's limit must clear the dog plus any pad you add.
 2. **Length while the dog is lying down,** nose to tail base, and height while sitting. Pet Gear's own Expedition page tells buyers to fold a towel to the interior length and width and set the dog on it, and to leave about 4 inches under the roof height. That is a fitting method, not a lab standard, and it is the right idea.
 3. **Your own lift.** A 26-pound stroller plus a 70-pound dog is not a trunk load you want to do daily. If the fold is large, measure the car first.
-4. **The path.** Four small swivel wheels on a city sidewalk are a different tool from a three-wheel jogger with air-filled tires. Air-filled tires go flat. Foam-filled or "pump-free" tires do not. Read the tire line on the page you are buying, because jogger listings we saw described tires both ways.
+4. **The path.** Four small swivel wheels on a city sidewalk are a different tool from a three-wheel jogger. Air-filled tires go flat. Foam-filled or "pump-free" tires do not. The extra-large jogger listing we opened described its tires both ways, so read the tire line on the page you buy and do not assume the title settled it.
 
 ## Entry, tether, and the dog who cannot turn around
 
@@ -81,34 +82,34 @@ The feature that matters for seniors is a door the dog can walk through, ideally
 
 Use the interior tether every time the dog is rolling. A stroller is not a crate. A dog can stand up and tip a narrow frame, especially if it sees another dog. Do not hang bags from the handle. Do not run with a dog who is in the stroller because it was too painful to walk.
 
-If the dog cannot step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/) up to a low entry, or a [rear sling](/senior-dog-gear/best-lift-harnesses-slings-senior-dogs/) for the step, is safer than a heave under the belly. Lifting a large dog by the middle is how people hurt their backs and how dogs get dropped.
+If the dog cannot step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/) up to a low entry, or a rear sling for the step, is safer than a heave under the belly. Lifting a large dog by the middle is how people hurt their backs and how dogs get dropped.
 
 ## Strollers worth a closer look
 
-### Pet Gear No-Zip Expedition — the large-dog cabin
+### Pet Gear No-Zip Expedition, Dark Lilac — the large cabin that had a cart
 
-The Fog No-Zip Expedition we opened (ASIN B073WXCYKH, model PG8850NZFOA) is Pet Gear's big zipperless stroller. The page lists a 150-pound maximum, a stroller weight of 26 pounds, front or rear loading so the dog does not turn around to exit, a multi-position handle, two interior tethers, brakes, a parent tray, and a removable liner. The page showed about 4.5 stars from roughly 919 ratings. The written review summary praises space for large seniors and also reports front-wheel breakages. One comparison block on related Pet Gear pages is easy to misread; trust the Expedition's own 150-pound line and then look at the cabin photo, not a chart for a different model.
+The color that was actually for sale (ASIN B0GZ8Y5C3P) is the Dark Lilac No-Zip Expedition. When we opened it, the page showed a price, an Add to Cart button, and In Stock. The listing is the same dual-entry zipperless design: front or rear loading so a long dog does not have to turn around, a 150-pound maximum, about 26 pounds, two interior tethers, and gel-filled tires. This color's own rating count is small. The older Fog page (B073WXCYKH) showed about 4.5 stars from roughly 919 ratings, including praise for large seniors and complaints about front wheels, and it had **no featured offer**. We are linking the color with a cart, not the color with the bigger review pile and no buy button.
 
-When we opened the page it showed **no featured offers** and a high-price notice. That means the ASIN resolved to the right stroller and there was not a normal cart price. Check the live listing. If it is gone, do not guess a lookalike. Search the model number PG8850NZ.
-
-**Worth a closer look if:** the dog is too long or too heavy for a 30- to 50-pound stroller, and you can store a large fold. It is a poor fit for a walk-up apartment unless you have tried the folded size in the stairwell.
+**Worth a closer look if:** the dog is too long or too heavy for a 30- or 40-pound cabin, and you can store a large fold. It is a poor fit for a walk-up unless you have tried the folded size in the stairwell.
 
 <div class="product-cta">
-  <a class="product-cta-img" href="https://www.amazon.com/dp/B073WXCYKH?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B073WXCYKH.01._SCLZZZZZZZ_SX300_.jpg" alt="Pet Gear No-Zip Expedition pet stroller" width="120" height="120" loading="lazy" /></a>
-  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B073WXCYKH?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
+  <a class="product-cta-img" href="https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0GZ8Y5C3P.01._SCLZZZZZZZ_SX300_.jpg" alt="Pet Gear No-Zip Expedition stroller, Dark Lilac" width="120" height="120" loading="lazy" /></a>
+  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 </div>
 
-### HPZ Pet Rover Prime — medium dogs, three jobs, one hard limit
+### Pet Gear NO-Zip, Mountain Lilac — dual entry under 40 pounds
 
-The black Pet Rover Prime page that resolved (ASIN B07HYZGS53) describes a 3-in-1 stroller with a detachable carrier, pump-free rubber tires, an aluminum frame, a reversible handle, and a listed maximum of 50 pounds. The same text gives a carrier floor of about 23 by 14 inches and a stroller weight of about 21 pounds, and it says the carrier is not for airline in-cabin travel. Do not buy it as a plane bag. The page showed about 4.6 stars from roughly 602 ratings, and it was **currently unavailable** when we opened it. A taupe ASIN we had used earlier (B096RGMV5X) now 404s, so do not use that link. Another color (B096RFKR74) was also unavailable. The specs are real. A cart button may not be.
+The page we opened (ASIN B09BBSBJTR, Mountain Lilac 2023) was in stock, with a price and a delivery date. The listing gives a 40-pound maximum, dual front-and-back entry so you do not have to lift the dog, a zipperless latch, and an interior of about 26 by 15 by 20 inches. That is a wider cabin than the Happy Trails and a much lower weight limit than the Expedition. This color showed about 4.9 stars from only about 22 ratings. An older view of a related Pet Gear page carried a much larger rating count; we are using the count on the page that was for sale.
 
-Fifty pounds is the listed ceiling. A 45-pound senior with a thick pad is already at the edge. The carrier-off design is useful for a dog who is fine in the car once lifted in, and tired on the sidewalk. You still have to lift the carrier. If that lift is the problem, the Expedition's walk-in doors are the more honest tool, if you can store it.
+Forty pounds is the ceiling. A reviewer who owns both this stroller and an Expedition said a 41-pound senior was snug in the smaller one. If your dog is near 40 pounds and long, use the towel test before you skip the Expedition.
 
-**Worth a closer look if:** the dog is honestly under 50 pounds with room to spare, you want one frame for sidewalk and car, and you have read the airline sentence.
+We did not keep a Pet Rover Prime button. The black page (B07HYZGS53) was unavailable, another color was unavailable, and a taupe ASIN 404'd. Those pages said the detachable carrier is not for airline in-cabin travel. Do not assume any stroller carrier is a plane bag.
+
+**Worth a closer look if:** the dog is honestly under 40 pounds and you want two doors. The review sample on this color is small. It is the wrong stroller for a 60-pound dog.
 
 <div class="product-cta">
-  <a class="product-cta-img" href="https://www.amazon.com/dp/B07HYZGS53?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B07HYZGS53.01._SCLZZZZZZZ_SX300_.jpg" alt="HPZ Pet Rover Prime pet stroller" width="120" height="120" loading="lazy" /></a>
-  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B07HYZGS53?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
+  <a class="product-cta-img" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B09BBSBJTR.01._SCLZZZZZZZ_SX300_.jpg" alt="Pet Gear NO-Zip dual-entry stroller, Mountain Lilac" width="120" height="120" loading="lazy" /></a>
+  <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 </div>
 
 ### Pet Gear No-Zip Happy Trails, Cotton Candy — the small cabin that was in stock
@@ -126,7 +127,7 @@ Thirty pounds is the ceiling, not the target. A 28-pound dog plus a pad is alrea
 
 ### Pet Gear No-Zip Jogger, extra large — wider, heavier, and the tire line disagrees with itself
 
-The Salt extra-large jogger we opened (ASIN B0GH8XDGN1, model 8400XLS) was in stock. The page lists a 90-pound maximum, a stroller weight of about 35 pounds, three wheels, a 12-inch front wheel, a no-zip entry, and dimensions around 35 by 27 by 42.5 inches, which reads like the whole stroller rather than the cabin. The title and highlight say airless tires. A bullet on the same page says air-filled rubber tires. Those are different objects. Air-filled tires go flat. Airless tires do not. Read the photo and the current bullet before you buy, and do not assume the title won the argument.
+The Salt extra-large jogger we opened (ASIN B0GH8XDGN1, model 8400XLS) was in stock. The page lists a 90-pound maximum, a stroller weight of about 35 pounds, three wheels, a 12-inch front wheel, a no-zip entry, and dimensions around 35 by 27 by 42.5 inches, which reads like the whole stroller rather than the cabin. The listing does not agree with itself about the tires. The title and a highlight say airless. A bullet says air-filled rubber. Those are different tires, and we are not choosing a winner from conflicting lines. Read the current bullets and the photos on the page you buy.
 
 Twelve ratings at the time we looked, shown as 5 stars, is not a test. It is a small sample. Thirty-five pounds is a lot of stroller to lift into a car before the dog is even in it. A 90-pound rating does not mean an 85-pound arthritic dog will be comfortable or that the frame will feel stable on a curb. Jogging with a senior who is in the stroller because walking hurts is still a bad plan. This is a roll, not a run.
 
@@ -145,7 +146,7 @@ We did not link a rain cover. Covers are sold as separate parts, and a cover for
 |---|---|
 | Dog is done halfway through a neighborhood loop | Stroller, if the dog can get in |
 | Dog cannot climb into the car | [Ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/), measured with the [ramp calculator](/tools/dog-ramp-calculator/) |
-| Dog cannot stand to start the walk | Vet visit first, then a [sling or harness](/senior-dog-gear/best-lift-harnesses-slings-senior-dogs/) |
+| Dog cannot stand to start the walk | Vet visit first, then a sling or harness |
 | You want a jogging workout | Only if the dog is stable, the stroller is built for it, and you are not using speed to skip pain |
 
 ## How to measure the dog against a cabin
@@ -169,7 +170,7 @@ Do this at home with a tape, not in the pet-store aisle.
 6. Turn around before the dog is panting or trying to stand. The point of a senior stroller is to stop early.
 7. Never leave the dog in a parked stroller in the sun, and never hang bags from the handle.
 
-If the dog will not step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/) up to a low entry, or a [sling](/senior-dog-gear/best-lift-harnesses-slings-senior-dogs/) for the step, is safer than a heave under the belly. The slope math is the [ramp calculator](/tools/dog-ramp-calculator/).
+If the dog will not step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/) up to a low entry, or a sling for the step, is safer than a heave under the belly. The slope math is the [ramp calculator](/tools/dog-ramp-calculator/).
 
 ## Troubleshooting
 
@@ -178,7 +179,7 @@ If the dog will not step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dog
 | The dog backs out | The cabin feels like a trap, or the entry is a climb | Shorter sessions. A dual-entry model if the dog is long. Do not force it |
 | The frame tips on a turn | Too narrow, too top-heavy, or the dog is standing | Tether. Slow down. A heavier jogger frame may be steadier, and it may also be too heavy for you |
 | The front wheel wobbles or breaks | A known comment theme on the Expedition page | This is a return, not a repair you invent. We have not tested wheels |
-| You cannot fold it into the car | The folded size was never measured | Measure the hatch before you depend on the stroller for a trip. Travel pacing is in [traveling with a senior dog](/senior-dog-lifestyle/traveling-with-senior-dog-tips/) |
+| You cannot fold it into the car | The folded size was never measured | Measure the hatch before you depend on the stroller for a trip. Plan extra stops for a senior on a long day |
 | The dog pants in the cabin | Heat, anxiety, or pain | Stop. Mesh is not air conditioning. Do not park the stroller in the sun |
 | You are jogging because the dog is riding | The outing changed jobs | Walk. A senior in the stroller because walking hurts should not be run |
 
@@ -192,7 +193,7 @@ Also wait if the only stroller that fits the weight will not fit the apartment s
 
 ### What dog stroller is best for a large senior?
 
-One with a posted limit well above the dog's weight and an entry the dog can walk through. The Pet Gear No-Zip Expedition listing we opened states 150 pounds and front-and-rear doors. Confirm it is in stock, and try the folded size against your car before you depend on it.
+One with a posted limit well above the dog's weight and an entry the dog can walk through. The Dark Lilac No-Zip Expedition that had a cart lists 150 pounds and front-and-rear doors. The older Fog color has more reviews and did not have an offer. Try the folded size against your car before you depend on it.
 
 ### Are dog strollers safe for arthritic dogs?
 
@@ -204,7 +205,7 @@ Not as a plan for an unsteady dog. A jogging frame is about wheels and your pace
 
 ### How much weight can a dog stroller hold?
 
-Only the number printed on the listing you buy. We saw 30-pound, 50-pound, and 150-pound claims on different models. Add the pad. Stay under the number.
+Only the number printed on the listing you buy. The pages we opened listed 30, 40, 90, and 150 pounds. Add the pad. Stay under the number.
 
 ### Do I need a stroller and a ramp?
 
@@ -216,12 +217,12 @@ Pay the dog for one paw, then two, on a non-slip mat at home, with the brake on.
 
 ### Is a pet stroller allowed on a plane?
 
-Assume no. The HPZ listing we read says its carrier is not for airline in-cabin travel. Airline rules change by carrier and are a different article ([flying with a senior dog](/senior-dog-lifestyle/flying-with-senior-dog-airline-rules/) when that guide is published). Call the airline.
+Assume no until the airline says yes. Detachable "car seat" carriers we looked at were labeled not for airline in-cabin travel, and those colors were not for sale. Call the airline with the dog's measurements before you book.
 
 ### The big stroller is out of stock. Should I buy a smaller one and hope?
 
-No. An undersized cabin is how dogs get hurt and how frames tip. Use the search links, filter by the weight you measured, and wait if nothing clears it.
+No. An undersized cabin is how dogs get hurt and how frames tip. The Dark Lilac Expedition is the large cabin that had a cart when we looked. If that page later has no offer, wait for a listing that clears the dog's weight. Do not drop to the 30- or 40-pound model and hope.
 
 ---
 
-*We have not rolled these on a sidewalk yet. Specs and stock change; the buttons go to the live listing. For the rest of the outing, see [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/) and [essential products for senior dogs](/senior-dog-gear/essential-products-senior-dogs/).*
+*We have not rolled these on a sidewalk yet. Specs and stock change; the buttons go to the live listing. For the rest of the gear list, see [essential products for senior dogs](/senior-dog-gear/essential-products-senior-dogs/).*

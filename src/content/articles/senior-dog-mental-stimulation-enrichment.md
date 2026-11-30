@@ -6,11 +6,12 @@ sectionName: "Behavior & Cognition"
 type: informational
 intent: "Informational"
 flags: []
-status: planned
+status: published
+published: 2026-11-30
 targetQuery: "senior dog enrichment ideas / mental stimulation for old dogs / indoor activities for senior dogs"
 macroContext: "Low-impact indoor and kitchen scent games for aging dogs, with product pointers kept secondary to the routine and a clear line between enrichment and veterinary care."
 hub: "senior-dog-behavior-changes-guide"
-siblings: ["best-puzzle-toys-senior-dogs", "dog-dementia-signs-canine-cognitive-dysfunction", "senior-dog-anxiety-causes-strategies"]
+siblings: ["best-puzzle-toys-senior-dogs", "dog-dementia-signs-canine-cognitive-dysfunction"]
 publishQueue: null
 originalElement: "A practical session menu (scent, lick, social, rest) written for stiff joints and short attention. Hands-on timing with senior dogs is not done yet."
 entities: ["scent games", "lick work", "short training", "rest", "cognitive change limits"]
@@ -18,7 +19,7 @@ description: "Senior dog enrichment ideas: indoor scent games, lick work and sho
 minutes: 16
 updated: 2026-11-30
 hero: "/images/senior-dog-mental-stimulation-enrichment.jpg"
-heroAlt: "An older dog sniffing kibble scattered on a kitchen mat during a short indoor game"
+heroAlt: "A grey-muzzled senior dog stands in a bright kitchen, sniffing a row of small ceramic cups in a simple scent game."
 ---
 
 <aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
@@ -81,7 +82,7 @@ You do not need all of these. Pick two that fit the dog in front of you and repe
 Stop if you see any of these:
 
 - The dog paws the toy and then barks at you.
-- Nails scrabble on the floor. Move to a rug. Slipping is a joint problem, covered in [non-slip flooring](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/).
+- Nails scrabble on the floor. Move the game onto a rug. Slipping is a joint problem, not a training problem.
 - Panting continues after the food is gone.
 - The dog limps, sits suddenly, or refuses the next step.
 - The dog guards the toy. Put food games away and get help from a force-free trainer before you continue.
@@ -103,7 +104,7 @@ Food used in games is still food. Liver, in particular, is easy to overdo. If yo
 | 4–6 | Three reps of a known cue, paid | Still offering the behavior |
 | 6–8 | Stop, water, bed | Breathing back to normal |
 
-If that is the whole afternoon's "exercise," and the dog also got a short sniff walk it could finish, that can be an appropriate day. Longer outings, and when to bring a stroller, are in [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/).
+If that is the whole afternoon's "exercise," and the dog also got a short sniff walk it could finish, that can be an appropriate day. Keep any longer outing short enough that the dog finishes it, and use a stroller if the walk is the part that fails.
 
 ## How to choose the game for the dog you have
 
@@ -116,7 +117,7 @@ The list above is a menu, not a quota. Match the game to the body.
 | Gulps and then asks for more | Part of the meal in the snuffle mat or a stuffed KONG | A second dinner of treats on top of a finished bowl |
 | New night pacing or getting stuck in corners | A very easy afternoon scent game, then a quiet evening | A hard new puzzle at 9 p.m. See [dementia signs](/senior-dog-behavior/dog-dementia-signs-canine-cognitive-dysfunction/) |
 | Guards food or toys | Nothing new until a force-free trainer has seen it | Any stuffed toy left on the floor |
-| Will not tolerate booties or a slick kitchen | Games on a rug. Traction is [non-slip flooring](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/) | Asking the dog to spin on tile |
+| Will not tolerate booties or a slick kitchen | Games on a rug | Asking the dog to spin on tile |
 
 If you only buy two objects, buy the mat or the lick mat, and use the dog's own food. The product comparison, including who should skip each one, is the [puzzle toy guide](/senior-dog-behavior/best-puzzle-toys-senior-dogs/). This page is the routine around those objects.
 
@@ -134,7 +135,7 @@ Count those kibbles as part of dinner if you held them back from the bowl. If th
 
 ## What "mental stimulation" is not
 
-It is not a promise that 15 minutes of sniffing replaces a walk. The manufacturer text on some puzzle listings says mental work equals a certain number of minutes of exercise. Those pages do not cite a study, and we are not repeating the arithmetic. Sniffing is real work. It is still not the same as moving stiff legs through a gentle range. Walks, and when to stop them, are in [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/).
+It is not a promise that 15 minutes of sniffing replaces a walk. The manufacturer text on some puzzle listings says mental work equals a certain number of minutes of exercise. Those pages do not cite a study, and we are not repeating the arithmetic. Sniffing is real work. It is still not the same as moving stiff legs through a gentle range. A walk still has to be short enough for the joints.
 
 It is not a treatment for canine cognitive dysfunction, anxiety, or arthritis. A calm, predictable game can sit inside a day that also includes a veterinary plan. It does not replace the plan. **Do not give ibuprofen, acetaminophen, or aspirin** because a dog seems bored or sore. The same warning is in the [joint supplement guide](/senior-dog-mobility/best-joint-supplements-senior-dogs/).
 
@@ -147,7 +148,7 @@ It is not a reason to add a new calorie source every afternoon. Liver, in partic
 | The dog will not sniff the mat | Food is buried too deep, or the nose is stuffed, or the mat smells like detergent | Three pieces on top. Skip scented detergent. If appetite for meals is also gone, call the vet |
 | The dog eats the mat | Felt is not a toy for that mouth | Switch to the lick mat or a size-correct KONG. Throw the mat away if it is torn |
 | Barking at the cups | The game is too hard | Lift the right cup yourself for a week |
-| Slipping when the dog turns | The floor, not the dog's attitude | Rug first. [Non-slip flooring](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/) |
+| Slipping when the dog turns | The floor, not the dog's attitude | Rug first |
 | Panting that does not settle | Too long, too warm, or pain | End the day. Mention it to the clinic if it is new |
 | The dog is worse at night after evening games | Stimulation late in the day | Move games to late morning. Night pacing still needs a medical look |
 | You are bored and the dog is not | That is fine | Repeat the same easy game. Novelty is for you. Success is for the dog |
@@ -162,7 +163,7 @@ If that week is calm, you have the routine. A purchase is optional. If the week 
 
 Feed the games separately if one dog is older, smaller, or a gulper. A snuffle mat on the floor is a race the younger dog wins, and a resource-guarding incident waiting to happen if either dog cares about food. Put the senior in a quiet room with the lick mat. Put the other dog's meal in another room. Do not "let them work it out" over a stuffed toy.
 
-A new puppy in the house is not an enrichment plan for the senior. The collision is its own article, [introducing a puppy to a senior dog](/senior-dog-behavior/introducing-new-puppy-to-senior-dog/), once you are actually doing that. Until then, protect the old dog's rest. Rest is one of the twenty ideas on purpose.
+A new puppy in the house is not an enrichment plan for the senior. Protect the old dog's rest. Rest is one of the twenty ideas on purpose.
 
 Guests who want to "play with the old dog" should be given the three-rep cue, not a wrestle. If the dog leaves the room, that is the dog ending the session. Believe it.
 
@@ -220,7 +221,7 @@ Xylitol, onion, garlic, grapes, raisins, chocolate, macadamia nuts, and anything
 
 ### My dog gets anxious when visitors come. Will games fix that?
 
-Games do not treat anxiety. They can give the dog a job in another room during a short visit. Causes and safer strategies are outlined in [senior dog anxiety](/senior-dog-behavior/senior-dog-anxiety-causes-strategies/) once that guide is published; until then, ask your vet before you add any calming product.
+Games do not treat anxiety. They can give the dog a job in another room during a short visit. Ask your vet before you add any calming product.
 
 ---
 

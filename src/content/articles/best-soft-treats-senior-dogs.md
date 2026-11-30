@@ -6,7 +6,8 @@ sectionName: "Dog Food & Nutrition"
 type: review
 intent: "Commercial investigation"
 flags: ["review"]
-status: planned
+status: published
+published: 2026-11-30
 targetQuery: "best soft treats for senior dogs / treats for dogs with no teeth / soft training treats"
 macroContext: "Soft training treats and what to check on the label when a senior dog cannot chew a biscuit, including calorie size and ingredients that do not belong in a senior's pocket."
 hub: "senior-dog-nutrition-guide"
@@ -18,7 +19,7 @@ description: "Best soft treats for senior dogs and dogs with few teeth: what to 
 minutes: 16
 updated: 2026-11-30
 hero: "/images/best-soft-treats-senior-dogs.jpg"
-heroAlt: "A small pile of soft training treats beside a senior dog's food bowl"
+heroAlt: "A senior tan dog with a grey muzzle gently takes a soft training treat from an open hand."
 picks:
   - label: "Best for: Pocket training, all life stages on the label"
     name: "Zuke's Mini Naturals, beef"
@@ -170,10 +171,10 @@ Use the same small handful every walk, not "however many the dog seems to want."
 
 1. Before you leave, count ten Zuke's pieces into a tin, or fewer for a tiny dog. That is the walk. When the tin is empty, the training food is done. Praise is still allowed.
 2. If the walk is also when you give a capsule, the Greenies piece replaces one of those ten, it does not sit on top, unless your vet has already counted the pocket separately.
-3. After the walk, the tin goes away. A senior who is picky at dinner will hold out if the pocket stays open. Picky meals are a different problem, covered in [food toppers for picky senior dogs](/senior-dog-nutrition/best-dog-food-toppers-picky-senior-dogs/). A topper is for the bowl. A training bite is for the cue. Mixing them is how both jobs get sloppy.
+3. After the walk, the tin goes away. A senior who is picky at dinner will hold out if the pocket stays open. A picky dinner is a different problem. A topper is for the bowl. A training bite is for the cue. Mixing them is how both jobs get sloppy.
 4. Once a week, look at the dog's waist and at the stool. More treats than the bowl can absorb show up as weight or as soft stool. Adjust the count before you adjust the dinner downward on your own if the dog is on a medical diet.
 
-The walk itself, and when to stop it, is [how to exercise a senior dog safely](/senior-dog-lifestyle/how-to-exercise-senior-dog-safely/). Treats do not make a too-long walk safe.
+Treats do not make a too-long walk safe. Stop when the dog slows.
 
 ## How to read the bag before you trust the front
 

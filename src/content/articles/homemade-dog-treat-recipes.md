@@ -6,7 +6,8 @@ sectionName: "Dog Food & Nutrition"
 type: informational
 intent: "Informational"
 flags: []
-status: planned
+status: published
+published: 2026-11-30
 targetQuery: "homemade dog treats / DIY dog treats / dog training treat recipes / healthy dog treat recipes"
 macroContext: "A short set of plain baked and frozen dog treats, the kitchen tools that make them repeatable, and the foods that do not belong in the bowl."
 hub: "senior-dog-nutrition-guide"
@@ -18,7 +19,7 @@ description: "Homemade dog treats: pumpkin and banana recipes, the bake tools wo
 minutes: 16
 updated: 2026-11-30
 hero: "/images/homemade-dog-treat-recipes.jpg"
-heroAlt: "Small pumpkin oat dog treats cooling on a parchment-lined baking sheet"
+heroAlt: "Freshly baked homemade pumpkin dog treats cool on a parchment-lined baking sheet while a senior golden retriever waits nearby."
 ---
 
 <aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
@@ -131,7 +132,7 @@ ASIN B07GRGD52Q was in stock when we opened it, with a small remaining quantity.
 
 ### Nordic Ware half sheet
 
-ASIN B0FCZR6B5Z was in stock. The listing describes one uncoated aluminum half sheet, exterior about 17.9 by 12.9 by 1 inch, interior about 17.1 by 12.1 inches, with a galvanized steel rim. It showed about 4.7 stars from roughly 311 ratings. The page says hand wash, and that a dishwasher can discolor the metal. A sentence in the description also says the set includes two pans; the title says one. Read the option you add to the cart. Use parchment. The pan is for carrying the mold and for baking, not a dog bowl.
+ASIN B0FCZR6B5Z was in stock. The title and the "1-pack" option describe one uncoated aluminum half sheet, exterior about 17.9 by 12.9 by 1 inch, interior about 17.1 by 12.1 inches, with a galvanized steel rim. A later sentence in the description says the set includes two pans. Those lines disagree, so use the number-of-items choice on the live page rather than the stray sentence. The page showed about 4.7 stars from roughly 311 ratings, was in stock, and says to hand wash because a dishwasher can discolor the metal. Use parchment. The pan is for carrying the mold and for baking, not a dog bowl.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B0FCZR6B5Z?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0FCZR6B5Z.01._SCLZZZZZZZ_SX300_.jpg" alt="Nordic Ware aluminum half sheet pan" width="120" height="120" loading="lazy" /></a>
@@ -161,7 +162,7 @@ Wash molds and pans like any food dish. A mat that held wet pumpkin and sat in a
 
 Homemade treats do not balance a diet. If you are trying to cook the dog's actual meals, that is a different project with a veterinary nutritionist, not this page. The planned homemade-diet brief on this site (`homemade-senior-dog-food-recipes`) is the place for that conversation when it is published. Until then, do not scale these biscuits up into dinner.
 
-Senior dogs who are picky at meals sometimes do better with a topper than with more biscuits. That is [food toppers for picky senior dogs](/senior-dog-nutrition/best-dog-food-toppers-picky-senior-dogs/). Biscuits are training. Toppers are the bowl. Mixing the two jobs is how calorie budgets disappear.
+Senior dogs who are picky at meals sometimes do better with a spoon of their regular food on the meal than with more biscuits. Biscuits are training. A topper is the bowl. Mixing the two jobs is how calorie budgets disappear.
 
 ## A weekend bake, in order
 

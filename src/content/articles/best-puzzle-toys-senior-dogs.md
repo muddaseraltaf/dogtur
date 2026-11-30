@@ -6,7 +6,8 @@ sectionName: "Behavior & Cognition"
 type: review
 intent: "Commercial investigation"
 flags: ["review"]
-status: planned
+status: published
+published: 2026-11-30
 targetQuery: "best puzzle toys for senior dogs / enrichment toys for old dogs / snuffle mat for dogs"
 macroContext: "A spec-based buying guide to low-impact puzzle toys, snuffle mats, lick toys and plush hide-and-seek toys for older dogs, with supervision and joint-comfort limits stated up front."
 hub: "senior-dog-behavior-changes-guide"
@@ -18,7 +19,7 @@ description: "Best puzzle toys for senior dogs: easy snuffle mats, lick toys and
 minutes: 16
 updated: 2026-11-30
 hero: "/images/best-puzzle-toys-senior-dogs.jpg"
-heroAlt: "An older dog lying on a rug, nose down, working a low floor puzzle toy"
+heroAlt: "A senior tan-and-grey mixed-breed dog with a white muzzle lies on a sunlit wood floor, gently nosing treats hidden in a beige fleece snuffle mat."
 picks:
   - label: "Best for: Nose work with almost no pawing"
     name: "Vivifying snuffle mat, 26 x 16.5 in"
@@ -168,7 +169,7 @@ The listing also claims the mat releases endorphins, cleans teeth, and is recomm
 
 ### What we did not put on the shortlist
 
-Advanced Nina Ottosson boards (many sliders, a level 3 label) ask for persistence and paw strength most stiff seniors do not have. They are reasonable later, after a level 2 toy is boring, and only with you in the room. We also skipped wobble bowls. A bowl that rolls away makes a sore dog chase it across a slick floor, which is the opposite of a low-impact game. Put any feeder on a rug. Floor traction is covered in [non-slip rugs for senior dogs](/senior-dog-mobility/non-slip-rugs-flooring-senior-dogs/).
+Advanced Nina Ottosson boards (many sliders, a level 3 label) ask for persistence and paw strength most stiff seniors do not have. They are reasonable later, after a level 2 toy is boring, and only with you in the room. We also skipped wobble bowls. A bowl that rolls away makes a sore dog chase it, which is the opposite of a low-impact game. Put any feeder on a rug.
 
 ## How to introduce a puzzle without a fight
 
@@ -178,7 +179,7 @@ Advanced Nina Ottosson boards (many sliders, a level 3 label) ask for persistenc
 4. Stop while the dog still wants another turn.
 5. Put the toy away. Puzzles that live on the floor all day become either ignored or chewed.
 
-If your dog has a history of resource guarding, do not start this project alone. A trainer who uses food rewards, not corrections, can tell you whether a food toy is safe in your house. Our [at-home training tools guide](/senior-dog-behavior/best-dog-training-tools-at-home/) stays on the force-free side of that kit: clicker, pouch, long line. No shock collars, no prong collars.
+If your dog has a history of resource guarding, do not start this project alone. A trainer who uses food rewards, not corrections, can tell you whether a food toy is safe in your house. Stay on the force-free side of that kit: clicker, pouch, long line. No shock collars, no prong collars.
 
 Soft food makes the game kinder. Ideas and the safety rules (onion, garlic, xylitol, grapes, excess liver) are in [homemade dog treat recipes](/senior-dog-nutrition/homemade-dog-treat-recipes/) and [soft treats for senior dogs](/senior-dog-nutrition/best-soft-treats-senior-dogs/).
 
@@ -217,7 +218,7 @@ Count the food. If the puzzle replaces part of dinner, you have not added calori
 | The mat flips or bunches | The dog is pawing, or the mat arrived rolled and stiff | Wash it, as the Vivifying page suggests, and weight a corner with your hand while you watch. If the dog keeps flipping it, switch to the lick mat on a tray |
 | Plastic bones are in the mouth | The Tornado has become a chew | Remove it. Use the mat or a correctly sized KONG |
 | Stuffing on the floor | Hide-A-Squirrel failed the only test that matters | Throw it out. Do not sew a squeaker back in |
-| The dog guards the toy | Food plus a object is a training problem, not a product problem | Stop. A force-free trainer should see this before you continue. Tools, not corrections, are in the [at-home training guide](/senior-dog-behavior/best-dog-training-tools-at-home/) |
+| The dog guards the toy | Food plus a object is a training problem, not a product problem | Stop. A force-free trainer should see this before you continue. Use food rewards, not corrections |
 | Panting after a short game | The work was too much, the room is hot, or something hurts | Stop. Offer water. If this is new, call the vet before the next session |
 | Night pacing is worse after a late puzzle | A stimulating game at 10 p.m. is a bad idea for some old dogs | Move the game to the afternoon. Night changes still need the [dementia guide](/senior-dog-behavior/dog-dementia-signs-canine-cognitive-dysfunction/) |
 
