@@ -1,0 +1,267 @@
+---
+// "Can my dog eat…?" checker. Data + search in src/lib/dog-foods.mjs (tested).
+import ToolLayout from '../../layouts/ToolLayout.astro';
+import { FOODS, CATEGORIES } from '../../lib/dog-foods.mjs';
+
+const ASPCA = 'https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets';
+const count = FOODS.length;
+const n = (v: string) => FOODS.filter((f) => f.verdict === v).length;
+const LABEL: Record<string, string> = { yes: 'Yes', caution: 'Careful', no: 'No' };
+const orgOf = (url: string) => {
+  const h = new URL(url).hostname.replace(/^www\./, '');
+  const map: Record<string, string> = {
+    'aspca.org': 'ASPCA', 'akc.org': 'AKC', 'pdsa.org.uk': 'PDSA', 'petpoisonhelpline.com': 'Pet Poison Helpline',
+    'merckvetmanual.com': 'Merck Vet Manual', 'msdvetmanual.com': 'MSD Vet Manual', 'bluecross.org.uk': 'Blue Cross',
+    'rspca.org.uk': 'RSPCA', 'dogstrust.org.uk': 'Dogs Trust', 'vcahospitals.com': 'VCA', 'fda.gov': 'FDA',
+  };
+  return map[h] ?? h;
+};
+const groups = Object.entries(CATEGORIES)
+  .map(([key, label]) => ({ key, label, foods: FOODS.filter((f) => f.category === key).sort((a, b) => a.name.localeCompare(b.name)) }))
+  .filter((g) => g.foods.length);
+const urgent = FOODS.filter((f) => f.urgent).map((f) => f.name.toLowerCase());
+
+const faq = [
+  {
+    q: 'What human foods are toxic to dogs?',
+    a: 'The best-known dangerous foods are chocolate, grapes and raisins, xylitol (a sweetener in sugar-free gum, sweets and some peanut butters), onions, garlic, leeks and chives, macadamia nuts, alcohol, caffeine, raw yeast dough and cooked bones. Some of these can cause serious harm in small amounts, so call your vet or a pet poison line straight away if your dog eats any of them.',
+  },
+  {
+    q: 'What human foods can dogs eat safely?',
+    a: 'Many plain foods are fine in small amounts: cooked chicken, turkey and lean beef, plain cooked eggs, plain rice, carrots, green beans, cucumber, apple slices without seeds or core, blueberries, banana and seedless watermelon. Keep them plain (no salt, butter, garlic or onion) and keep treats to a small part of the daily diet.',
+  },
+  {
+    q: 'My dog ate something toxic. What should I do?',
+    a: 'Call your vet, an emergency clinic or a pet poison hotline right away, even if your dog seems fine; some poisons take hours to show signs. In the US: ASPCA Animal Poison Control (888) 426-4435 or Pet Poison Helpline (855) 764-7661 (both may charge a fee). Have the food, the amount, the time and your dog’s weight ready. Don’t make your dog vomit unless a vet tells you to.',
+  },
+  {
+    q: 'What does “careful” mean in the checker?',
+    a: '“Careful” means the food is only OK in a certain form or amount: for example cooked and boneless, with the pits or seeds removed, plain and unsalted, or only a small taste now and then. Where the sources disagree, we also say careful and explain why.',
+  },
+  {
+    q: 'Where does this information come from?',
+    a: 'Every food links to the page we based it on, from the ASPCA Animal Poison Control Center, the American Kennel Club, PDSA, Pet Poison Helpline, the Merck Veterinary Manual and similar veterinary and animal-welfare sources. It is general guidance for healthy dogs; dogs with health conditions (pancreatitis, kidney disease, allergies, diabetes) may need different rules, so ask your vet.',
+  },
+];
+---
+<ToolLayout
+  slug="can-my-dog-eat"
+  name="Can My Dog Eat…? Food Checker"
+  title={`Can My Dog Eat It? Safe & Toxic Foods Checker (${count} Foods) | Dogtur`}
+  description={`Can dogs eat grapes, cheese, bananas or bread? Search ${count} human foods: safe, careful or toxic for dogs, why, how to serve, and the vet source for each.`}
+  h1="Can My Dog Eat…? Safe and Toxic Foods Checker"
+  lede={`Type a food to see if it is safe for your dog, why, and how to serve it. ${count} foods, each linked to the vet or poison-control source it comes from.`}
+  faq={faq}
+>
+<div class="tool-page">
+  <div class="emergency" role="note">
+    <strong>Dog already ate something dangerous?</strong> Call your vet or an emergency clinic now. US pet poison lines (a fee may apply):
+    <a href="tel:+18884264435">ASPCA (888) 426-4435</a> · <a href="tel:+18557647661">Pet Poison Helpline (855) 764-7661</a>.
+  </div>
+
+  <form id="calc" class="tool-card" novalidate role="search">
+    <div class="row">
+      <label for="q">Can my dog eat…</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. grapes, cheese, popcorn" aria-controls="sugg" aria-autocomplete="list" />
+    </div>
+    <ul id="sugg" class="sugg" role="listbox" aria-label="Matching foods" hidden></ul>
+    <button type="submit">Check this food</button>
+    <p id="error" class="error" role="alert" hidden></p>
+  </form>
+
+  <section id="result" class="tool-result" aria-live="polite" hidden>
+    <p class="badge" id="r-badge"></p>
+    <h2 id="r-title"></h2>
+    <p id="r-why"></p>
+    <p id="r-how"></p>
+    <div id="r-urgent" class="emergency" hidden>
+      <strong>Even a small amount can be dangerous.</strong> If your dog has eaten this, call your vet, an emergency clinic or
+      a pet poison line now, even if your dog seems fine. Don’t make your dog vomit unless a vet tells you to.
+    </div>
+    <p id="r-extra"></p>
+    <p class="note" id="r-source"></p>
+    <p class="share"><button type="button" id="copy" class="linklike">Copy a link to this answer</button> <span id="copied" role="status"></span></p>
+  </section>
+
+  <p class="counts">
+    <span class="pill yes">Yes: {n('yes')}</span>
+    <span class="pill caution">Careful: {n('caution')}</span>
+    <span class="pill no">No: {n('no')}</span>
+  </p>
+
+  <h2>All {count} foods, by type</h2>
+  <p>Tap a group to open it. <strong>Yes</strong> = fine plain and in small amounts. <strong>Careful</strong> = only in a certain form or amount. <strong>No</strong> = toxic or dangerous.</p>
+  {groups.map((g) => (
+    <details class="food-group">
+      <summary>{g.label} <span class="muted">({g.foods.length})</span></summary>
+      <table class="food-table">
+        <thead><tr><th scope="col">Food</th><th scope="col">Can dogs eat it?</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          {g.foods.map((f) => (
+            <tr id={`food-${f.slug}`}>
+              <td><a href={`?food=${f.slug}#result`} data-food={f.slug}>{f.name}</a></td>
+              <td><span class={`pill ${f.verdict}`}>{LABEL[f.verdict]}</span></td>
+              <td>{f.why} <a href={f.source} rel="noopener" target="_blank" class="src">({orgOf(f.source)})</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
+  ))}
+
+  <h2>The foods that cause the most emergencies</h2>
+  <p>
+    Poison-control centres single out a short list that can do serious harm even in small amounts:
+    {urgent.join(', ')}. Keep these out of reach, warn visitors and children, and check labels for
+    <strong>xylitol</strong> (also called birch sugar), which turns up in sugar-free gum, sweets, baked goods and some peanut butters.
+    The <a href={ASPCA} rel="noopener" target="_blank">ASPCA’s list of people foods to avoid</a> is a good one to print for the fridge.
+    If chocolate is the problem, our <a href="/tools/dog-chocolate-toxicity-calculator/">chocolate toxicity calculator</a> estimates the risk from the type, the amount and your dog’s weight.
+  </p>
+
+  <h2>How to give “people food” safely</h2>
+  <ul>
+    <li><strong>Plain only.</strong> Most trouble comes from what is added: salt, butter, oil, garlic, onion, spices and sauces.</li>
+    <li><strong>Small amounts.</strong> Treats, including fruit and vegetables, should be a small part of what your dog eats in a day; work out the daily total with our <a href="/tools/dog-calorie-calculator/">dog calorie calculator</a>.</li>
+    <li><strong>Remove the hard bits.</strong> Pits, stones, seeds, cores, corn cobs and cooked bones can choke or block the gut.</li>
+    <li><strong>One new food at a time.</strong> Some dogs get an upset stomach or have allergies; stop if you see vomiting, diarrhoea or itching.</li>
+    <li><strong>Check with your vet first</strong> if your dog has pancreatitis, kidney disease, diabetes or a food allergy. Fatty and salty foods are a common trigger; see our guides to <a href="/senior-dog-nutrition/best-dog-food-for-allergies-and-yeast-infection/">food for allergies</a> and <a href="/senior-dog-nutrition/best-high-fiber-dog-food/">high-fiber dog food</a>.</li>
+  </ul>
+
+  <h2>Related guides and tools</h2>
+  <ul>
+    <li><a href="/tools/dog-chocolate-toxicity-calculator/">Dog chocolate toxicity calculator</a>: dog ate chocolate? Estimate the risk.</li>
+    <li><a href="/senior-dog-nutrition/how-to-cook-beef-liver-for-dogs/">How to cook beef liver for dogs</a>: a safe homemade treat.</li>
+    <li><a href="/tools/dog-calorie-calculator/">Dog calorie calculator</a>: how much to feed, treats included.</li>
+    <li><a href="/tools/">All free dog tools</a>.</li>
+  </ul>
+</div>
+</ToolLayout>
+
+<script>
+  import { findFood, suggest, bySlug } from '../../lib/dog-foods.mjs';
+
+  type Food = ReturnType<typeof bySlug> & {};
+  const form = document.getElementById('calc') as HTMLFormElement;
+  const input = document.getElementById('q') as HTMLInputElement;
+  const list = document.getElementById('sugg') as HTMLUListElement;
+  const err = document.getElementById('error') as HTMLParagraphElement;
+  const out = document.getElementById('result') as HTMLElement;
+  const set = (id: string, t: string) => ((document.getElementById(id) as HTMLElement).textContent = t);
+  const BADGE: Record<string, string> = { yes: 'Yes, in moderation', caution: 'Careful: only sometimes', no: 'No: dangerous for dogs' };
+  const TITLE: Record<string, (n: string) => string> = {
+    yes: (n) => `Yes, dogs can eat ${n.toLowerCase()}`,
+    caution: (n) => `Dogs can have ${n.toLowerCase()} only with care`,
+    no: (n) => `No, dogs should not eat ${n.toLowerCase()}`,
+  };
+  const EXTRA: Record<string, [string, string]> = {
+    chocolate: ['/tools/dog-chocolate-toxicity-calculator/', 'Estimate the risk with our chocolate toxicity calculator'],
+  };
+
+  function show(f: Food) {
+    const badge = document.getElementById('r-badge') as HTMLElement;
+    badge.textContent = f.urgent ? 'No: emergency if eaten' : BADGE[f.verdict];
+    badge.className = `badge ${f.verdict}`;
+    out.dataset.verdict = f.verdict;
+    set('r-title', TITLE[f.verdict](f.name));
+    set('r-why', f.why);
+    set('r-how', f.how ? `How: ${f.how}` : '');
+    (document.getElementById('r-how') as HTMLElement).hidden = !f.how;
+    (document.getElementById('r-urgent') as HTMLElement).hidden = !f.urgent;
+    const extra = document.getElementById('r-extra') as HTMLElement;
+    extra.replaceChildren();
+    const e = Object.entries(EXTRA).find(([k]) => f.slug.startsWith(k))?.[1];
+    if (e) extra.append(Object.assign(document.createElement('a'), { href: e[0], textContent: `${e[1]} →` }));
+    extra.hidden = !e;
+    const src = document.getElementById('r-source') as HTMLElement;
+    src.replaceChildren('Source: ', Object.assign(document.createElement('a'), { href: f.source, textContent: new URL(f.source).hostname.replace(/^www\./, ''), rel: 'noopener', target: '_blank' }), '. General guidance for healthy dogs; ask your vet if your dog has a health condition.');
+    err.hidden = true;
+    out.hidden = false;
+    list.hidden = true;
+    history.replaceState(null, '', `?food=${f.slug}#result`);
+  }
+
+  function renderSugg() {
+    const s = suggest(input.value, 8);
+    list.replaceChildren(...s.map((f) => {
+      const li = document.createElement('li');
+      const b = Object.assign(document.createElement('button'), { type: 'button', textContent: f.name, className: `sugg-btn ${f.verdict}` });
+      b.setAttribute('role', 'option');
+      b.addEventListener('click', () => { input.value = f.name; show(f); out.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+      li.append(b);
+      return li;
+    }));
+    list.hidden = s.length === 0;
+  }
+  input.addEventListener('input', renderSugg);
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const s = suggest(input.value, 8);
+    const f = findFood(input.value) ?? (s.length === 1 ? s[0] : null);
+    if (!f && s.length > 1) {
+      renderSugg();
+      err.textContent = 'Which one do you mean? Pick a food above.';
+      err.hidden = false;
+      out.hidden = true;
+    } else if (f) {
+      show(f);
+      out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } else {
+      err.textContent = input.value.trim()
+        ? `We don’t have “${input.value.trim()}” yet. Check the lists below, or ask your vet before sharing it.`
+        : 'Type a food first, for example grapes or cheese.';
+      err.hidden = false;
+      out.hidden = true;
+    }
+  });
+
+  // Table links: show the answer at the top without a page reload.
+  document.querySelectorAll<HTMLAnchorElement>('a[data-food]').forEach((a) =>
+    a.addEventListener('click', (ev) => {
+      const f = bySlug(a.dataset.food ?? '');
+      if (!f) return;
+      ev.preventDefault();
+      input.value = f.name;
+      show(f);
+      out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }),
+  );
+
+  document.getElementById('copy')?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      set('copied', 'Link copied.');
+    } catch {
+      set('copied', 'Copy the address from your browser bar.');
+    }
+  });
+
+  const start = bySlug(new URLSearchParams(location.search).get('food') ?? '');
+  if (start) { input.value = start.name; show(start); }
+</script>
+
+<style>
+  .emergency { background: var(--warn-soft); border-left: 4px solid var(--warn); padding: .7rem .9rem; border-radius: 8px; margin: 0 0 1rem; font-size: .95rem; }
+  .emergency a { color: var(--warn); font-weight: 600; }
+  .tool-result .emergency { margin: .8rem 0; }
+  .tool-page .tool-result[data-verdict='no'] { background: #fdf1ec; }
+  .tool-page .tool-result[data-verdict='caution'] { background: #fdf8ea; }
+  .sugg { list-style: none; padding: 0; margin: -.4rem 0 1rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+  .tool-page .sugg-btn { width: auto; padding: .35rem .7rem; font-size: .9rem; font-weight: 500; border-radius: 999px; background: #fff; color: var(--ink, #222); border: 1px solid #d9d9d9; }
+  .tool-page .sugg-btn.yes { border-color: #8cc5a0; }
+  .tool-page .sugg-btn.caution { border-color: #e2b862; }
+  .tool-page .sugg-btn.no { border-color: #e08f75; }
+  .badge { display: inline-block; font-weight: 700; padding: .25rem .7rem; border-radius: 999px; margin: 0 0 .4rem; font-size: .9rem; }
+  .pill { display: inline-block; font-weight: 600; font-size: .82rem; padding: .1rem .55rem; border-radius: 999px; white-space: nowrap; }
+  .yes { background: #e3f3e8; color: #1f6b3d; }
+  .caution { background: #fdf3dc; color: #8a5a00; }
+  .no { background: #fbe4dc; color: #a33a17; }
+  .counts { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.2rem 0 0; }
+  .food-group { border: 1px solid #e5e5e5; border-radius: 10px; margin: .6rem 0; padding: .2rem .9rem; background: #fff; }
+  .food-group summary { cursor: pointer; font-weight: 600; padding: .6rem 0; }
+  .food-group .muted { color: var(--muted); font-weight: 400; }
+  .food-table td:first-child { font-weight: 600; }
+  .src { font-size: .85rem; color: var(--muted); }
+  .linklike { background: none !important; color: var(--accent) !important; border: 0; padding: 0 !important; text-decoration: underline; cursor: pointer; font: inherit; width: auto !important; }
+  [hidden] { display: none !important; }
+</style>

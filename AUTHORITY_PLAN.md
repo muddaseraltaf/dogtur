@@ -5,9 +5,9 @@ Started 12 Nov 2026. Continuous project.
 **Every session:** (1) read "NEXT UP" below, (2) do it, (3) tick it in the Roadmap, (4) add one dated line to the Log, (5) move NEXT UP to the next open item. When Muddaser asks "what's next?", answer from NEXT UP + Roadmap.
 
 ## NEXT UP (updated 26 Nov 2026)
-1. **Indexing, next morning:** Day 2 list from #13 dog umbrella (NOT on Google; quota hit there 30 Nov), then golden brush, allergies, ramps, beds, hypothyroidism, senior health guide, what-age, then Day 3 leftovers (ramp calc, /tools/, recommended products, beef liver). Already requested through 30 Nov: everything new or upgraded + Corgi, exercise calculator, Chihuahua, Rottweiler.
+1. **Indexing, next morning:** /tools/can-my-dog-eat/ (new 30 Nov), then Day 2 list from #13 dog umbrella (NOT on Google; quota hit there 30 Nov), then golden brush, allergies, ramps, beds, hypothyroidism, senior health guide, what-age, then Day 3 leftovers (ramp calc, /tools/, recommended products, beef liver). Already requested through 30 Nov: everything new or upgraded + Corgi, exercise calculator, Chihuahua, Rottweiler.
 2. **29 Nov Search Console check** (Week 2): age calculator CTR after new title (was 1,044 impressions, 8 clicks site-wide), joint (19.8) and less-poop positions, which requested pages got indexed.
-3. **Tools: next = week 2 "Can my dog eat…?" checker** (Tools plan). Exercise calculator live 30 Nov; indexing requested 30 Nov.
+3. **Tools: next = week 3 crate size + harness/collar size finder** (Tools plan). "Can my dog eat" checker live 30 Nov: request indexing for /tools/can-my-dog-eat/ first next time. Grow it toward 150+ foods (missing: pizza, mint, basil, oregano, rosemary, turmeric, fries: no source opened yet).
 4. Affiliate rule (27 Nov): every product name in a table, "worth considering" list and Top picks box links to Amazon; new buying guides get `picks:` frontmatter; `npm run audit` fails on any Amazon link without the tag or rel="sponsored".
 5. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
 Search Console: m321 Chrome, property **URL-prefix `https://dogtur.com/`** (the `sc-domain:` property is NOT verified).
@@ -173,7 +173,7 @@ Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 
 ## Tools plan (rewritten 29 Nov 2026: Muddaser wants dogtur to be THE place for dog + puppy tools)
 Goal: cover almost every useful dog/puppy tool, each one better than what ranks now, so people come to dogtur to use them. Pace: **1 new tool every week** (the "Add" slot in the weekly routine) → 12+ tools by mid-Feb, 25+ by mid-2027.
 
-**Live (5):** calorie & feeding (12 Nov) · age + Lap Day (12 Nov, Lap Day 26 Nov) · ramp (12 Nov) · chocolate toxicity (26 Nov) · exercise (30 Nov).
+**Live (6):** calorie & feeding (12 Nov) · age + Lap Day (12 Nov, Lap Day 26 Nov) · ramp (12 Nov) · chocolate toxicity (26 Nov) · exercise (30 Nov) · can my dog eat (30 Nov).
 
 **Research 29 Nov (how we chose).** Market scan of Omni, Dogster, Purina, Royal Canin, Chewy, MiniWebtool, InchCalculator, MoneyGeek etc. + our own Search Console. Search volumes could NOT be verified (keyword tools need a login), so ranking = our Search Console demand + how thin the competition is + Amazon fit + effort. Crowded already: dog age, calorie, puppy weight, heat/whelping, name generators, breed quizzes, quality-of-life, cost of owning, raw feeding. Thin or poor: dog exercise, hot pavement, interactive "can my dog eat X", xylitol/grape risk, body condition, crate/harness sizing, consistent dementia score, puppy vaccine planner. Signal we already own: Search Console shows us for "dog exercise calculator", "dog walk calculator", "how much exercise does my dog need calculator" (no tool yet), plus "dog life expectancy/lifespan calculator" and "lap day calculator".
 
@@ -183,7 +183,7 @@ Goal: cover almost every useful dog/puppy tool, each one better than what ranks 
 | Wk | Tool | Why now | Source / data | Effort |
 |---|---|---|---|---|
 | 1 | ✅ LIVE 30 Nov: Dog exercise / walk calculator (minutes per day by breed group, age, health) ✱ | We already get impressions for it; almost no real tool exists | AKC/PDSA/Kennel Club guidance by breed group | S |
-| 2 | "Can my dog eat…?" checker (search 150+ foods: safe / limit / toxic + why) | Huge long-tail search, no sourced interactive version; feeds chocolate tool | ASPCA, Pet Poison Helpline, Merck, AKC | M |
+| 2 | ✅ LIVE 30 Nov: "Can my dog eat…?" checker (search 150+ foods: safe / limit / toxic + why) | Huge long-tail search, no sourced interactive version; feeds chocolate tool | ASPCA, Pet Poison Helpline, Merck, AKC | M |
 | 3 | Crate size + harness/collar size finder ✱ | Purchase intent, only static charts exist | Maker size charts, length+height rule | S |
 | 4 | Body condition score (pick the picture, 9-point) → ideal weight → links calorie tool ✱ | Only charts exist; makes the calorie tool better | WSAVA / AAHA BCS | M |
 | 5 | Xylitol + grape/raisin risk (joins the chocolate "poison" family) | No xylitol calculator found anywhere | Merck Vet Manual, ASPCA | S |
@@ -218,3 +218,4 @@ Goal: cover almost every useful dog/puppy tool, each one better than what ranks 
 - 29 Nov 2026: Muddaser asked for many high-quality dog/puppy tools. Market + Search Console research done; Tools plan rewritten (12-week build order, quality bar, later/API lists). Next tool: dog exercise calculator.
 - 30 Nov 2026: Tool #5 live: dog exercise calculator (11df5b7), 37 breeds from Royal Kennel Club bands, puppy rule capped at adult band, seniors, shareable link. Fixed: homepage .tool-card class had squashed all calculator forms on phones since 29 Nov.
 - 30 Nov 2026: indexing sent for 4: Corgi, exercise calculator, Chihuahua (all three not on Google), Rottweiler. Quota Exceeded at dog umbrella (not on Google).
+- 30 Nov 2026: Tool #6 live: "Can my dog eat…?" checker (/tools/can-my-dog-eat/): 139 foods (yes 32 / careful 55 / no 52, 21 urgent), each with the ASPCA/AKC/PPH/PDSA/Dogs Trust/MSD page it came from; search handles questions, plurals, UK names; ambiguous searches ask; full A–Z table by category; links in from chocolate calc, trash cans, beef liver, hub, homepage, llms.txt. Data in src/lib/dog-foods-data.mjs. Sources disagree (set "careful"): nutmeg, avocado, ham, hot dog, shop mushrooms, raw bones, raw meat.

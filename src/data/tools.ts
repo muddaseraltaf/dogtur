@@ -9,6 +9,12 @@ export const TOOLS: Tool[] = [
     blurb: 'Daily calories, cups per day and per meal from weight, life stage and the kcal per cup on your bag.',
   },
   {
+    href: '/tools/can-my-dog-eat/',
+    name: 'Can My Dog Eat…? Food Checker',
+    icon: '🍇',
+    blurb: 'Search human foods: safe, careful or toxic for dogs, why, how to serve it, and the vet source for each.',
+  },
+  {
     href: '/tools/dog-age-calculator/',
     name: 'Dog Age Calculator',
     icon: '🎂',
