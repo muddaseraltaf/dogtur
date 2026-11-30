@@ -164,6 +164,9 @@ Sizing a ramp for the bed, sofa or car? Our free [dog ramp calculator](/tools/do
 
 Many arthritic dogs stiffen up in cold, wet weather. A [dog umbrella](/senior-dog-gear/best-dog-umbrella/) or a raincoat keeps a small senior dry on short walks.
 
+
+How long should those walks be? Our [dog exercise calculator](/tools/dog-exercise-calculator/) turns breed, age and arthritis into a daily walk plan.
+
 ## Frequently asked questions
 
 ### Can arthritis in dogs be cured?

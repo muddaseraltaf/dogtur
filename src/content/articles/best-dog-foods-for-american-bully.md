@@ -187,6 +187,9 @@ If you are choosing between brands, ask your vet or breeder which large-breed pu
 
 Three inputs, and you should know all three: (1) label and specification analysis — guaranteed analysis, ingredient order, calorie density, and AAFCO statements; (2) aggregated owner-review data from retailers like Chewy, framed as observed review sentiment, not our findings; (3) veterinary and academic sources for the nutritional claims (AAFCO profiles, Tufts on DCM, VCA on allergy trials). Hands-on feeding trials with real dogs are planned for a future update. No manufacturer paid for placement. Some product buttons are Amazon affiliate links, which earn this site a commission at no cost to you; they did not decide which foods are listed.
 
+
+Working out how much your Bully should run as well as eat? Try our [dog exercise calculator](/tools/dog-exercise-calculator/).
+
 ## FAQ
 
 ### Is high-protein food bad for an American Bully's kidneys?

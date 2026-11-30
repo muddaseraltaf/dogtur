@@ -15,6 +15,12 @@ export const TOOLS: Tool[] = [
     blurb: 'Your dog’s age in human years by two published methods, life stage, senior onset by size, and your Lap Day.',
   },
   {
+    href: '/tools/dog-exercise-calculator/',
+    name: 'Dog Exercise Calculator',
+    icon: '🦮',
+    blurb: 'How much exercise your dog needs a day, split into walks: 37 breeds, puppies, seniors and dogs with arthritis.',
+  },
+  {
     href: '/tools/dog-ramp-calculator/',
     name: 'Dog Ramp Calculator',
     icon: '📐',

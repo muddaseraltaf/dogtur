@@ -56,6 +56,7 @@ Dogtur covers dog health and vet care, food and nutrition (including breed-by-br
 
 - [Dog Calorie & Feeding Calculator](https://dogtur.com/tools/dog-calorie-calculator/): Daily calories (RER × life-stage factor) and cups per meal from the kcal per cup on the food bag.
 - [Dog Age Calculator](https://dogtur.com/tools/dog-age-calculator/): Dog age in human years by the AKC rule and the UC San Diego epigenetic formula, plus life stage, senior onset by size, and a Lap Day calculator (when your dog catches up with your age).
+- [Dog Exercise Calculator](https://dogtur.com/tools/dog-exercise-calculator/): Daily exercise and walk plan from Royal Kennel Club breed bands (37 breeds), the 5-minute puppy rule (capped at the adult band), senior "little and often", plus flat-faced, overweight and arthritis notes.
 - [Dog Ramp Calculator](https://dogtur.com/tools/dog-ramp-calculator/): Ramp length = height ÷ sin(angle) for 18–25° slopes, with common bed, sofa and SUV heights.
 - [Dog Chocolate Toxicity Calculator](https://dogtur.com/tools/dog-chocolate-toxicity-calculator/): Methylxanthine dose (mg/kg) from chocolate type, amount and dog weight, compared with Merck Veterinary Manual thresholds (20 mild, 40–50 heart, 60+ seizures).
 

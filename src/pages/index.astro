@@ -117,10 +117,10 @@ const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
         <h2>Free dog tools</h2>
         <a class="see-all sans" href="/tools/">All tools →</a>
       </div>
-      <div class="tool-grid">
+      <div class="home-tools">
         {TOOLS.map((t) => (
-          <a class="tool-card" href={t.href}>
-            <span class="tool-icon" aria-hidden="true">{t.icon}</span>
+          <a class="home-tool" href={t.href}>
+            <span class="home-tool-icon" aria-hidden="true">{t.icon}</span>
             <h3>{t.name}</h3>
             <p>{t.blurb}</p>
           </a>

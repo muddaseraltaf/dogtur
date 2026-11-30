@@ -1,0 +1,292 @@
+---
+// How much exercise does my dog need? Math + breed data in src/lib/dog-exercise.mjs (tested).
+import ToolLayout from '../../layouts/ToolLayout.astro';
+import { BREEDS, TYPES, BANDS } from '../../lib/dog-exercise.mjs';
+
+const RKC_WALK = 'https://www.royalkennelclub.com/dogwalking';
+const PDSA_EX = 'https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/how-much-exercise-does-your-dog-need';
+const PDSA_PUP = 'https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-puppy';
+const PDSA_SENIOR = 'https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-senior-dog';
+const PDSA_BOAS = 'https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/boas-breathing-problems-in-flat-faced-dogs';
+const PDSA_ARTH = 'https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/arthritis-in-dogs';
+const AKC_SNIFF = 'https://www.akc.org/expert-advice/health/is-sniffing-a-dog-s-version-of-social-media/';
+const TAG = 'dogtur0f-20';
+const amz = (q: string) => `https://www.amazon.com/s?k=${encodeURIComponent(q).replace(/%20/g, '+')}&tag=${TAG}`;
+
+const breeds = Object.entries(BREEDS).sort((a, b) => a[1].label.localeCompare(b[1].label));
+const byBand = (band: string) => breeds.filter(([, b]) => b.band === band).map(([, b]) => b);
+
+const faq = [
+  {
+    q: 'How much exercise does a dog need a day?',
+    a: 'It depends mostly on breed. The Royal Kennel Club puts each breed in a band: toy breeds such as Yorkies, Maltese and Chihuahuas need up to 30 minutes a day; many small, medium and flat-faced breeds up to 1 hour; and working, herding and sporting breeds such as Labradors, German Shepherds and Border Collies more than 2 hours. Age and health change the picture, so use the calculator above.',
+  },
+  {
+    q: 'How long should I walk my dog?',
+    a: 'Most dogs do best with at least one or two walks a day (PDSA). For a breed that needs up to an hour, two walks of 20 to 30 minutes works well; for a high-energy breed, two walks of 45 to 60 minutes plus off-lead running or games. Older dogs usually cope better with three shorter walks.',
+  },
+  {
+    q: 'How much exercise does a puppy need?',
+    a: 'The Royal Kennel Club’s rule of thumb is five minutes of formal exercise (such as a lead walk) per month of age, up to twice a day, until the puppy is fully grown: 15 minutes at three months, 20 at four months. PDSA points out there is no scientific evidence behind the rule, so treat it as a starting point, let your puppy rest when tired, and ask your vet.',
+  },
+  {
+    q: 'How much exercise does a senior dog need?',
+    a: 'Older dogs still need regular exercise, but gentler. PDSA advises “little and often”, because joints stiffen when they have not been used for a while. Split the day into several short walks, let your dog set the pace, and cut back if your dog is stiff or sore the next day.',
+  },
+  {
+    q: 'Does sniffing count as exercise?',
+    a: 'Yes, mentally. A vet quoted by the AKC says dogs can get as tired from 20 to 30 minutes of sniffing as from an hour of walking without it. Slow, sniffy walks, snuffle mats and puzzle feeders are especially useful for older, injured or flat-faced dogs that cannot do long walks.',
+  },
+  {
+    q: 'Can a dog get too much exercise?',
+    a: 'Yes, especially young puppies, flat-faced breeds in warm weather, overweight dogs and dogs with arthritis. Watch for heavy panting, lagging behind, limping or stiffness afterwards. PDSA advises skipping the walk on very hot days rather than risking heatstroke. If in doubt, ask your vet.',
+  },
+];
+---
+<ToolLayout
+  slug="dog-exercise-calculator"
+  name="Dog Exercise Calculator"
+  title="Dog Exercise Calculator: How Much Exercise Does My Dog Need? | Dogtur"
+  description="Free dog exercise and walk calculator: daily exercise for 37 breeds (Royal Kennel Club bands), puppies (5-minute rule), seniors and dogs with arthritis, split into walks."
+  h1="Dog Exercise Calculator: How Much Exercise Does My Dog Need?"
+  lede="Pick your dog’s breed (or type), age and any health issues. You get a daily exercise target from the Royal Kennel Club’s breed bands, split into walks, with adjustments for puppies, older dogs and flat-faced breeds."
+  faq={faq}
+>
+<div class="tool-page">
+  <form id="calc" class="tool-card" novalidate>
+    <div class="row">
+      <label for="breed">Breed</label>
+      <select id="breed" name="breed">
+        <option value="">Choose a breed…</option>
+        <optgroup label="Breeds">
+          {breeds.map(([key, b]) => <option value={key}>{b.label}</option>)}
+        </optgroup>
+        <optgroup label="Mixed breed or not listed: closest type">
+          {Object.entries(TYPES).map(([key, t]) => <option value={`type:${key}`}>{t.label}</option>)}
+        </optgroup>
+      </select>
+    </div>
+    <div class="row">
+      <label for="stage">Life stage</label>
+      <select id="stage" name="stage">
+        <option value="adult">Adult</option>
+        <option value="puppy">Puppy (still growing)</option>
+        <option value="senior">Senior</option>
+      </select>
+    </div>
+    <div class="row" id="months-row" hidden>
+      <label for="months">Puppy’s age in months</label>
+      <input id="months" name="months" type="number" inputmode="numeric" min="2" max="24" step="1" placeholder="e.g. 4" />
+    </div>
+    <fieldset class="row checks">
+      <legend>Anything that applies <span class="opt">(optional)</span></legend>
+      <label><input type="checkbox" id="flat" name="flat" /> Flat-faced (short nose, noisy breathing)</label>
+      <label><input type="checkbox" id="overweight" name="overweight" /> Overweight</label>
+      <label><input type="checkbox" id="arthritis" name="arthritis" /> Arthritis, stiffness or joint problems</label>
+    </fieldset>
+    <button type="submit">Show exercise plan</button>
+    <p id="error" class="error" role="alert" hidden></p>
+  </form>
+
+  <section id="result" class="tool-result" aria-live="polite" hidden>
+    <h2 id="r-title"></h2>
+    <dl>
+      <div><dt>Daily goal</dt><dd id="r-goal"></dd></div>
+      <div><dt>Try this</dt><dd id="r-walks"></dd></div>
+      <div><dt>Mental exercise</dt><dd>Add 10–20 minutes of sniffing, a snuffle mat or a puzzle feeder: it tires dogs out too.</dd></div>
+    </dl>
+    <ul id="r-notes" class="r-notes"></ul>
+    <p class="note" id="r-source"></p>
+    <p class="share"><button type="button" id="copy" class="linklike">Copy a link to this plan</button> <span id="copied" role="status"></span></p>
+  </section>
+
+  <h2>How much exercise does a dog need?</h2>
+  <p>
+    Breed matters most. The <a href="https://www.royalkennelclub.com/search/breeds-a-to-z/" rel="noopener" target="_blank">Royal Kennel Club</a>
+    gives every breed an exercise band, and those bands are what this calculator starts from.
+    <a href={PDSA_EX} rel="noopener" target="_blank">PDSA</a> adds that most dogs need at least one or two walks a day.
+    The bands below are for healthy adults; puppies, seniors and dogs with health problems need a different plan.
+  </p>
+  <table>
+    <thead><tr><th scope="col">Exercise band (Royal Kennel Club)</th><th scope="col">Breeds</th></tr></thead>
+    <tbody>
+      {(['b30', 'b60', 'b120'] as const).map((band) => (
+        <tr><td>{BANDS[band].label}</td><td>{byBand(band).map((b) => b.label).join(', ')}</td></tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="small-note">Cane Corso is not on the Royal Kennel Club site; its band comes from <a href="https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/cane-corso" rel="noopener" target="_blank">PDSA</a> (at least 2 hours a day). Breed bands checked 30 November 2026.</p>
+
+  <h2>Puppies: the five-minute rule</h2>
+  <p>
+    The Royal Kennel Club’s <a href={RKC_WALK} rel="noopener" target="_blank">rule of thumb</a> is five minutes of
+    <em>formal</em> exercise (lead walks, not free play in the garden) per month of age, up to twice a day, until your puppy
+    is fully grown. A three-month-old gets up to 15 minutes twice a day; a four-month-old, 20. Two honest caveats:
+    <a href={PDSA_PUP} rel="noopener" target="_blank">PDSA</a> says there is no scientific evidence behind the rule, and for
+    small breeds it can add up to more than the adult band, so the calculator never goes above the breed’s adult limit.
+    Let your puppy stop when tired and keep training and sniffing in the mix.
+  </p>
+
+  <h2>Older dogs: little and often</h2>
+  <p>
+    <a href={PDSA_SENIOR} rel="noopener" target="_blank">PDSA</a> advises keeping exercise “regular and gentle” for senior
+    dogs, little and often, because joints stiffen when they rest too long. The calculator splits the day into three
+    shorter walks. If your dog is stiff or sore the next day, cut back and talk to your vet. For dogs with
+    <a href={PDSA_ARTH} rel="noopener" target="_blank">arthritis</a>, keeping slim and getting regular, sensible exercise
+    both help; hydrotherapy is easy on the joints. See our <a href="/senior-dog-mobility/senior-dog-mobility-guide/">senior dog mobility guide</a>
+    and, for dogs that struggle with the car or sofa, the <a href="/tools/dog-ramp-calculator/">dog ramp calculator</a>.
+  </p>
+
+  <h2>Flat-faced dogs and hot weather</h2>
+  <p>
+    Pugs, French Bulldogs, Bulldogs, Boston Terriers and Shih Tzus overheat easily. <a href={PDSA_BOAS} rel="noopener" target="_blank">PDSA</a>
+    advises short walks only at the coolest times on hot days, and skipping the walk altogether if it is too hot all day,
+    because too much exercise can make their airways swell. Swap the walk for indoor sniffing games on those days.
+  </p>
+
+  <h2>Overweight dogs</h2>
+  <p>
+    Exercise helps, but food matters more for weight loss. Build walks up gradually, and avoid ball-chasing: PDSA notes
+    that the quick starts and sudden stops strain the joints of overweight dogs. Work out how much to feed with our
+    <a href="/tools/dog-calorie-calculator/">dog calorie calculator</a>, using your dog’s target weight.
+  </p>
+
+  <h2>Mental exercise counts too</h2>
+  <p>
+    A vet quoted by the <a href={AKC_SNIFF} rel="noopener" target="_blank">AKC</a> says dogs can be as tired after 20 to 30
+    minutes of sniffing as after an hour of walking without it. Slow “sniffari” walks, scatter-feeding, a
+    <a href={amz('snuffle mat for dogs')} rel="nofollow sponsored noopener" target="_blank" class="amazon-link">snuffle mat</a> or a
+    <a href={amz('dog puzzle feeder')} rel="nofollow sponsored noopener" target="_blank" class="amazon-link">puzzle feeder</a>
+    are ideal for rainy days, older dogs and flat-faced breeds.
+  </p>
+
+  <h2>Related guides and tools</h2>
+  <ul>
+    <li><a href="/senior-dog-gear/best-waterproof-dog-collars/">Waterproof dog collars</a> that don’t stay wet and smelly after rainy walks.</li>
+    <li><a href="/senior-dog-mobility/best-joint-supplements-senior-dogs/">Joint supplements for senior dogs</a>: what the evidence says.</li>
+    <li><a href="/tools/dog-age-calculator/">Dog age calculator</a>: is your dog a senior yet for its size?</li>
+    <li><a href="/tools/">All free dog tools</a>.</li>
+  </ul>
+</div>
+</ToolLayout>
+
+<script>
+  import { calculateExercise, BREEDS, TYPES } from '../../lib/dog-exercise.mjs';
+
+  const form = document.getElementById('calc') as HTMLFormElement;
+  const err = document.getElementById('error') as HTMLParagraphElement;
+  const out = document.getElementById('result') as HTMLElement;
+  const breedSel = document.getElementById('breed') as HTMLSelectElement;
+  const stageSel = document.getElementById('stage') as HTMLSelectElement;
+  const monthsRow = document.getElementById('months-row') as HTMLElement;
+  const flatBox = document.getElementById('flat') as HTMLInputElement;
+  const set = (id: string, t: string) => ((document.getElementById(id) as HTMLElement).textContent = t);
+
+  const syncStage = () => (monthsRow.hidden = stageSel.value !== 'puppy');
+  const syncFlat = () => {
+    const v = breedSel.value;
+    flatBox.checked = v.startsWith('type:') ? Boolean(TYPES[v.slice(5) as keyof typeof TYPES]?.flat) : Boolean(BREEDS[v as keyof typeof BREEDS]?.flat);
+  };
+  stageSel.addEventListener('change', syncStage);
+  breedSel.addEventListener('change', syncFlat);
+
+  const NOTES: Record<string, string> = {
+    flat: 'Flat-faced: walk at the coolest times of day, keep the pace easy, and skip the walk on hot days (PDSA). Indoor sniffing games are a good swap.',
+    overweight: 'Overweight: build walks up slowly, skip ball-chasing to protect the joints, and cut calories too; exercise alone rarely slims a dog.',
+    arthritis: 'Arthritis or stiffness: short, regular, gentle walks on soft ground beat one long one. Ask your vet about pain relief and whether hydrotherapy would help.',
+  };
+
+  function show(params: URLSearchParams) {
+    const v = params.get('breed') ?? '';
+    const r = calculateExercise({
+      breed: v && !v.startsWith('type:') ? v : undefined,
+      type: v.startsWith('type:') ? v.slice(5) : undefined,
+      stage: params.get('stage') ?? 'adult',
+      months: params.get('months') ?? undefined,
+      overweight: params.get('overweight') === '1',
+      arthritis: params.get('arthritis') === '1',
+      flatFaced: params.get('flat') === '1',
+    });
+    const who = r.breedLabel ?? 'Your dog';
+    const w = r.walks;
+    const range = w.each[0] === w.each[1] ? `${w.each[0]}` : `${w.each[0]}–${w.each[1]}`;
+    if (r.stage === 'puppy') {
+      set('r-title', `${who} puppy: up to ${w.each[0]} minutes, twice a day`);
+      set('r-goal', `Up to ${r.perDay.max} minutes of walks a day, plus free play and naps`);
+      set('r-walks', `${w.count} short lead walks of up to ${range} minutes` + (r.puppyRule?.capped ? ` (the 5-minute rule gives ${r.puppyRule.rule}, but that is more than the adult limit for this breed)` : ''));
+    } else {
+      set('r-title', `${who}${r.stage === 'senior' ? ' (senior)' : ''}: ${r.bandLabel.toLowerCase()}`);
+      set('r-goal', r.perDay.max ? `${r.bandLabel}${r.stage === 'senior' ? ', gently and little and often' : ''}` : `${r.bandLabel}${r.stage === 'senior' ? ', at a gentle pace your dog chooses' : ''}`);
+      set('r-walks', `${w.count} walks of ${range} minutes` + (w.extra && r.stage !== 'senior' ? `, ${w.extra}` : ''));
+    }
+    const notes = document.getElementById('r-notes') as HTMLUListElement;
+    notes.replaceChildren(...r.notes.map((n) => Object.assign(document.createElement('li'), { textContent: NOTES[n] })));
+    const src = document.getElementById('r-source') as HTMLElement;
+    src.replaceChildren();
+    if (r.source) {
+      src.append('Breed band from ');
+      src.append(Object.assign(document.createElement('a'), { href: r.source, textContent: r.source.includes('pdsa') ? 'PDSA' : `the Royal Kennel Club page for the ${r.breedLabel}`, rel: 'noopener', target: '_blank' }));
+      src.append('. A guide for healthy dogs, not a prescription: your vet knows your dog.');
+    } else {
+      src.textContent = 'Based on the Royal Kennel Club band for breeds of this type. A guide for healthy dogs, not a prescription: your vet knows your dog.';
+    }
+    err.hidden = true;
+    out.hidden = false;
+  }
+
+  function paramsFromForm() {
+    const fd = new FormData(form);
+    const p = new URLSearchParams();
+    p.set('breed', String(fd.get('breed') ?? ''));
+    p.set('stage', String(fd.get('stage') ?? 'adult'));
+    if (fd.get('stage') === 'puppy') p.set('months', String(fd.get('months') ?? ''));
+    for (const k of ['flat', 'overweight', 'arthritis']) if (fd.get(k)) p.set(k, '1');
+    return p;
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const p = paramsFromForm();
+    try {
+      show(p);
+      history.replaceState(null, '', `?${p}#result`);
+      out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (x) {
+      err.textContent = x instanceof Error ? x.message : 'Please check your entries.';
+      err.hidden = false;
+      out.hidden = true;
+    }
+  });
+
+  document.getElementById('copy')?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      set('copied', 'Link copied.');
+    } catch {
+      set('copied', 'Copy the address from your browser bar.');
+    }
+  });
+
+  // Open a shared plan: prefill the form from the link and show the result.
+  const start = new URLSearchParams(location.search);
+  if (start.get('breed')) {
+    breedSel.value = start.get('breed') ?? '';
+    stageSel.value = start.get('stage') ?? 'adult';
+    (document.getElementById('months') as HTMLInputElement).value = start.get('months') ?? '';
+    for (const k of ['flat', 'overweight', 'arthritis']) (document.getElementById(k) as HTMLInputElement).checked = start.get(k) === '1';
+    try { show(start); } catch { /* bad link: leave the form for the user */ }
+  }
+  syncStage();
+</script>
+
+<style>
+  .checks { border: 0; padding: 0; margin: 0 0 1rem; }
+  .checks legend { font-weight: 600; margin-bottom: .35rem; padding: 0; }
+  .tool-page .checks label { display: flex; gap: .5rem; align-items: center; font-weight: 400; margin: .3rem 0; }
+  .tool-page .checks input { width: auto; }
+  .r-notes { margin: .8rem 0 0; padding-left: 1.1rem; }
+  .r-notes li { margin: .3rem 0; }
+  .r-notes:empty { display: none; }
+  .linklike { background: none !important; color: var(--accent) !important; border: 0; padding: 0 !important; text-decoration: underline; cursor: pointer; font: inherit; width: auto !important; }
+  .small-note { font-size: .88rem; color: var(--muted); }
+</style>

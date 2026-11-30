@@ -172,6 +172,9 @@ There is no single right amount. Start with the feeding guide on the bag for you
 
 Not sure how much to feed? Our free [dog calorie calculator](/tools/dog-calorie-calculator/) turns your dog's weight and the kcal per cup on the bag into cups per day.
 
+
+Exercise matters too, but carefully for a flat-faced breed: our [dog exercise calculator](/tools/dog-exercise-calculator/) gives a Frenchie walk plan with hot-weather advice.
+
 ## FAQ
 
 ### What is the best dog food for a French Bulldog?

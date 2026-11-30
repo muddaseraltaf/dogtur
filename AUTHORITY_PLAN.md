@@ -5,10 +5,11 @@ Started 12 Nov 2026. Continuous project.
 **Every session:** (1) read "NEXT UP" below, (2) do it, (3) tick it in the Roadmap, (4) add one dated line to the Log, (5) move NEXT UP to the next open item. When Muddaser asks "what's next?", answer from NEXT UP + Roadmap.
 
 ## NEXT UP (updated 26 Nov 2026)
-1. **Indexing, first thing on 29 Nov** (quota is shared and runs out after ~3 when other sites go first; send as early as possible): chocolate calculator, puppy shampoo, age calculator (Lap Day), less-poop, joint supplements, then French Bulldog + calorie calculator (both already on Google, refresh only), then Day 2 list, Corgi, beef liver. Every buying guide changed on 27 Nov (Top picks box), so refreshes help but new pages come first.
+1. **Indexing, next morning (30 Nov):** Corgi first (NOT on Google yet), then the Day 2 list. Already requested: everything new or upgraded through 29 Nov (chocolate, puppy shampoo, age calc, less-poop, joint, homepage, French Bulldog, calorie calc, Maltese, Boston, American Bully). Beef liver is already on Google.
 2. **29 Nov Search Console check** (Week 2): age calculator CTR after new title (was 1,044 impressions, 8 clicks site-wide), joint (19.8) and less-poop positions, which requested pages got indexed.
-3. Affiliate rule (27 Nov): every product name in a table, "worth considering" list and Top picks box links to Amazon; new buying guides get `picks:` frontmatter; `npm run audit` fails on any Amazon link without the tag or rel="sponsored".
-4. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
+3. **Tools: build week 1 = dog exercise calculator** (Tools plan), then one tool per week.
+4. Affiliate rule (27 Nov): every product name in a table, "worth considering" list and Top picks box links to Amazon; new buying guides get `picks:` frontmatter; `npm run audit` fails on any Amazon link without the tag or rel="sponsored".
+5. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
 Search Console: m321 Chrome, property **URL-prefix `https://dogtur.com/`** (the `sc-domain:` property is NOT verified).
 
 ## Snapshot 12 Nov 2026 (Search Console)
@@ -116,11 +117,11 @@ Goal: more pages on Google page 1 for searches dogtur already shows for, then wi
 
 **KPIs** (baseline 21 Nov): indexed pages 46 · clicks per week 7 · impressions per week ~1,410 · pages averaging top 10: 1 (less-poop, 10.2) · tools 3 · live posts 36 (incl. tools).
 Latest (26 Nov): impressions per week 2,973 · clicks per week 8 · age calculator at pos 9.9 · tools 4 · live posts 38 (incl. tools).
-Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 6 tools.
+Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 12+ tools (see Tools plan).
 
 **Standing weekly routine**
 - Index: every new or substantially updated page gets a Request indexing, first thing in the morning, max ~8 a day (shared quota).
-- Add: 2 new posts a week (or 1 post + 1 tool). Topic must come from Search Console demand or sit next to an existing cluster.
+- Add: 1 new tool a week (Tools plan build order) + 1 new post a week. Topic must come from Search Console demand or sit next to an existing cluster.
 - Interlink: every new page gets links FROM 3+ related existing pages, and links TO its hub, siblings and a relevant tool.
 - Improve: 1–2 existing pages a week to UPGRADE_STANDARD.md, chosen from Search Console: position 8–20 first (closest to page 1), then "crawled, not indexed".
 - Measure: Search Console check every 2 weeks (dates below); update KPIs and the Log.
@@ -128,7 +129,7 @@ Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 
 ### Month 1
 **Week 1 (21–27 Nov)**
 - [x] Indexing Day 1: homepage, high-fiber (21 Nov; quota then ran out)
-- [ ] Indexing: rest of Day 1 (8), Day 2 (10), Day 3 (5). 26 Nov: trash cans, collars, Yorkies sent; quota hit at Maltese. 28 Nov: Maltese (was not on Google), Boston, American Bully (was not on Google) sent; quota hit at French Bulldog
+- [ ] Indexing: rest of Day 1 (8), Day 2 (10), Day 3 (5). 26 Nov: trash cans, collars, Yorkies sent; quota hit at Maltese. 28 Nov: Maltese (was not on Google), Boston, American Bully (was not on Google) sent; quota hit at French Bulldog. 29 Nov: 8 sent (chocolate + puppy shampoo, both new to Google; age calc, less-poop, joint, homepage, French Bulldog, calorie calc); quota hit at Corgi
 - [x] New post: how to cook beef liver for dogs; 301 repointed (21 Nov)
 - [x] New post: best dog food for Corgis; 301 repointed (21 Nov)
 - [x] Section pages: drop leftover "aging dogs" wording (21 Nov)
@@ -169,30 +170,37 @@ Targets by mid-Feb: indexed 70+ · clicks per week 50+ · 8+ pages in top 10 · 
 - Author name yes/no + real-dog photos (trust signals Google weighs on pet health and product pages)
 - Approval before any outreach email is sent
 
-## Tools backlog (ranked: demand × fit with existing traffic × effort)
-Free = pure code, no API. API = needs a key (key goes in Cloudflare env, never in the page).
+## Tools plan (rewritten 29 Nov 2026: Muddaser wants dogtur to be THE place for dog + puppy tools)
+Goal: cover almost every useful dog/puppy tool, each one better than what ranks now, so people come to dogtur to use them. Pace: **1 new tool every week** (the "Add" slot in the weekly routine) → 12+ tools by mid-Feb, 25+ by mid-2027.
 
-| # | Tool | Why | Type |
-|---|---|---|---|
-| 1 | ✅ LIVE 12 Nov: Dog food calorie & feeding calculator (weight, age, activity, kcal/cup on the bag) | Feeds every food page we rank for | Free |
-| 2 | ✅ LIVE 12 Nov: Dog age in human years (breed-size based, not ×7) | Huge evergreen search, fits senior pillar | Free |
-| 3 | ✅ LIVE 26 Nov: Chocolate toxicity calculator (type, amount, dog weight → risk + "call vet") | Viral, gets links; strict vet-source wording | Free |
-| 4 | Gear size finders: collar, harness, bed, crate, life jacket, boots (✅ ramp length calculator live 12 Nov) | Direct path to affiliate links we already have | Free |
-| 5 | Dog food recall checker + alerts (FDA recall feed) | Authority + return visits | Free (public FDA data) |
-| 6 | Senior dog quality-of-life scale (HHHHHMM) | Real need, senior pillar | Free |
-| 7 | Dementia (CCD) symptom checklist | Our dementia page sits at pos 77; tool helps | Free |
-| 8 | "Too hot to walk my dog?" (pavement temperature from local weather) | Seasonal spikes, shareable | API: weather (OpenWeather free tier) |
-| 9 | Dog food label checker: photo of ingredient label → plain-words breakdown | Unique, nobody does it well | API: Claude or Gemini vision |
-| 10 | Breed identifier from photo | Very high search demand | API: vision model |
-| 11 | Dog name generator (by breed, look, personality) | High volume, easy | API: LLM (or free word lists) |
-| 12 | Breed match quiz (home size, time, allergies) | Links to breed food pages | Free |
-| 13 | Cost of owning a dog calculator (by breed + country) | Good for links | Free |
-| 14 | Pregnancy due date + heat cycle calculator | Steady demand | Free |
-| 15 | Water intake + treat calorie budget | Small, quick wins | Free |
-| 16 | Dog-friendly places near me | Nice, but crowded and costly | API: Google Places (paid per call) |
+**Live (4):** calorie & feeding (12 Nov) · age + Lap Day (12 Nov, Lap Day 26 Nov) · ramp (12 Nov) · chocolate toxicity (26 Nov).
 
-Not building: medicine dosage calculators (Benadryl etc.) and symptom "diagnosis" tools. Too risky without a vet; Google punishes them on YMYL sites.
-Note: Muddaser also owns puppysizecalculator.com; cross-link, don't duplicate the puppy weight tool.
+**Research 29 Nov (how we chose).** Market scan of Omni, Dogster, Purina, Royal Canin, Chewy, MiniWebtool, InchCalculator, MoneyGeek etc. + our own Search Console. Search volumes could NOT be verified (keyword tools need a login), so ranking = our Search Console demand + how thin the competition is + Amazon fit + effort. Crowded already: dog age, calorie, puppy weight, heat/whelping, name generators, breed quizzes, quality-of-life, cost of owning, raw feeding. Thin or poor: dog exercise, hot pavement, interactive "can my dog eat X", xylitol/grape risk, body condition, crate/harness sizing, consistent dementia score, puppy vaccine planner. Signal we already own: Search Console shows us for "dog exercise calculator", "dog walk calculator", "how much exercise does my dog need calculator" (no tool yet), plus "dog life expectancy/lifespan calculator" and "lap day calculator".
+
+**Quality bar (every tool, or it doesn't ship):** answer above the fold, no sign-up, works on a phone, instant result; formula + source named on the page (vet/peer-reviewed); tested math (`src/lib/*.mjs` + test); a result worth sharing or saving (copy link / print); 4–6 FAQs with FAQPage schema; links to the guides and Amazon products that fit the result; added to `src/data/tools.ts` (hub + homepage update automatically), llms.txt, 3+ inbound links, indexing request. YMYL: emergency box + "call your vet" on any health tool; never medicine doses.
+
+**Build order** (one per week; ✱ = Amazon products fit the result)
+| Wk | Tool | Why now | Source / data | Effort |
+|---|---|---|---|---|
+| 1 | Dog exercise / walk calculator (minutes per day by breed group, age, health) ✱ | We already get impressions for it; almost no real tool exists | AKC/PDSA/Kennel Club guidance by breed group | S |
+| 2 | "Can my dog eat…?" checker (search 150+ foods: safe / limit / toxic + why) | Huge long-tail search, no sourced interactive version; feeds chocolate tool | ASPCA, Pet Poison Helpline, Merck, AKC | M |
+| 3 | Crate size + harness/collar size finder ✱ | Purchase intent, only static charts exist | Maker size charts, length+height rule | S |
+| 4 | Body condition score (pick the picture, 9-point) → ideal weight → links calorie tool ✱ | Only charts exist; makes the calorie tool better | WSAVA / AAHA BCS | M |
+| 5 | Xylitol + grape/raisin risk (joins the chocolate "poison" family) | No xylitol calculator found anywhere | Merck Vet Manual, ASPCA | S |
+| 6 | Hot pavement: "Is it too hot to walk my dog?" (live local weather) ✱ | No live tool exists; ready before spring | Open-Meteo free weather API (no key) + Kennel Club guidance | M |
+| 7 | Dog quality-of-life scale (HHHHHMM), saves scores day by day in the browser | Senior pillar; existing versions disagree on scoring, we explain ours | Villalobos scale (Merck/DoveLewis) | S |
+| 8 | Dementia (CCD) checklist with Morris Foundation bands | Lifts our dementia page (pos ~76) | DISHAA questionnaire, Morris Animal Foundation | S |
+| 9 | Puppy vaccine + deworming planner (dates from birth date, printable) | Thin; puppy angle | AAHA canine vaccination guidelines | M |
+| 10 | Dog pregnancy due date + week-by-week timeline (breeding date OR LH-surge) | Crowded, but most tools ignore the AKC LH-surge method | AKC ovulation timing | S |
+| 11 | Puppy feeding schedule + puppy calories ✱ | Puppy angle, links puppy food | Same RER lib + life-stage factors | S |
+| 12 | Dog water intake calculator | Quick win | Vet guidance (ml/kg) | S |
+
+**Later (months 4–6):** cost of owning a dog (US, first year vs yearly) · raw/BARF portions (state the ratio we use) · dog life expectancy by breed (needs per-breed data from McMillan 2024) · breed selector quiz (links breed food pages) · dog name generator (word lists, no API) · heat-cycle calendar · FDA pet food recall checker (data.gov dataset) · treat calorie budget · car-trip checklist · dog bed size finder ✱.
+**API tools (need a key in Cloudflare env, Muddaser's OK first):** dog food label checker from a photo (vision model) · breed identifier from a photo (vision model) · dog-friendly places (Google Places, paid per call: last).
+**Puppy weight predictor:** Muddaser owns puppysizecalculator.com. Link there from puppy pages; build our own only if he says so.
+**Tools hub upgrade (when we pass 8 tools):** group by category (Feeding, Health & safety, Puppy, Senior, Gear sizing, Fun), a search box, "most used" row.
+**Not building:** medicine dosage calculators (Benadryl etc.) and symptom "diagnosis" tools: too risky without a vet, and Google punishes them on health sites.
+**Optional for Muddaser:** free Google Keyword Planner (Google Ads account, no spend) would give real search volumes; then re-rank this list.
 
 ## Log
 - 12 Nov 2026: plan created from fresh GSC pull (28d + 3 months, 1,000 queries, pages, indexing). Waiting on Muddaser: niche scope decision, author yes/no, photos.
@@ -205,3 +213,6 @@ Note: Muddaser also owns puppysizecalculator.com; cross-link, don't duplicate th
 - 26 Nov 2026: Search Console week-on-week: impressions 2,973 (was 1,199), clicks flat at 8 = CTR problem. Age calculator 1,044 impressions at pos 9.9; joint 458 at 19.8; trash cans now 34. Indexing sent: trash cans, collars, Yorkies (quota at Maltese). Shipped (d9064e7): chocolate toxicity calculator (tool #4), Lap Day + lifespan + new title on age calculator, best puppy shampoo post (4 links in), less-poop and joint upgrades, llms.txt + homepage. Audit 0 below 3. Tools now 4.
 - 27 Nov 2026: Muddaser asked for clickable Amazon products + WordPress-style comparison tables. Shipped: every product name in tables/lists links to Amazon (157 links; 02696f5), bare amazon.com links now tagged (they earned nothing before), "Top picks" box on 22 buying guides + tables stack as cards on phones (a4ff8f7). Audit now checks Amazon tag + rel=sponsored. Fixed false "we run no affiliate programs" line.
 - 28 Nov 2026: indexing sent for Maltese, Boston, American Bully; Quota Exceeded at French Bulldog and calorie calculator (both already on Google).
+- 29 Nov 2026: homepage redesign live (77d347e): hero + food-by-breed chips, trust bar, tool cards, image cards for most-read guides, 4 recommended products with Amazon buttons, senior hub + recently updated. Tool list now in src/data/tools.ts. Indexing for 29 Nov not sent yet.
+- 29 Nov 2026: indexing sent for 8: chocolate calculator, puppy shampoo (both were not on Google), age calculator, less-poop, joint supplements, homepage, French Bulldog, calorie calculator. Quota Exceeded at Corgi (not on Google) and beef liver (already on Google).
+- 29 Nov 2026: Muddaser asked for many high-quality dog/puppy tools. Market + Search Console research done; Tools plan rewritten (12-week build order, quality bar, later/API lists). Next tool: dog exercise calculator.

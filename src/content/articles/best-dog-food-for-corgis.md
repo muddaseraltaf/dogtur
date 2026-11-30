@@ -196,6 +196,9 @@ For food-motivated Corgis, a few pieces of plain cooked liver make a strong trai
 
 Food-motivated dogs are frequent chocolate thieves; our [chocolate toxicity calculator](/tools/dog-chocolate-toxicity-calculator/) shows how much is dangerous for your dog's weight.
 
+
+Corgis are herding dogs that put on weight easily; the [dog exercise calculator](/tools/dog-exercise-calculator/) shows how much daily exercise to aim for alongside the right portion.
+
 ## FAQ
 
 ### What is the best dog food for Corgis?
