@@ -10,6 +10,7 @@ Started 12 Nov 2026. Continuous project.
 3. **Tools: next = week 3 crate size + harness/collar size finder** (Tools plan). "Can my dog eat" checker live 30 Nov: request indexing for /tools/can-my-dog-eat/ first next time. Grow it toward 150+ foods (missing: pizza, mint, basil, oregano, rosemary, turmeric, fries: no source opened yet).
 4. Affiliate rule (27 Nov): every product name in a table, "worth considering" list and Top picks box links to Amazon; new buying guides get `picks:` frontmatter; `npm run audit` fails on any Amazon link without the tag or rel="sponsored".
 5. Then Week 3: hub pages + "my dog ate chocolate" companion post + essential products upgrade.
+**Shared repo (30 Nov):** another AI is making Pinterest boards for dogtur and may push small site changes. This chat owns the site long-term. Before any work: `git pull --rebase`, read `git log` for its commits, keep its changes unless they break tests/audit (then tell Muddaser).
 Search Console: m321 Chrome, property **URL-prefix `https://dogtur.com/`** (the `sc-domain:` property is NOT verified).
 
 ## Snapshot 12 Nov 2026 (Search Console)
