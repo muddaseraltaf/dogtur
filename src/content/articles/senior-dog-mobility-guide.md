@@ -134,7 +134,7 @@ The home environment is where most mobility care actually happens. Ranked by imp
 
 The goal shifts from fitness to *maintenance*: preserve muscle, lubricate joints, and keep the brain engaged — without the overexertion that sets an arthritic dog back for days. The formula that works for most seniors: short and frequent beats long and occasional.
 
-Start with **two or three 10–20 minute walks daily** rather than one big outing. Consistency keeps joints supple; sporadic intensity causes flare-ups. On good days, resist the urge to double the walk — the bill arrives tomorrow. Begin each walk at a meandering sniff pace for five minutes: that's the warm-up, and sniffing is cognitive enrichment doing double duty.
+Start with **two or three 10–20 minute walks daily** rather than one big outing (for dogs that tire before the walk is over, a [dog stroller](/senior-dog-gear/best-dog-strollers-senior-dogs/) lets them ride the rest). Consistency keeps joints supple; sporadic intensity causes flare-ups. On good days, resist the urge to double the walk — the bill arrives tomorrow. Begin each walk at a meandering sniff pace for five minutes: that's the warm-up, and sniffing is cognitive enrichment doing double duty.
 
 **Choose the surface.** Grass, dirt trails, and rubberized paths over concrete and asphalt — softer, kinder to joints, cooler on paws. Avoid steep hills (downhill is surprisingly hard on arthritic shoulders and elbows) and slick or icy ground.
 

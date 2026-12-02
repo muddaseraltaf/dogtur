@@ -20,7 +20,7 @@ minutes: 11
 updated: 2026-11-21
 ---
 
-To cook beef liver for dogs, simmer plain liver in unsalted water for about 10–15 minutes until it is grey-brown all the way through with no pink, let it cool, then cut it into pea-sized pieces. Add no salt, oil, butter, onion or garlic (onion and garlic are toxic to dogs; check other ingredients in our [can my dog eat it? food checker](/tools/can-my-dog-eat/)). Then feed it only as a small treat, because liver is so rich in vitamin A that too much, too often, can harm a dog.
+To cook beef liver for dogs, simmer plain liver in unsalted water for about 10–15 minutes until it is grey-brown all the way through with no pink, let it cool, then cut it into pea-sized pieces. Add no salt, oil, butter, onion or garlic (onion and garlic are toxic to dogs; check other ingredients in our [can my dog eat it? food checker](/tools/can-my-dog-eat/)). For more ideas, see our [homemade dog treat recipes](/senior-dog-nutrition/homemade-dog-treat-recipes/). Then feed it only as a small treat, because liver is so rich in vitamin A that too much, too often, can harm a dog.
 
 Cooking liver is easy; knowing how much to give is where most guides fall short. Below: boiled, baked and dried methods, a per-size amount table we calculated from published numbers, and the dogs who should skip liver. This is research-based, not tested in our kitchen, and not a substitute for your vet. For the whole diet, see our [senior dog nutrition guide](/senior-dog-nutrition/senior-dog-nutrition-guide/).
 
