@@ -1,10 +1,12 @@
 ---
-// Section index: one dynamic page per section (e.g. /senior-dog-health/).
-// Lists pillar first, then published articles.
+// Section hub: one dynamic page per section (e.g. /senior-dog-health/).
+// Order: intro → start here → tools → topic groups (may pull guides from other
+// sections) → every published guide in this section. Hub data: src/data/sections.ts.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { SECTIONS } from '../../data/sections';
+import { TOOLS } from '../../data/tools';
 
 export async function getStaticPaths() {
   return SECTIONS.map((s) => ({ params: { section: s.slug }, props: { section: s } }));
@@ -20,17 +22,26 @@ const articles = (await getCollection('articles', ({ data }) => data.sectionSlug
   });
 
 const published = articles.filter((a) => a.data.status === 'published');
+const tools = (section.tools ?? [])
+  .map((href) => TOOLS.find((t) => t.href === href))
+  .filter((t): t is (typeof TOOLS)[number] => Boolean(t));
 
+// ItemList: this section's guides plus every hub-linked page, no duplicates.
+const listed = new Map<string, string>();
+for (const a of published) listed.set(`/${a.data.sectionSlug}/${a.data.slug}/`, a.data.title);
+for (const l of [...(section.startHere ?? []), ...(section.groups ?? []).flatMap((g) => g.links)]) {
+  if (!listed.has(l.href)) listed.set(l.href, l.label);
+}
 const itemListLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: section.name,
   description: section.blurb,
-  itemListElement: published.map((a, i) => ({
+  itemListElement: [...listed].map(([href, name], i) => ({
     '@type': 'ListItem',
     position: i + 1,
-    url: `${SITE}/${a.data.sectionSlug}/${a.data.slug}/`,
-    name: a.data.title,
+    url: `${SITE}${href}`,
+    name,
   })),
 };
 ---
@@ -44,20 +55,64 @@ const itemListLd = {
     <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: section.name }]} />
     <h1>{section.name}</h1>
     <p class="lede">{section.blurb}</p>
+    {section.intro?.map((p) => <p set:html={p} />)}
 
+    {section.startHere && (
+      <>
+        <h2>Start here</h2>
+        <div class="section-grid">
+          {section.startHere.map((l) => (
+            <a class="section-card" href={l.href}>
+              <h3>{l.label}</h3>
+              {l.why && <p>{l.why}</p>}
+            </a>
+          ))}
+        </div>
+      </>
+    )}
+
+    {tools.length > 0 && (
+      <>
+        <h2>Free tools for this topic</h2>
+        <div class="section-grid">
+          {tools.map((t) => (
+            <a class="section-card" href={t.href}>
+              <h3>{t.icon} {t.name}</h3>
+              <p>{t.blurb}</p>
+            </a>
+          ))}
+        </div>
+      </>
+    )}
+
+    {section.groups?.map((g) => (
+      <>
+        <h2>{g.title}</h2>
+        <p>{g.text}</p>
+        <ul class="article-list">
+          {g.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </>
+    ))}
+
+    {published.length > 0 && (
+      <>
+        <h2>All {section.name.toLowerCase()} guides</h2>
+        <ul class="article-list">
+          {published.map((a) => (
+            <li>
+              <span class="type-tag">{a.data.type}</span>
+              <a href={`/${a.data.sectionSlug}/${a.data.slug}/`}>{a.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>How we research</h2>
     <div class="section-grid">
-      <a class="section-card" href="/methodology/"><h3>How we research</h3><p>Our research standards for every review.</p></a>
+      <a class="section-card" href="/methodology/"><h3>Our research method</h3><p>How we choose sources and products for every guide.</p></a>
       <a class="section-card" href="/editorial-policy/"><h3>Editorial policy</h3><p>How we research, fact-check, and stay independent.</p></a>
     </div>
-
-    <h2>Guides</h2>
-    <ul class="article-list">
-      {published.map((a) => (
-        <li>
-          <span class="type-tag">{a.data.type}</span>
-          <a href={`/${a.data.sectionSlug}/${a.data.slug}/`}>{a.data.title}</a>
-        </li>
-      ))}
-    </ul>
   </div>
 </BaseLayout>

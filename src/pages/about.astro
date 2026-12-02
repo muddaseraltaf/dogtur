@@ -1,44 +1,105 @@
 ---
+// About page. E-E-A-T rewrite drafted 2 Dec 2026.
+// AUTHOR stays null until Muddaser approves a real name, true bio and photo.
+// When filled, the author section and Person JSON-LD switch on by themselves.
+// Never put a made-up name or credentials here.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { TOOLS } from '../data/tools';
+
 const SITE = 'https://dogtur.com';
+
+interface Author {
+  name: string;          // real name, approved by Muddaser
+  role: string;          // e.g. "Founder and editor"
+  bio: string;           // short, true, no invented credentials
+  photo?: string;        // e.g. /images/author.jpg (real photo only)
+  sameAs: string[];      // real profiles only (YouTube, LinkedIn…)
+}
+const AUTHOR: Author | null = null;
+
+const orgLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  url: `${SITE}/about/`,
+  name: 'About Dogtur',
+  about: { '@type': 'Organization', name: 'Dogtur', url: SITE, logo: `${SITE}/favicon.svg` },
+};
+const personLd = AUTHOR && {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: AUTHOR.name,
+  jobTitle: AUTHOR.role,
+  description: AUTHOR.bio,
+  url: `${SITE}/about/`,
+  ...(AUTHOR.photo ? { image: `${SITE}${AUTHOR.photo}` } : {}),
+  ...(AUTHOR.sameAs.length ? { sameAs: AUTHOR.sameAs } : {}),
+  worksFor: { '@type': 'Organization', name: 'Dogtur', url: SITE },
+};
 ---
 <BaseLayout
-  title="About Dogtur | Dogtur"
-  description="Dogtur is an independent dog care guide: honest, research-based advice and product reviews — hands-on testing on the roadmap."
+  title="About Dogtur: Who We Are and How We Research | Dogtur"
+  description="Dogtur is an independent dog care site: sourced guides, free dog calculators and honest product research. How we work, what we are not, and how we make money."
   canonical={`${SITE}/about/`}
+  jsonLd={personLd ? [orgLd, personLd] : orgLd}
 >
   <div class="wrap">
     <h1>About Dogtur</h1>
+    <p class="lede">
+      Dogtur is an independent dog care site. We answer the everyday questions dog owners search
+      for, from what to feed a specific breed to what a change in an older dog might mean, with
+      research you can check yourself.
+    </p>
     <p>
-      Dogtur is an independent dog care guide. We answer the everyday questions
-      dog owners actually search for (what to feed a specific breed, which gear
-      is worth buying, what a symptom might mean) with research you can check,
-      not rewritten product listings. Older dogs remain a special focus: the
-      questions that come with a gray muzzle (arthritis, appetite changes,
-      cognitive decline, end-of-life decisions) too often get thin, generic
+      Older dogs remain our special focus. The questions that come with a gray muzzle (arthritis,
+      appetite changes, cognitive decline, end-of-life decisions) too often get thin, generic
       answers elsewhere.
     </p>
-    <h2>What we do</h2>
+
+    {AUTHOR && (
+      <>
+        <h2>Who runs Dogtur</h2>
+        <div class="author-box">
+          {AUTHOR.photo && <img src={AUTHOR.photo} alt={AUTHOR.name} width="96" height="96" loading="lazy" />}
+          <p><strong>{AUTHOR.name}</strong>, {AUTHOR.role}. {AUTHOR.bio}</p>
+        </div>
+      </>
+    )}
+
+    <h2>What you'll find here</h2>
     <ul>
-      <li><strong>Research-first guides.</strong> Every guide is built from deep research — attributed test findings, verified owner reviews, and veterinary guidance — framed around what to ask your vet.</li>
-      <li><strong>Research-based reviews, testing on the roadmap.</strong> Review picks today come from attributed independent testing, verified owner-review analysis, and spec verification — never presented as our own tests. Hands-on testing with real dogs is the next step, and we'll say so plainly when it begins.</li>
-      <li><strong>No miracle claims.</strong> We don't promise cures, rank by commission, or publish health content without vet-aware framing.</li>
+      <li><strong>{TOOLS.length} free dog tools</strong>, each with its formula and source on the page: <a href="/tools/">see all tools</a>.</li>
+      <li><strong>Care guides</strong> on <a href="/senior-dog-health/">health</a>, <a href="/senior-dog-nutrition/">food</a>, <a href="/senior-dog-mobility/">joints and mobility</a>, <a href="/senior-dog-behavior/">behavior</a> and <a href="/senior-dog-grooming/">grooming</a>.</li>
+      <li><strong>Product guides</strong> for food, gear and supplements, built from label and spec checks, published third-party testing and owner-review patterns.</li>
     </ul>
+
+    <h2>How a Dogtur page is made</h2>
+    <ol>
+      <li><strong>Start from a real question.</strong> We pick topics from what owners actually search for, not from what pays best.</li>
+      <li><strong>Read the sources.</strong> Veterinary organizations and references (AAHA, WSAVA, the Merck/MSD Veterinary Manual, VCA, ASPCA, the AKC and Kennel Club) and peer-reviewed studies. Every key claim links to where it came from.</li>
+      <li><strong>Say what we did and didn’t do.</strong> We have not hands-on tested the products on this site yet, and we say so on every review. When another publication tested a product, we credit them by name.</li>
+      <li><strong>Check and update.</strong> Facts and links are re-checked when a page is updated, and the “updated” date shows when. Errors get a dated correction.</li>
+    </ol>
+
     <h2>What we are not</h2>
     <p>
-      Dogtur is <strong>not a veterinary authority</strong>. Health content on
-      this site describes signs to discuss with your veterinarian — it never
-      diagnoses your dog, prescribes dosages, or replaces professional care.
-      See our <a href="/editorial-policy/">editorial policy</a> for the full rules.
+      Dogtur is <strong>not a veterinary authority</strong>. Health content describes signs to discuss
+      with your veterinarian. It never diagnoses your dog, gives medicine doses, or replaces
+      professional care. See our <a href="/editorial-policy/">editorial policy</a> and
+      <a href="/methodology/">research method</a> for the full rules.
     </p>
+
     <h2>How we make money</h2>
     <p>
-      Dogtur is reader-supported. Some links on review and comparison pages are
-      affiliate links: if you buy through them, we may earn a commission at no
-      extra cost to you. Commissions never influence rankings or verdicts. Full
-      details on the <a href="/affiliate-disclosure/">affiliate disclosure</a> page.
+      Dogtur is reader-supported. Some links on product pages are Amazon affiliate links: if you buy
+      through them, we may earn a commission at no extra cost to you. Commissions never decide
+      rankings or verdicts, and the tools are free with no sign-up. Details on the
+      <a href="/affiliate-disclosure/">affiliate disclosure</a> page.
     </p>
-    <h2>Contact</h2>
-    <p>Questions, corrections, or testing suggestions: <a href="/contact/">contact us</a>.</p>
+
+    <h2>Contact and corrections</h2>
+    <p>
+      Spotted an error, or have a question we should answer? <a href="/contact/">Contact us</a>;
+      corrections are dated on the page they fix.
+    </p>
   </div>
 </BaseLayout>

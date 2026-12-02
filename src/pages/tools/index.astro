@@ -1,31 +1,103 @@
 ---
-// Tools hub: free dog calculators. Tool list lives in src/data/tools.ts.
+// Tools hub: free dog calculators grouped by topic. Tool list lives in src/data/tools.ts.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { TOOLS } from '../../data/tools';
+import Faq from '../../components/Faq.astro';
+import { TOOLS, TOOL_CATEGORIES } from '../../data/tools';
+import { faqJsonLd } from '../../lib/faq.mjs';
 
 const SITE = 'https://dogtur.com';
 
+const faq = [
+  {
+    q: 'Are Dogtur’s dog calculators free?',
+    a: 'Yes. Every tool is free, needs no sign-up or email, and runs in your browser. Nothing you type is stored on our server.',
+  },
+  {
+    q: 'Where do the numbers come from?',
+    a: 'Each tool names its formula and source on the page: for example the RER feeding formula for calories, the AKC rule and a published DNA-methylation formula for dog age, Royal Kennel Club breed bands for exercise, and Merck Veterinary Manual figures for chocolate toxicity. The math is covered by automated tests.',
+  },
+  {
+    q: 'Can a calculator replace my vet?',
+    a: 'No. The tools give a starting point from published averages. Your dog’s weight, health and medicines change the answer, so check any result that matters with your vet. If your dog ate something toxic, call your vet or a pet poison line right away.',
+  },
+  {
+    q: 'Why are there no medicine dosage calculators?',
+    a: 'Safe doses depend on a vet’s examination, the exact product and your dog’s other medicines. A wrong dose can poison a dog, so we do not publish dosage calculators.',
+  },
+];
+
+const itemListLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Free dog calculators and tools',
+  itemListElement: TOOLS.map((t, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    url: `${SITE}${t.href}`,
+    name: t.name,
+  })),
+};
 ---
 <BaseLayout
   title="Free Dog Calculators & Tools | Dogtur"
-  description="Free dog calculators with published sources: daily calories and feeding amounts, dog age in human years, dog ramp length and chocolate toxicity."
+  description="Free dog calculators with the source on every page: feeding amounts, can my dog eat it, dog age in human years, exercise per day, ramp length and chocolate toxicity."
   canonical={`${SITE}/tools/`}
+  jsonLd={[itemListLd, faqJsonLd(faq)]}
 >
   <div class="wrap">
     <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: 'Tools' }]} />
-    <h1>Free Dog Tools</h1>
+    <h1>Free Dog Calculators &amp; Tools</h1>
     <p class="lede">
-      Simple calculators built on published formulas and veterinary guidance, with the
-      source shown on every tool.
+      {TOOLS.length} free tools that answer everyday dog questions in seconds: how much to feed,
+      whether a food is safe, how old your dog is in human years, how much exercise it needs,
+      and what to do if it ate chocolate.
     </p>
-    <div class="section-grid">
-      {TOOLS.map((t) => (
-        <a class="section-card" href={t.href}>
-          <h3>{t.name}</h3>
-          <p>{t.blurb}</p>
-        </a>
-      ))}
-    </div>
+    <p>
+      Every tool shows its formula and the veterinary or published source it comes from, works on a
+      phone, and needs no sign-up. Results are a starting point from published averages, not a
+      diagnosis: if something looks wrong with your dog, call your vet.
+    </p>
+
+    <h2>Which tool do I need?</h2>
+    <table class="keep-table">
+      <thead><tr><th>Your question</th><th>Tool</th></tr></thead>
+      <tbody>
+        {TOOLS.map((t) => (
+          <tr><td>{t.question}</td><td><a href={t.href}>{t.name}</a></td></tr>
+        ))}
+      </tbody>
+    </table>
+
+    {TOOL_CATEGORIES.map((cat) => (
+      <>
+        <h2>{cat}</h2>
+        <div class="section-grid">
+          {TOOLS.filter((t) => t.category === cat).map((t) => (
+            <div class="section-card">
+              <h3><a href={t.href}>{t.icon} {t.name}</a></h3>
+              <p>{t.blurb}</p>
+              <p>Read next: {t.guides.map((g, i) => (
+                <>{i > 0 && ' · '}<a href={g.href}>{g.label}</a></>
+              ))}</p>
+            </div>
+          ))}
+        </div>
+      </>
+    ))}
+
+    <h2>How we build our tools</h2>
+    <ul>
+      <li><strong>Sourced:</strong> the formula and source are named on every tool page, with a link.</li>
+      <li><strong>Tested:</strong> the math lives in small code modules with automated tests.</li>
+      <li><strong>Safe:</strong> health tools carry a “call your vet” box, and we never publish medicine doses or symptom “diagnosis” tools.</li>
+      <li><strong>Private:</strong> no sign-up, and your inputs stay in your browser.</li>
+    </ul>
+    <p>
+      Want to know where a tool’s numbers come from? See our <a href="/methodology/">research method</a>
+      and <a href="/editorial-policy/">editorial policy</a>.
+    </p>
+
+    <Faq items={faq} />
   </div>
 </BaseLayout>
