@@ -1,5 +1,5 @@
 ---
-title: "Best Dog Food for Less Poop & Firmer Stool"
+title: "Best Dog Food for Less Poop: Less Waste, Firmer Stool"
 slug: "best-dog-food-for-less-poop"
 section: s2
 sectionName: "Senior Dog Nutrition & Feeding"
@@ -8,14 +8,14 @@ intent: "Commercial investigation"
 flags: []
 status: published
 published: 2026-09-30
-updated: 2026-11-26
+updated: 2026-12-02
 targetQuery: "best dog food for less poop / dog food for firm stools"
 macroContext: "How food digestibility, fiber type, and feeding practices shape stool volume and firmness in dogs — especially senior dogs."
 hub: "senior-dog-nutrition-guide"
 siblings: ["best-dog-food-senior-dogs", "best-high-fiber-dog-food", "best-dog-food-for-allergies-and-yeast-infection"]
 publishQueue: null
 entities: ["dog stool (frequency, firmness, volume)", "digestibility (nutrient absorption)", "low-residue diet", "soluble vs insoluble fiber", "prebiotic fiber", "probiotics", "crude fiber", "fecal scoring scale", "portion size and meal frequency", "AAFCO complete-and-balanced statement"]
-description: "Which dog food makes dogs poop less? Digestibility, fiber and portions explained, plus how to firm up soft stool fast and when to call the vet."
+description: "Which dog food makes dogs poop less? Low-waste foods compared, what to read on the label, puppy picks, and how to firm up soft stool fast (and when to call the vet)."
 minutes: 10
 hero: "/images/best-dog-food-for-less-poop.jpg"
 heroAlt: "Dog eating kibble from a white food bowl indoors"
@@ -53,7 +53,7 @@ The best dog food for less poop is a highly digestible one: dogs make less waste
 - Puppies are different: they need more calories per pound than adults, so fix the stool with a vet-approved, digestible puppy food, not smaller portions (see the puppy section).
 - Transition over 7–10 days and give it two to three weeks before judging — and see your vet first if there's blood or mucus, black/tarry stools, diarrhea lasting more than a couple of days, vomiting, lethargy, or weight loss.
 
-## At a glance: foods that may mean less waste
+## At a glance: less-waste dog foods compared
 
 | Product | Best for | Why it fits | Watch out for |
 |---|---|---|---|

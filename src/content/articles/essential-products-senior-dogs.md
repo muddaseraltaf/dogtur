@@ -1,5 +1,5 @@
 ---
-title: "Essential Products for Senior Dogs: Buying Guide"
+title: "Senior Dog Products: What Older Dogs Really Need (and What to Skip)"
 slug: "essential-products-senior-dogs"
 section: s6
 sectionName: "Senior Dog Gear & Products"
@@ -8,6 +8,7 @@ intent: "Commercial investigation"
 flags: ["pillar"]
 status: published
 published: 2026-09-30
+updated: 2026-12-02
 targetQuery: "products for senior dogs / essential senior dog products"
 macroContext: "The senior-dog product index hub: every product category organized by the problem it solves — sleep, traction, mobility, feeding, safety, enrichment, comfort — with honest worth-it verdicts built on vet guidance, published research, and mined owner-review data. Category guidance only; individual product reviews publish separately."
 hub: "essential-products-senior-dogs"
@@ -15,7 +16,7 @@ siblings: ["best-orthopedic-dog-beds-senior-dogs", "best-dog-ramps-senior-dogs",
 publishQueue: 10
 originalElement: "Original elements: (1) owner-review data mined from public sources for the leading orthopedic-bed line (97,000+ ratings with feature sub-scores) and a full-body support harness (~1,100 reviews), framed explicitly as owner experience — not our testing; (2) multi-source attributed vet guidance (Canine Arthritis Resources and Education, four veterinarians via NBC Select, AKC/Purina research, the Purdue GDV study) with explicit in-text attribution and links; (3) the buy-by-problem quick-reference table with a Priority column plus explicit category verdicts (worth it / think twice / skip) woven through the text. Hands-on testing with real senior dogs is in progress and is explicitly NOT claimed."
 entities: ["orthopedic beds (memory foam, press test, washable cover, low entry)", "bedding placement (warm, non-drafty area, non-slick flooring)", "traction (rugs, yoga mats, booties, toe grips, paw friction — trade-offs)", "ramps (slope, traction surface, training the dog to use it)", "lift harnesses and slings (full-body, rear-support)", "strollers and wheelchairs (assist, don't carry)", "raised feeders (biomechanics vs GDV evidence)", "slow feeders and enrichment feeding", "hydration (water fountains)", "joint wraps (carpal/tarsal support, ice/heat therapy)", "incontinence (washable pads, diapers, belly bands)", "GPS trackers (CCD wandering)", "pet cameras and nightlights", "enrichment (puzzle toys, lick mats, scent games)", "grooming (soft brushes, moisturizing shampoo, nail grinders, dental care)", "thermoregulation (sweaters, heated bedding, exceptions)", "car safety gear for seniors", "buying criteria (senior-specific: support, traction, accessibility, safety)", "category verdicts (worth it / think twice / skip)"]
-description: "Senior dog products by problem: beds, ramps, harnesses, feeding gear, traction and safety — honest buying verdicts from vet guidance and owner reviews."
+description: "Senior dog care products and accessories by problem: beds, ramps, harnesses, feeding gear, traction and safety, plus what is not worth buying. Sourced from vet guidance."
 minutes: 11
 hero: "/images/essential-products-senior-dogs.jpg"
 heroAlt: "Woman relaxing on a sofa with her senior dog indoors"

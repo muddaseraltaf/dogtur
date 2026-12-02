@@ -1,5 +1,5 @@
 ---
-title: "Best Joint Supplements for Senior Dogs: Reviews & Evidence"
+title: "Best Hip & Joint Supplements for Senior Dogs: Reviews & Evidence"
 slug: "best-joint-supplements-senior-dogs"
 section: s3
 sectionName: "Senior Dog Mobility, Joints & Pain"
@@ -8,7 +8,7 @@ intent: "Commercial investigation"
 flags: []
 status: published
 published: 2026-09-30
-updated: 2026-11-26
+updated: 2026-12-02
 targetQuery: "best joint supplement for senior dogs / best glucosamine for dogs"
 macroContext: "A joint-supplement buying guide rebuilt with gap analysis: per-ingredient evidence grading (Petful/AAHA/2022 systematic review), Chewy review-mining of 30,000+ Dasuquin ratings, label-literacy guidance, and a decision path for whether a supplement is even warranted. Honest research framing — no dosages, no fabricated testing."
 hub: "senior-dog-mobility-guide"
@@ -16,7 +16,7 @@ siblings: ["how-to-tell-senior-dog-in-pain", "best-orthopedic-dog-beds-senior-do
 publishQueue: 6
 originalElement: "Review-mining of 30,000+ Chewy verified ratings across Dasuquin listings (star ratings and effectiveness-mention percentages); attributed evidence grading from Petful, the AKC, a 2022 systematic review, and JAVMA; hands-on palatability testing with real senior dogs planned."
 entities: ["supplement products (Dasuquin with ASU/MSM/senior formulas, Cosequin DS + MSM, Flexadin Advanced UC-II, PetLab Co. Joint Care, Zesty Paws Mobility Bites — form, key actives, NASC status)", "ingredients (glucosamine, chondroitin, MSM, omega-3 EPA/DHA, ASU, UC-II, green-lipped mussel, Boswellia, turmeric, hyaluronic acid)", "evidence grading (strong/moderate/limited per ingredient, from veterinary sources)", "label literacy (NASC seal, glucosamine HCl vs sulfate, proprietary blends, NASC audits)", "supplement safety (no dosages, vet consultation, liver/kidney and medication caution, human painkiller warning)", "owner review aggregation (Chewy verified ratings, effectiveness-mention percentages)", "preventative/early use of joint supplements (AKC vet guidance)"]
-description: "Senior dog joint supplement reviews with the evidence behind each ingredient, 30,000+ owner ratings, what 'vet recommended' really means, and when to see your vet. No dosages."
+description: "The best hip and joint supplements for older dogs, reviewed: evidence for each ingredient, 30,000+ owner ratings, Dasuquin vs Cosequin, and what helps arthritis. No dosages."
 minutes: 14
 hero: "/images/best-joint-supplements-senior-dogs.jpg"
 heroAlt: "Brown-and-white dog running across a grassy field"
@@ -51,7 +51,7 @@ The best joint supplement for a senior dog is one your vet agrees fits, with ome
 - Owner signal: across roughly 30,000 verified Chewy ratings, Dasuquin with MSM holds 4.7 stars with 91% of owners rating effectiveness positively.
 - Read the label like a vet: look for the NASC seal and quantified milligrams per chew (avoid hidden "proprietary blends"), talk to your vet first, allow 4–6 weeks of consistent use before judging — and never give human painkillers (ibuprofen, acetaminophen, aspirin) to your dog.
 
-## What is the best joint supplement for senior dogs?
+## What is the best joint supplement for senior and older dogs?
 
 No supplement has been proven to rebuild cartilage or cure arthritis, so "best" really means "best-supported starting point for a vet conversation." The products with the strongest combination of published research, quality certification, and veterinary use are Nutramax's Dasuquin (with ASU) and Cosequin — both widely stocked in vet clinics and both carrying the NASC quality seal. Omega-3-rich formulas earn an honorable mention: across the literature, EPA and DHA have the strongest evidence of any joint ingredient.
 
