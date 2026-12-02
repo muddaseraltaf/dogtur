@@ -84,7 +84,7 @@ const pageUrl = canonical ?? `${SITE}${Astro.url.pathname}`;
       update();
     }
     // Label each table cell with its column header so tables can stack as cards on phones.
-    document.querySelectorAll('main table:not(.compare-table)').forEach((t) => {
+    document.querySelectorAll('main table:not(.compare-table):not(.keep-table)').forEach((t) => {
       const heads = [...t.querySelectorAll('thead th')].map((th) => th.textContent.trim());
       if (heads.length < 2) return;
       t.querySelectorAll('tbody tr').forEach((tr) =>

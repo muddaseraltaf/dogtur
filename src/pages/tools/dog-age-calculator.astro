@@ -1,7 +1,10 @@
 ---
 // Dog age in human years + life stage. Math in src/lib/dog-age.mjs (tested).
 import ToolLayout from '../../layouts/ToolLayout.astro';
-import { SIZES } from '../../lib/dog-age.mjs';
+import { SIZES, classicHumanAge, epigeneticHumanAge } from '../../lib/dog-age.mjs';
+
+// Quick-answer chart, built from the same tested formulas as the calculator.
+const CHART = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].map((y) => ({ y, classic: classicHumanAge(y), dna: Math.round(epigeneticHumanAge(y)) }));
 
 const faq = [
   {
@@ -37,10 +40,10 @@ const faq = [
 <ToolLayout
   slug="dog-age-calculator"
   name="Dog Age Calculator"
-  title="Dog Age Calculator: Dog Years to Human Years + Lap Day | Dogtur"
-  description="Free age calculator for dogs: dog years to human years by two methods, life stage, when senior care starts, and your Lap Day (when your dog catches up with you)."
+  title="Dog Age Calculator: Dog Years to Human Years + Chart | Dogtur"
+  description="How old is your dog in human years? A 1-year-old dog is about 15, a 2-year-old about 24, then add about 5 a year. Get your dog’s human age, life stage and senior age by size in seconds."
   h1="Dog Age Calculator: How Old Is My Dog in Human Years?"
-  lede="Enter your dog’s age and size to see the human-years equivalent by two published methods, your dog’s life stage, and when senior care usually begins. Then find your Lap Day: the date your dog catches up with you."
+  lede="Quick answer: a 1-year-old dog is about 15 in human years, a 2-year-old about 24, and each year after that adds about 5 (American Kennel Club). Enter your dog’s age and size below for its human age, life stage and when senior care begins, or see the chart."
   faq={faq}
 >
 <div class="tool-page">
@@ -74,6 +77,17 @@ const faq = [
     </dl>
     <p class="note" id="r-note"></p>
   </section>
+
+  <h2 id="chart">Dog years to human years chart</h2>
+  <table class="keep-table">
+    <thead><tr><th scope="col">Dog’s age</th><th scope="col">Human years (AKC rule)</th><th scope="col">Human years (DNA formula)</th></tr></thead>
+    <tbody>
+      {CHART.map((r) => (
+        <tr><td>{r.y} {r.y === 1 ? 'year' : 'years'}</td><td>{r.classic}</td><td>{r.dna}</td></tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="small-note">The AKC rule is for a medium-sized dog; small dogs usually age a little slower and large and giant dogs faster, which is why the calculator asks for size. The DNA formula comes from a 2020 UC San Diego study of Labrador Retrievers. Both are estimates; see “How this calculator works” below.</p>
 
   <h2 id="lap-day">Lap Day calculator: when does your dog catch up with you?</h2>
   <p>
@@ -210,3 +224,7 @@ const faq = [
     }
   });
 </script>
+
+<style>
+  .small-note { font-size: .88rem; color: var(--muted); }
+</style>
