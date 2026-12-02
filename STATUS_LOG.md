@@ -229,3 +229,4 @@ Goal: cover almost every useful dog/puppy tool, each one better than what ranks 
 - 2 Dec 2026: consolidated AUTHORITY_PLAN.md + RECOVERY_STATUS.md into STATUS.md (current) + STATUS_LOG.md (this file); originals in _archive/ (Master's website chat rule).
 - 2 Dec 2026: replied to Organic Growth Manager chat (plan, growth drivers, 66 not-indexed = mostly old WP 404/301, indexing ~16 this week then ~4–6/week). Tool #7 pushed back 1 week in favour of CTR + pos 8–20 upgrades.
 - 2 Dec 2026 (evening): Organic Growth Manager round 1: real hubs (7 sections + /tools/), About rewrite with author slot, honesty fixes, 3 pages retitled to GSC queries, wrangler.jsonc for the Workers Builds failure. Holds + Tuesday indexing rota (max 5) adopted. Commits 96e2229, bc2b88c, 5250741.
+- 2 Dec 2026: www.dogtur.com fixed (DNS A www 192.0.2.1 proxied + 301 redirect rule to apex, path + query kept); curl verified. Hotspot DNS cached NXDOMAIN ~15 min; DoH showed the record.
