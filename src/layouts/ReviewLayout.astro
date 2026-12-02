@@ -28,7 +28,7 @@ const reviewLd = {
   '@type': 'Article',
   headline: d.title,
   description: d.description,
-  author: { '@type': 'Organization', name: 'Dogtur', url: SITE },
+  author: { '@type': 'Organization', name: 'Dogtur Editorial Team', url: `${SITE}/about/` },
   publisher: {
     '@type': 'Organization',
     name: 'Dogtur',
@@ -81,7 +81,7 @@ const crumbLd = {
       <div class="byline">
         <span class="avatar" aria-hidden="true">DT</span>
         <div>
-          <strong>Dogtur editorial team</strong>
+          <strong><a href="/about/">Dogtur Editorial Team</a></strong>
           <small>Research-based reviews · <a href="/methodology/">Our methodology</a> ·
           <a href="/editorial-policy/">Editorial policy</a></small>
           {d.updated && (

@@ -333,5 +333,3 @@ main table:not(.compare-table) th { background: var(--accent-soft); }
   .home-tool { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: .8rem; }
   .home-tool-icon { grid-row: span 2; margin: 0; }
 }
-.author-box { display: flex; gap: 1rem; align-items: flex-start; }
-.author-box img { border-radius: 50%; flex: none; }

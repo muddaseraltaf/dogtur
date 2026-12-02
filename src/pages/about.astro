@@ -1,46 +1,35 @@
 ---
-// About page. E-E-A-T rewrite drafted 2 Dec 2026.
-// AUTHOR stays null until Muddaser approves a real name, true bio and photo.
-// When filled, the author section and Person JSON-LD switch on by themselves.
-// Never put a made-up name or credentials here.
+// About page. Rewritten 2 Dec 2026 around the editorial process.
+// Muddaser decided (2 Dec): no named author on his pet sites. Byline is
+// "Dogtur Editorial Team" with Organization schema. Never add a person here.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { TOOLS } from '../data/tools';
 
 const SITE = 'https://dogtur.com';
 
-interface Author {
-  name: string;          // real name, approved by Muddaser
-  role: string;          // e.g. "Founder and editor"
-  bio: string;           // short, true, no invented credentials
-  photo?: string;        // e.g. /images/author.jpg (real photo only)
-  sameAs: string[];      // real profiles only (YouTube, LinkedIn…)
-}
-const AUTHOR: Author | null = null;
-
-const orgLd = {
+const aboutLd = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
   url: `${SITE}/about/`,
   name: 'About Dogtur',
-  about: { '@type': 'Organization', name: 'Dogtur', url: SITE, logo: `${SITE}/favicon.svg` },
-};
-const personLd = AUTHOR && {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: AUTHOR.name,
-  jobTitle: AUTHOR.role,
-  description: AUTHOR.bio,
-  url: `${SITE}/about/`,
-  ...(AUTHOR.photo ? { image: `${SITE}${AUTHOR.photo}` } : {}),
-  ...(AUTHOR.sameAs.length ? { sameAs: AUTHOR.sameAs } : {}),
-  worksFor: { '@type': 'Organization', name: 'Dogtur', url: SITE },
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'Dogtur',
+    alternateName: 'Dogtur Editorial Team',
+    url: SITE,
+    logo: `${SITE}/favicon.svg`,
+    description: 'Independent dog care site: sourced guides, free dog calculators and honest product research.',
+    publishingPrinciples: `${SITE}/editorial-policy/`,
+    correctionsPolicy: `${SITE}/editorial-policy/`,
+    contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', url: `${SITE}/contact/` },
+  },
 };
 ---
 <BaseLayout
   title="About Dogtur: Who We Are and How We Research | Dogtur"
   description="Dogtur is an independent dog care site: sourced guides, free dog calculators and honest product research. How we work, what we are not, and how we make money."
   canonical={`${SITE}/about/`}
-  jsonLd={personLd ? [orgLd, personLd] : orgLd}
+  jsonLd={aboutLd}
 >
   <div class="wrap">
     <h1>About Dogtur</h1>
@@ -55,15 +44,12 @@ const personLd = AUTHOR && {
       answers elsewhere.
     </p>
 
-    {AUTHOR && (
-      <>
-        <h2>Who runs Dogtur</h2>
-        <div class="author-box">
-          {AUTHOR.photo && <img src={AUTHOR.photo} alt={AUTHOR.name} width="96" height="96" loading="lazy" />}
-          <p><strong>{AUTHOR.name}</strong>, {AUTHOR.role}. {AUTHOR.bio}</p>
-        </div>
-      </>
-    )}
+    <h2>Who writes Dogtur</h2>
+    <p>
+      Pages are written and updated by the <strong>Dogtur Editorial Team</strong>. We are not
+      veterinarians, and we don’t present ourselves as experts with credentials we don’t have.
+      Instead, every page shows where its facts come from, so you can check them yourself.
+    </p>
 
     <h2>What you'll find here</h2>
     <ul>
@@ -77,6 +63,7 @@ const personLd = AUTHOR && {
       <li><strong>Start from a real question.</strong> We pick topics from what owners actually search for, not from what pays best.</li>
       <li><strong>Read the sources.</strong> Veterinary organizations and references (AAHA, WSAVA, the Merck/MSD Veterinary Manual, VCA, ASPCA, the AKC and Kennel Club) and peer-reviewed studies. Every key claim links to where it came from.</li>
       <li><strong>Say what we did and didn’t do.</strong> We have not hands-on tested the products on this site yet, and we say so on every review. When another publication tested a product, we credit them by name.</li>
+      <li><strong>Build tools on published formulas.</strong> Each calculator uses a formula or figures from a named source (for example the RER feeding formula, Royal Kennel Club exercise bands, Merck Veterinary Manual chocolate figures), shows that source on the page, and has its math checked by automated tests.</li>
       <li><strong>Check and update.</strong> Facts and links are re-checked when a page is updated, and the “updated” date shows when. Errors get a dated correction.</li>
     </ol>
 
