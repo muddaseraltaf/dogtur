@@ -165,7 +165,7 @@ Our [best senior dog food guide](/senior-dog-nutrition/best-dog-food-senior-dogs
 
 ## How we picked these foods
 
-We compared label and listing data (guaranteed analysis, calories per cup, adequacy-statement wording), checked life-stage rules against VCA, AKC, Merck and AAFCO's published labeling language, and noted where retailer listings disagree. No product was tested by us, no manufacturer paid for placement, and prices are not discussed because they change daily. There are no affiliate links on this page yet.
+We compared label and listing data (guaranteed analysis, calories per cup, adequacy-statement wording), checked life-stage rules against VCA, AKC, Merck and AAFCO's published labeling language, and noted where retailer listings disagree. No product was tested by us, no manufacturer paid for placement, and prices are not discussed because they change daily. Product names link to Amazon as affiliate links; if you buy through them we may earn a commission, which never changes which foods are listed.
 
 ## FAQ
 

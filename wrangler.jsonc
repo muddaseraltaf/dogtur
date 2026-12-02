@@ -1,0 +1,17 @@
+// Cloudflare Workers Builds deploy config (added 2 Dec 2026).
+// The site is fully static: `npm run build` writes dist/, and this uploads it as static assets
+// (public/_redirects is copied into dist/ and still handles the old WordPress 301s).
+// Without this file, `npx wrangler deploy` auto-configures Astro (adds the Cloudflare adapter)
+// and that step started failing on 2 Dec 2026, so keep this file.
+{
+  "name": "dogtur",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "dogtur.com", "custom_domain": true }
+  ]
+}
