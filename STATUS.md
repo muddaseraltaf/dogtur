@@ -5,25 +5,25 @@ History, roadmap, tools plan, indexing lists, old snapshots: `STATUS_LOG.md` (re
 
 **End of every work session:** update Now (with date) + Next + Muddaser must click here; add one dated line to the Log in `STATUS_LOG.md`.
 
-## Now (2 Dec 2026)
-- **Search Console, last 7 days vs previous 7:** clicks 25 vs 10, impressions 3.15K vs 1.86K, CTR 0.8% vs 0.5%, avg position 21 vs 26.3. Best pages: less-poop (17 clicks, pos 12.5), joint supplements (6 clicks, pos 26.5→17.7; ranks 3–6 for "senior dog joint supplement review(s)"), senior dog food climbing (pos 71→53).
-- **Age calculator CTR fix live 2 Dec** (60bf078): 1,101 impressions at pos ~9 but 0 clicks. New title "Dog Age Calculator: Dog Years to Human Years + Chart", answer-first description, "Quick answer" lede, 1–16 year chart. Nearly all impressions came from one query ("age calculator of dog", 56→1,069 in a week), possibly partly bots.
-- **Tools live (6):** calorie & feeding, age + Lap Day, ramp, chocolate toxicity, exercise (30 Nov, 37 breeds), "Can my dog eat…?" checker (30 Nov, 139 sourced foods). Tool list for hub + homepage: `src/data/tools.ts`.
-- **Site:** 62 pages build, `npm test` 33 pass, `npm run audit` 0 pages below 3 inbound links. Every product name links to Amazon with the tag (157+ links); Top picks box on 22+ buying guides; tables stack as cards on phones (class `keep-table` opts out).
-- **Pinterest AI (Cursor agent)** published 5 guides on 30 Nov: strollers, puzzle toys, soft treats, homemade treat recipes, mental stimulation (15 more drafts stay `status: planned`). Checked 2 Dec: honest "not hands-on tested", tags fine; I added inbound links (98baaf5).
-- **Indexing sent so far:** everything new/upgraded through 30 Nov + Corgi, exercise calc, Chihuahua, Rottweiler (30 Nov), food checker + strollers (2 Dec). Google still shows OLD WordPress URLs for umbrella and Chihuahua (they 301 correctly).
+## Now (2 Dec 2026, evening)
+- **Organic Growth Manager round 1 (Muddaser approved 2 Dec; audit `~/Muddaser/Projects/organic-growth/audits/dogtur.com.md`).** Its rules now apply: **HOLD** new breed/gear pages, tool #7 and the Pinterest AI's 15 drafts (and do not index its 4 new guides) until round 1 lands. **Indexing rota: Tuesdays only, max 5, only new or changed pages.** Report back to that chat (session local_28cd32fc…) when items 1–2 are done.
+- **Shipped 2 Dec:** real hubs for all 7 sections (intro, Start here, tools, topic groups; lifestyle hub 131 → ~640 words, renamed "Lifestyle & Senior Life", blurb no longer promises travel/end-of-life pages that don't exist) · /tools/ hub (question table, categories, paired guides, ItemList + FAQ schema; 249 → ~640 words) · age calc ↔ what-age ↔ senior health guide all cross-link · /about/ rewrite with AboutPage schema; Person schema + author box ready, switch on by filling `AUTHOR` in `src/pages/about.astro` · disclosure box on every product page now says "not hands-on tested unless the page says so" · fixed false lines (essential products "testing in progress", "no affiliate programs"; Rottweilers "no affiliate links"; methodology "we re-test").
+- **Sharpened to GSC queries (28 days):** less-poop title adds "Less Waste" ("less waste dog food" 50 impr, pos 61); joint title "Best Hip & Joint Supplements…" (ranks 3–7 for "reviews", 22–53 for "best joint supplement for older dogs"); essential products retitled "Senior Dog Products: What Older Dogs Really Need" (tiny: ~20 impr, pos 54–91).
+- **Deploy:** Workers Builds started failing 2 Dec (wrangler auto-configures Astro). Added `wrangler.jsonc` (static `dist/` assets, route dogtur.com) like menupricingcalculator. **www.dogtur.com does not resolve** (no DNS): Muddaser/Cloudflare fix.
+- **Search Console (last 7 vs previous 7, 2 Dec):** clicks 25 vs 10, impressions 3.15K vs 1.86K, avg position 21 vs 26.3. Age calculator CTR fix live 2 Dec (60bf078): judge ~16 Dec.
+- **Tools live (6):** calorie, age + Lap Day, ramp, chocolate, exercise, "Can my dog eat…?" (139 foods). List: `src/data/tools.ts` (now has category, question, paired guides).
 
 ## Next (in order)
-1. **Indexing** (needs Muddaser's "yes" that day; max ~8/day, quota shared with his other sites): puzzle toys (NOT on Google; quota hit there 2 Dec) → soft treats → homemade treat recipes → mental stimulation → dog umbrella (NOT on Google) → golden brush → allergies → ramps → orthopedic beds → hypothyroidism → senior health guide → what-age → ramp calc → /tools/ → recommended products → beef liver. Full URLs in `STATUS_LOG.md` → Indexing plan.
-2. **Tool #7: crate size + harness/collar size finder** ✱ (moved back 1 week on 2 Dec: CTR + position 8–20 upgrades first, agreed with Organic Growth Manager chat). Then follow the 12-week build order in `STATUS_LOG.md` → Tools plan (body condition, xylitol/grape, hot pavement via Open-Meteo, QoL scale, dementia checklist, puppy vaccine planner, pregnancy, puppy feeding, water). Quality bar is in the same section.
-3. **Food checker:** grow toward 150+ foods (missing, no source opened yet: pizza, mint, basil, oregano, rosemary, turmeric, fries). Data: `src/lib/dog-foods-data.mjs`.
-4. **Week 3 content:** hub pages (7 section pages → real hubs with start-here picks + tools), "my dog ate chocolate: what to do" companion post, essential products upgrade (pos 67→26).
-5. **~13 Dec Search Console check:** CTR review of every page at position ≤15; did the 2 Dec requests get indexed? **~16 Dec:** age calculator clicks; if still ~0, re-request indexing and compare the live Google snippet.
-6. Week 4: dementia page (pos ~76) + senior dog food angle rethink. Month 2: breed food cluster (Labrador, German Shepherd, Golden, Shih Tzu, Pomeranian, Dachshund, Pit Bull, Husky) + gear cluster. Details: `STATUS_LOG.md` → Roadmap.
+1. **Tue 8 Dec indexing (max 5, changed pages):** /tools/, /senior-dog-lifestyle/, less-poop, joint supplements, /about/. Not the 4 Pinterest-AI guides (on hold).
+2. **Report round 1 done** to the Organic Growth Manager chat once the deploy is verified live.
+3. **~13 Dec Search Console:** CTR of every page at position ≤15; did the 3 retitled pages move? **16 Dec:** age calculator clicks (still ~0 → re-request + compare live snippet).
+4. Essential products: add real Top picks (`picks:` from products already named in our bed/ramp/harness guides) so the pillar is useful for "senior dog products" searches.
+5. After round 1 lands and the Growth Manager lifts the hold: tool #7 (crate + harness/collar size finder), then the Tools plan in `STATUS_LOG.md`; food checker toward 150+ foods; "dog ate chocolate" companion post; dementia page (pos ~76).
 
 ## Muddaser must click
-1. **Indexing "yes"** each day you want requests sent (Search Console is read-only otherwise).
-2. **Author name yes/no:** may the site say "Written by Muddaser Altaf" with a true short bio + photo?
+1. **Indexing "yes"** on Tuesdays (rota: max 5 a week, shared quota).
+2. **Author name yes/no:** may the site say "Written by Muddaser Altaf" with a true short bio + photo? (Growth Manager is asking him; the About page is ready for it.)
+2b. **www.dogtur.com:** add a DNS record in Cloudflare (or a redirect rule) so www goes to dogtur.com; it doesn't resolve today.
 3. **Real-dog photos** (10–20 phone photos/clips of a dog on a ramp, bed, being brushed, eating, collar in water) into `dogtur-site/photos-inbox/`.
 4. **Optional: Amazon SiteStripe short links** for named products (better than our tagged /dp/ and search links; gives product images for Top picks). Product list in `STATUS_LOG.md` → "Muddaser must click (open items)". Also check the Ruffwear Headwater collar is still sold.
 5. **Decide:** build our own puppy weight predictor, or keep linking to his puppysizecalculator.com?
