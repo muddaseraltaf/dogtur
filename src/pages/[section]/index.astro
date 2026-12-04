@@ -77,7 +77,7 @@ const itemListLd = {
         <div class="section-grid">
           {tools.map((t) => (
             <a class="section-card" href={t.href}>
-              <h3>{t.icon} {t.name}</h3>
+              <h3>{t.name}</h3>
               <p>{t.blurb}</p>
             </a>
           ))}
@@ -101,7 +101,6 @@ const itemListLd = {
         <ul class="article-list">
           {published.map((a) => (
             <li>
-              <span class="type-tag">{a.data.type}</span>
               <a href={`/${a.data.sectionSlug}/${a.data.slug}/`}>{a.data.title}</a>
             </li>
           ))}

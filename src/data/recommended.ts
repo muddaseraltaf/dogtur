@@ -16,7 +16,7 @@ export interface RecommendedProduct {
 export const RECOMMENDED: RecommendedProduct[] = [
   {
     name: 'Hill\u2019s Science Diet Adult 7+',
-    why: 'The dependable, vet-familiar baseline for a healthy senior \u2014 moderate protein, restrained fat, and long-term feeding-trial backing.',
+    why: 'The dependable, vet-familiar baseline for a healthy senior: moderate protein, restrained fat, and long-term feeding-trial backing.',
     url: 'https://amzn.to/4yZUm4W',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-senior-dogs/',
@@ -34,7 +34,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Big Barker Orthopedic Dog Bed',
-    why: '7 inches of layered, CertiPUR-US foam built for large and giant seniors \u2014 the only pick here with a published pilot study behind it.',
+    why: '7 inches of layered, CertiPUR-US foam built for large and giant seniors: the only pick here with a published pilot study behind it.',
     url: 'https://amzn.to/4hz38jj',
     plain: false,
     guideHref: '/senior-dog-gear/best-orthopedic-dog-beds-senior-dogs/',
@@ -43,7 +43,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Gen7Pets Natural-Step Ramp (72")',
-    why: 'The longest mainstream car ramp, which means the gentlest slope \u2014 the single most important comfort factor for arthritic dogs.',
+    why: 'The longest mainstream car ramp, which means the gentlest slope: the single most important comfort factor for arthritic dogs.',
     url: 'https://amzn.to/4z8cSbk',
     plain: false,
     guideHref: '/senior-dog-gear/best-dog-ramps-senior-dogs/',
@@ -52,7 +52,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Science Diet Adult Sensitive Stomach & Skin',
-    why: 'Digestibility-first with prebiotic fiber \u2014 the vet-recommended line behind the strongest owner-reported stool improvements we found.',
+    why: 'Digestibility-first with prebiotic fiber: the vet-recommended line behind the strongest owner-reported stool improvements we found.',
     url: 'https://www.amazon.com/dp/B003MW7790?tag=dogtur0f-20',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-less-poop/',
@@ -61,7 +61,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Science Diet Adult Sensitive Stomach & Skin',
-    why: 'A vet-recommended digestibility line with prebiotic fiber \u2014 our first suggestion for gassy, sensitive-stomach seniors.',
+    why: 'A vet-recommended digestibility line with prebiotic fiber: our first suggestion for gassy, sensitive-stomach seniors.',
     url: 'https://www.amazon.com/dp/B003MW7790?tag=dogtur0f-20',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-boston-terrier/',
@@ -70,7 +70,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Royal Canin Yorkshire Terrier Adult',
-    why: 'Kibble shaped for the Yorkie muzzle with coat-supporting nutrients \u2014 the breed-specific reference point done right.',
+    why: 'Kibble shaped for the Yorkie muzzle with coat-supporting nutrients: the breed-specific reference point done right.',
     url: 'https://amzn.to/4jwnsEm',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-yorkies/',
@@ -79,7 +79,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'VICTOR Hi-Pro Plus (30/20)',
-    why: '30% protein / 20% fat for active, hard-keeper breeds \u2014 judge it on the panel, not the \u201cbully-specific\u201d marketing.',
+    why: '30% protein / 20% fat for active, hard-keeper breeds: judge it on the panel, not the \u201cbully-specific\u201d marketing.',
     url: 'https://amzn.to/4hZn0fN',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-foods-for-american-bully/',
@@ -88,7 +88,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Science Diet Adult Perfect Weight',
-    why: 'High-protein, higher-fiber weight management \u2014 the profile that matters most for hypothyroid dogs fighting weight gain.',
+    why: 'High-protein, higher-fiber weight management: the profile that matters most for hypothyroid dogs fighting weight gain.',
     url: 'https://amzn.to/4rGieYE',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-foods-for-hypothyroidism/',
@@ -106,7 +106,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Natural Balance L.I.D. Limited Ingredient',
-    why: 'Single-animal-protein recipes for elimination-diet investigations \u2014 the honest starting point when allergies are suspected.',
+    why: 'Single-animal-protein recipes for elimination-diet investigations: the honest starting point when allergies are suspected.',
     url: 'https://amzn.to/3TssQhn',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-allergies-and-yeast-infection/',
@@ -115,7 +115,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Big Barker 7" Orthopedic (Large)',
-    why: 'Dense layered foam that passes the press test for a 70-lb senior \u2014 buy for the joints your Golden will have at twelve.',
+    why: 'Dense layered foam that passes the press test for a 70-lb senior: buy for the joints your Golden will have at twelve.',
     url: 'https://amzn.to/4hz38jj',
     plain: false,
     guideHref: '/senior-dog-gear/best-dog-beds-for-golden-retrievers/',
@@ -124,7 +124,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Tuff Pupper Classic Heavy Duty Collar',
-    why: 'A 3mm ballistic-polymer weave that shrugs off water and stink \u2014 the strong-dog waterproof pick.',
+    why: 'A 3mm ballistic-polymer weave that shrugs off water and stink: the strong-dog waterproof pick.',
     url: 'https://www.amazon.com/dp/B0863X178G?tag=dogtur0f-20',
     plain: false,
     guideHref: '/senior-dog-gear/best-waterproof-dog-collars/',
@@ -133,7 +133,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'simplehuman 50L Semi-Round (Slide Lock)',
-    why: 'A locking-lid stainless can that actually defeats a determined senior scavenger \u2014 the slide lock is the whole game.',
+    why: 'A locking-lid stainless can that actually defeats a determined senior scavenger: the slide lock is the whole game.',
     url: 'https://amzn.to/4AJkkv7',
     plain: false,
     guideHref: '/senior-dog-gear/dog-proof-trash-cans/',

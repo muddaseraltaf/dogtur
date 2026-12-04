@@ -75,7 +75,7 @@ const itemListLd = {
         <div class="section-grid">
           {TOOLS.filter((t) => t.category === cat).map((t) => (
             <div class="section-card">
-              <h3><a href={t.href}>{t.icon} {t.name}</a></h3>
+              <h3><a href={t.href}>{t.name}</a></h3>
               <p>{t.blurb}</p>
               <p>Read next: {t.guides.map((g, i) => (
                 <>{i > 0 && ' · '}<a href={g.href}>{g.label}</a></>

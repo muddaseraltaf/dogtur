@@ -62,16 +62,12 @@ code { background: #f1ede4; padding: .1em .35em; border-radius: 4px; font-size: 
 .section-card h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
 .section-card h3 a { color: var(--ink); text-decoration: none; }
 .section-card p { margin: 0; font-size: .95rem; color: var(--muted); }
-.role-tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .06em;
-  text-transform: uppercase; padding: .15em .55em; border-radius: 999px; margin-bottom: .5rem; }
 .role-core { background: var(--accent-soft); color: #1f5a37; }
 .role-outer { background: #eef0f3; color: #55606e; }
 
 .article-list { list-style: none; padding: 0; margin: 1rem 0 2rem; }
 .article-list li { padding: .55rem 0; border-bottom: 1px dashed var(--line); font-size: 1rem; }
 .article-list li:last-child { border-bottom: 0; }
-.type-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
-  color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .1em .6em; margin-right: .6rem; white-space: nowrap; }
 .status-planned { color: var(--warn); font-size: .8rem; font-style: italic; }
 
 .byline { display: flex; align-items: center; gap: .8rem; margin: 1rem 0 1.6rem; padding: .8rem 1rem;
@@ -255,7 +251,7 @@ main table:not(.compare-table) th { background: var(--accent-soft); }
 .tp-img { display: grid; place-items: center; width: 88px; height: 88px; }
 .tp-img img { max-width: 88px; max-height: 88px; width: auto; height: auto; object-fit: contain; }
 .tp-noimg { font-size: 2rem; opacity: .35; }
-.tp-label { display: inline-block; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: .15rem .6rem; margin-bottom: .3rem; }
+.tp-label { display: block; font-size: .92rem; color: var(--muted); margin-top: .15rem; }
 .tp-name { display: block; font-weight: 700; color: var(--ink); line-height: 1.35; }
 .top-picks .tp-btn { margin: 0; white-space: nowrap; }
 .tp-note { margin: 0; padding: .6rem 1.1rem; font-size: .82rem; color: var(--muted); border-top: 1px solid var(--line); background: var(--paper); }
@@ -276,7 +272,7 @@ main table:not(.compare-table) th { background: var(--accent-soft); }
   main table.cards tr { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 .8rem; padding: .3rem 0; }
   main table.cards td { border: 0; border-top: 1px solid var(--line); padding: .45rem .9rem; }
   main table.cards td:first-child { border-top: 0; font-weight: 700; font-size: 1.02rem; }
-  main table.cards td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  main table.cards td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .85rem; font-weight: 700; color: var(--muted); }
 }
 
 /* Homepage */
@@ -286,7 +282,7 @@ main table:not(.compare-table) th { background: var(--accent-soft); }
 .home-hero h1 { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.1; margin: 0 0 .8rem; }
 .home-hero .lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.4rem; }
 .home-hero-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; box-shadow: 0 10px 30px rgba(30, 42, 36, .15); }
-.home-breeds-label { font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); margin: 0 0 .6rem; }
+.home-breeds-label { font-weight: 700; font-size: 1.05rem; color: var(--ink); margin: 0 0 .6rem; }
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .chip { display: inline-block; padding: .45rem .95rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 600; }
 .chip:hover { border-color: var(--accent); color: var(--accent); }
@@ -312,7 +308,7 @@ main table:not(.compare-table) th { background: var(--accent-soft); }
 .guide-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .guide-card-ph { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--accent-soft); font-size: 2.4rem; opacity: .6; }
 .guide-card-body { padding: .9rem 1rem 1.1rem; display: block; }
-.guide-card-section { display: block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); margin-bottom: .3rem; }
+.guide-card-section { display: block; font-size: .9rem; color: var(--muted); margin-top: .3rem; }
 .guide-card-title { display: block; font-weight: 700; font-size: 1.05rem; line-height: 1.35; }
 .home-block .product-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin: 0; }
 .home-split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.4rem; }

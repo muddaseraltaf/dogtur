@@ -79,7 +79,7 @@ const shortTitle = (t: string) => t.split(/:| \(| \| /)[0];
 const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
 ---
 <BaseLayout
-  title="Dogtur — Dog Care Guides, Food by Breed & Honest Gear Reviews"
+  title="Dogtur: Dog Care Guides, Food by Breed & Honest Gear Reviews"
   description="Research-based dog care: what to feed your breed, which gear is worth buying, health signs to discuss with your vet, and expert-sourced senior dog care."
   canonical={SITE + '/'}
   jsonLd={jsonLd}
@@ -120,7 +120,6 @@ const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
       <div class="home-tools">
         {TOOLS.map((t) => (
           <a class="home-tool" href={t.href}>
-            <span class="home-tool-icon" aria-hidden="true">{t.icon}</span>
             <h3>{t.name}</h3>
             <p>{t.blurb}</p>
           </a>
@@ -139,8 +138,8 @@ const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
               <span class="guide-card-ph" aria-hidden="true">🐾</span>
             )}
             <span class="guide-card-body">
-              <span class="guide-card-section sans">{a.data.sectionName}</span>
               <span class="guide-card-title">{shortTitle(a.data.title)}</span>
+              <span class="guide-card-section sans">{a.data.sectionName}</span>
             </span>
           </a>
         ))}

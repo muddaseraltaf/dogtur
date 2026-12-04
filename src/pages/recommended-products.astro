@@ -12,7 +12,7 @@ const itemListLd = {
   '@type': 'ItemList',
   name: 'Our most recommended dog products',
   description:
-    'The single top pick from each Dogtur buying guide — research-based recommendations for dog owners.',
+    'The single top pick from each Dogtur buying guide: research-based recommendations for dog owners.',
   itemListElement: RECOMMENDED.map((p, i) => ({
     '@type': 'ListItem',
     position: i + 1,
@@ -23,7 +23,7 @@ const itemListLd = {
 ---
 <BaseLayout
   title="Our Most Recommended Dog Products | Dogtur"
-  description="The short list: the single top pick from each Dogtur buying guide — food, beds, ramps, supplements, collars and more."
+  description="The short list: the single top pick from each Dogtur buying guide: food, beds, ramps, supplements, collars and more."
   canonical={`${SITE}/recommended-products/`}
   jsonLd={[itemListLd]}
 >
@@ -31,7 +31,7 @@ const itemListLd = {
     <h1>Our most recommended products</h1>
     <p class="lede">
       Every buying guide on Dogtur compares a full shortlist. This page is the
-      cheat sheet: the <strong>single top pick from each guide</strong> — the
+      cheat sheet: the <strong>single top pick from each guide</strong>, the
       product we'd point a friend to first. Each card links to the full guide
       so you can see the runners-up and the reasoning.
     </p>
@@ -46,7 +46,7 @@ const itemListLd = {
     <p class="sans" style="margin-top: 2rem;">
       <em>
         An honest note: these picks come from label analysis, specification
-        comparisons, and verified owner reviews — not hands-on testing yet.
+        comparisons, and verified owner reviews, not hands-on testing yet.
         That's on our roadmap; see <a href="/methodology/">how we research</a>.
       </em>
     </p>

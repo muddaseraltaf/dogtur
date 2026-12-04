@@ -1,6 +1,6 @@
 # Dogtur
 
-> Dogtur is a research-based dog care guide: dog food by breed, honest gear reviews, health explainers and in-depth senior dog care — never presented as hands-on testing we haven't done. Health content describes signs to discuss with a veterinarian, never diagnoses or dosages.
+> Dogtur is a research-based dog care guide: dog food by breed, honest gear reviews, health explainers and in-depth senior dog care, never presented as hands-on testing we haven't done. Health content describes signs to discuss with a veterinarian, never diagnoses or dosages.
 
 Dogtur covers dog health and vet care, food and nutrition (including breed-by-breed food guides), joints and mobility, behavior and cognition, grooming, gear and products, and senior dog life, travel and end-of-life. Reviews synthesize attributed independent testing, verified owner-review analysis, and label/spec verification. Some links are affiliate links (Amazon Associates); see https://dogtur.com/affiliate-disclosure/.
 
@@ -16,7 +16,7 @@ Dogtur covers dog health and vet care, food and nutrition (including breed-by-br
 - [Best High-Fiber Dog Food for Anal Glands & Weight](https://dogtur.com/senior-dog-nutrition/best-high-fiber-dog-food/): How fiber supports anal glands, weight, and digestion, and how to read crude-fiber labels honestly.
 - [Best Dog Food for Less Poop: Firm-Stool Feeding Guide](https://dogtur.com/senior-dog-nutrition/best-dog-food-for-less-poop/): How digestibility, fiber type, and portion size shape stool volume and firmness.
 - [Best Dog Food for Allergies and Yeast Infections](https://dogtur.com/senior-dog-nutrition/best-dog-food-for-allergies-and-yeast-infection/): A vet-guided guide to elimination diets, novel proteins, and why yeast is usually secondary.
-- [Best Dog Foods for Hypothyroidism](https://dogtur.com/senior-dog-nutrition/best-dog-foods-for-hypothyroidism/): No food treats hypothyroidism — diet's real job is weight loss, coat support, and timing around medication.
+- [Best Dog Foods for Hypothyroidism](https://dogtur.com/senior-dog-nutrition/best-dog-foods-for-hypothyroidism/): No food treats hypothyroidism; diet's real job is weight loss, coat support, and timing around medication.
 - [Best Dog Food for Boston Terriers](https://dogtur.com/senior-dog-nutrition/best-dog-food-for-boston-terrier/): Easy-digest foods and ingredient triggers for a gassy, air-swallowing breed.
 - [Best Dog Food for Yorkies](https://dogtur.com/senior-dog-nutrition/best-dog-food-for-yorkies/): Tiny kibble, dental support, and coat nutrition for Yorkshire Terriers.
 - [Best Dog Foods for American Bully](https://dogtur.com/senior-dog-nutrition/best-dog-foods-for-american-bully/): 25–30% protein for muscle and strict portion control for a heavy frame.
@@ -63,10 +63,10 @@ Dogtur covers dog health and vet care, food and nutrition (including breed-by-br
 
 ## Trust & Methods
 
-- [About Dogtur](https://dogtur.com/about/): Who we are and how we work — research-first guides, hands-on testing on the roadmap.
+- [About Dogtur](https://dogtur.com/about/): Who we are and how we work: sourced guides, free tools, honest research notes, team byline.
 - [Methodology](https://dogtur.com/methodology/): Exactly what goes into a Dogtur review today and our testing roadmap.
 - [Editorial Policy](https://dogtur.com/editorial-policy/): How we research, fact-check, and stay independent.
 - [Affiliate Disclosure](https://dogtur.com/affiliate-disclosure/): How Dogtur earns from affiliate links (Amazon Associates).
-- [Our Most Recommended Products](https://dogtur.com/recommended-products/): The single top pick from each buying guide — the short list.
+- [Our Most Recommended Products](https://dogtur.com/recommended-products/): The single top pick from each buying guide: the short list.
 - [Contact](https://dogtur.com/contact/): Reach the Dogtur team.
 - [Privacy Policy](https://dogtur.com/privacy-policy/): No first-party analytics; Cloudflare processes standard anonymized web logs.
