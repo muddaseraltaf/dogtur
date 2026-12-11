@@ -231,3 +231,4 @@ Goal: cover almost every useful dog/puppy tool, each one better than what ranks 
 - 2 Dec 2026 (evening): Organic Growth Manager round 1: real hubs (7 sections + /tools/), About rewrite with author slot, honesty fixes, 3 pages retitled to GSC queries, wrangler.jsonc for the Workers Builds failure. Holds + Tuesday indexing rota (max 5) adopted. Commits 96e2229, bc2b88c, 5250741.
 - 2 Dec 2026: www.dogtur.com fixed (DNS A www 192.0.2.1 proxied + 301 redirect rule to apex, path + query kept); curl verified. Hotspot DNS cached NXDOMAIN ~15 min; DoH showed the record.
 - 5 Dec 2026: Cloudflare Always Use HTTPS turned on (Muddaser's yes); http://dogtur.com/* now 301 to https, no loop, query kept.
+- 11 Dec 2026: STATUS refreshed for the chat clear (Growth Manager roundup). No site work 6–11 Dec; 8 Dec indexing not sent.
