@@ -232,3 +232,4 @@ Goal: cover almost every useful dog/puppy tool, each one better than what ranks 
 - 2 Dec 2026: www.dogtur.com fixed (DNS A www 192.0.2.1 proxied + 301 redirect rule to apex, path + query kept); curl verified. Hotspot DNS cached NXDOMAIN ~15 min; DoH showed the record.
 - 5 Dec 2026: Cloudflare Always Use HTTPS turned on (Muddaser's yes); http://dogtur.com/* now 301 to https, no loop, query kept.
 - 11 Dec 2026: STATUS refreshed for the chat clear (Growth Manager roundup). No site work 6–11 Dec; 8 Dec indexing not sent.
+- 15 Dec 2026: rota day (Organic Growth wake-up). No indexing (no yes). GSC 7d: 17 clicks/1.52K impr/pos 32.5; less-poop dropped (core query pos 29→70) after 2 Dec retitle, joint page up (14 clicks, CTR 4.5%). Revert proposed, waiting for his yes.
