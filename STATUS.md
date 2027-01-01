@@ -1,5 +1,7 @@
 # dogtur.com status (the one file a fresh chat reads)
 
+**1 Jan 2027, LIVE (7039cd4):** "our own dogs" claim gone, Amazon's exact sentence on every page with buy links, Hill's protein and fibre numbers corrected from Hill's own pages, article and breadcrumb data, unproven competitor claims out, missing spaces before links fixed. 33 tests pass. Waits for him: star scores, and whether products will really be tested (texts say "tests are planned"). By the Organic Growth Manager on Muddaser's word. Audit with reasons: `~/Muddaser/Projects/organic-growth/sites/dogtur.com/audit-2027-01-01.md`, page map in `page-map/` there.
+
 Chat: "Dogtur.com SEO authority project". Continuous project since 12 Nov 2026: make dogtur.com an authority dog site (Search Console data → indexing, page upgrades, new pages, interlinking, free tools).
 History, roadmap, tools plan, indexing lists, old snapshots: `STATUS_LOG.md` (read only when needed). Retired files: `_archive/`.
 
