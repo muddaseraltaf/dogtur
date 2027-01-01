@@ -19,13 +19,6 @@ minutes: 11
 updated: 2026-11-30
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 Exercise a senior dog with a short walk the dog can finish, a lot of sniffing, and a rest before anyone limps. If the dog is lame, do not "walk it out." Call the vet. A stroller, a sling, or a shorter loop is the adjustment. A human painkiller is not.
 
 The medical frame is the [mobility guide](/senior-dog-mobility/senior-dog-mobility-guide/) and [how to tell if a senior dog is in pain](/senior-dog-mobility/how-to-tell-senior-dog-in-pain/). This page is the outing. It belongs to [living with a senior dog](/senior-dog-lifestyle/living-with-senior-dog-guide/). Age labels, if you are arguing with a birthday, are the [dog age calculator](/tools/dog-age-calculator/) and [what age is a senior dog](/senior-dog-health/what-age-is-a-senior-dog/). There is also an [exercise calculator](/tools/dog-exercise-calculator/) that can spit out a number. Treat that number as a ceiling to negotiate with the dog in front of you, not as a target to hit.

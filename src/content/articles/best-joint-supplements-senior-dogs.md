@@ -100,7 +100,7 @@ The honest synthesis: omega-3s carry the strongest evidence, glucosamine and cho
 
 ## What 30,000+ verified owner reviews say
 
-Before the product-by-product breakdown, here's quantitative signal no competitor pulls: Chewy's public aggregated ratings and owner-feedback summaries for the Dasuquin line, the most-reviewed joint supplement family in senior-dog care. These are verified-purchase ratings — owner experience, not controlled testing, and we're explicit about that distinction.
+Before the product-by-product breakdown, here is what buyers say: Chewy's public aggregated ratings and owner-feedback summaries for the Dasuquin line, the most-reviewed joint supplement family in senior-dog care. These are verified-purchase ratings — owner experience, not controlled testing, and we're explicit about that distinction.
 
 | Listing (Chewy, checked Sept 30, 2026) | Rating | Ratings count | Owners rating "effectiveness" positive |
 |---|---|---|---|

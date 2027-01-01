@@ -5,6 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Faq from '../../components/Faq.astro';
 import { TOOLS, TOOL_CATEGORIES } from '../../data/tools';
 import { faqJsonLd } from '../../lib/faq.mjs';
+import { breadcrumbJsonLd } from '../../lib/schema.mjs';
 
 const SITE = 'https://dogtur.com';
 
@@ -43,7 +44,7 @@ const itemListLd = {
   title="Free Dog Calculators & Tools | Dogtur"
   description="Free dog calculators with the source on every page: feeding amounts, can my dog eat it, dog age in human years, exercise per day, ramp length and chocolate toxicity."
   canonical={`${SITE}/tools/`}
-  jsonLd={[itemListLd, faqJsonLd(faq)]}
+  jsonLd={[itemListLd, breadcrumbJsonLd([['Tools']]), faqJsonLd(faq)]}
 >
   <div class="wrap">
     <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: 'Tools' }]} />

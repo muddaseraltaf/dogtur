@@ -19,13 +19,6 @@ minutes: 12
 updated: 2026-11-30
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 Travel with a senior dog by shortening the day, not by buying a trunk full of gear. The dog needs a way into the car that is not a lift you cannot do, a place to lie down, water, the usual food, and a stop before the dog is desperate. If the dog cannot stand, is in new pain, or has just started a medication, the trip waits.
 
 This sits under [living with a senior dog](/senior-dog-lifestyle/living-with-senior-dog-guide/). The two tools that actually change a car trip are a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/) and, for the destination walks, a [stroller](/senior-dog-gear/best-dog-strollers-senior-dogs/). Flying is a different rulebook: [airline rules for senior dogs](/senior-dog-lifestyle/flying-with-senior-dog-airline-rules/). Do not learn those at the airport.

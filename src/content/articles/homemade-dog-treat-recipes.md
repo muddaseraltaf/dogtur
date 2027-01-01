@@ -22,13 +22,6 @@ hero: "/images/homemade-dog-treat-recipes.jpg"
 heroAlt: "Freshly baked homemade pumpkin dog treats cool on a parchment-lined baking sheet while a senior golden retriever waits nearby."
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 A reasonable homemade dog treat is three plain foods baked or frozen until you can break it into a training size: pumpkin and oat, or banana and oat, with nothing from the "never" list below. These recipes are snacks. They are not a complete diet, and they are not senior-dog food.
 
 Dogtur has not test-baked these in a lab kitchen. The methods are ordinary home-baking ranges. Doneness is "dry enough to snap or soft enough for the teeth your dog has," not a medical specification. For the diet those treats sit on top of, read the [senior dog nutrition guide](/senior-dog-nutrition/senior-dog-nutrition-guide/). For liver, which is its own vitamin A problem, use [how to cook beef liver for dogs](/senior-dog-nutrition/how-to-cook-beef-liver-for-dogs/) instead of inventing a bigger portion here. Store-bought soft options are in [best soft treats for senior dogs](/senior-dog-nutrition/best-soft-treats-senior-dogs/).
@@ -102,7 +95,7 @@ For sore mouths and hot days, skip the oven.
 2. Spoon dots onto parchment or into a silicone mold.
 3. Freeze until solid. Pop them into a freezer bag.
 
-They melt. Use them in the kitchen, not in a pocket on a long walk. A treat pouch is the right idea for dry biscuits. The Outward Hound totes we opened (including B0081XINMA and B0081XINDE) had no offer, so we are not linking a pouch. A small tin you already own works until a listing is actually for sale.
+They melt. Use them in the kitchen, not in a pocket on a long walk. A treat pouch is the right idea for dry biscuits. A small tin you already own works too.
 
 ## What we are not giving you: a liver recipe
 
@@ -112,7 +105,7 @@ Dried liver is the easiest to overfeed, because the water is gone and the vitami
 
 ## Tools that earn a drawer, and tools that do not
 
-We did not lock a single mold or dehydrator ASIN. Models change, and a search is more honest than a dead product page. Every link below is a tagged Amazon search.
+You do not need special tools for these recipes. Models and listings change, so check the live page before you buy.
 
 | Tool | When it is worth it | The page we opened |
 |---|---|---|
@@ -123,7 +116,7 @@ We did not lock a single mold or dehydrator ASIN. Models change, and a search is
 
 ### POPBLOSSOM paw and bone mold
 
-ASIN B07GRGD52Q was in stock when we opened it, with a small remaining quantity. It is a two-piece silicone set, paw and bone, listed as BPA-free and as oven, freezer, microwave, and dishwasher safe, with a stated temperature range from about −40 °F to 446 °F. The page showed about 4.6 stars from roughly 1,900 ratings. Reviewers like how treats release and also call the silicone thin, so set the mold on a sheet pan before you fill it. A different 28-cavity mold (TYH, B07FS7185V) was the right category and **unavailable**. A Messy Mutts tray (B0FQCLRFDZ) had no featured offer. This is the one that had a cart.
+This is a two-piece silicone set, paw and bone, listed as BPA-free and as oven, freezer, microwave, and dishwasher safe, with a stated temperature range from about −40 °F to 446 °F. The page showed about 4.6 stars from roughly 1,900 ratings. Reviewers like how treats release and also call the silicone thin, so set the mold on a sheet pan before you fill it.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B07GRGD52Q.01._SCLZZZZZZZ_SX300_.jpg" alt="Silicone paw and bone dog treat mold" width="120" height="120" loading="lazy" /></a>
@@ -132,7 +125,7 @@ ASIN B07GRGD52Q was in stock when we opened it, with a small remaining quantity.
 
 ### Nordic Ware half sheet
 
-ASIN B0FCZR6B5Z was in stock. The title and the "1-pack" option describe one uncoated aluminum half sheet, exterior about 17.9 by 12.9 by 1 inch, interior about 17.1 by 12.1 inches, with a galvanized steel rim. A later sentence in the description says the set includes two pans. Those lines disagree, so use the number-of-items choice on the live page rather than the stray sentence. The page showed about 4.7 stars from roughly 311 ratings, was in stock, and says to hand wash because a dishwasher can discolor the metal. Use parchment. The pan is for carrying the mold and for baking, not a dog bowl.
+The title and the "1-pack" option describe one uncoated aluminum half sheet, exterior about 17.9 by 12.9 by 1 inch, interior about 17.1 by 12.1 inches, with a galvanized steel rim. A later sentence in the description says the set includes two pans. Those lines disagree, so use the number-of-items choice on the live page rather than the stray sentence. The page showed about 4.7 stars from roughly 311 ratings, and says to hand wash because a dishwasher can discolor the metal. Use parchment. The pan is for carrying the mold and for baking, not a dog bowl.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B0FCZR6B5Z?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0FCZR6B5Z.01._SCLZZZZZZZ_SX300_.jpg" alt="Nordic Ware aluminum half sheet pan" width="120" height="120" loading="lazy" /></a>
@@ -141,7 +134,7 @@ ASIN B0FCZR6B5Z was in stock. The title and the "1-pack" option describe one unc
 
 ### Cosori dehydrator
 
-ASIN B09GFVL7QX was in stock. The listing describes five BPA-free trays, a temperature range of about 95–165 °F, a timer up to 48 hours, and about 350 watts. The title mentions dog treats. That does not make drying raw meat safe. Cook first, then dry, and remember dried food is more calories per gram. The page showed about 4.6 stars from roughly 9,582 ratings. You do not need this machine for the pumpkin or banana recipes.
+The listing describes five BPA-free trays, a temperature range of about 95–165 °F, a timer up to 48 hours, and about 350 watts. The title mentions dog treats. That does not make drying raw meat safe. Cook first, then dry, and remember dried food is more calories per gram. The page showed about 4.6 stars from roughly 9,582 ratings. You do not need this machine for the pumpkin or banana recipes.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B09GFVL7QX?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B09GFVL7QX.01._SCLZZZZZZZ_SX300_.jpg" alt="Cosori food dehydrator" width="120" height="120" loading="lazy" /></a>

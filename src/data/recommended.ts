@@ -1,4 +1,4 @@
-// Dogtur's most recommended products: the top pick from each buying guide.
+// Dogtur's most recommended products: one pick from each buying guide.
 // Images must come from Amazon's sanctioned sources only (SiteStripe image
 // links or the Product Advertising API) — never download/re-host Amazon
 // product photos. Until an image URL is supplied, cards render a placeholder.
@@ -16,7 +16,7 @@ export interface RecommendedProduct {
 export const RECOMMENDED: RecommendedProduct[] = [
   {
     name: 'Hill\u2019s Science Diet Adult 7+',
-    why: 'The dependable, vet-familiar baseline for a healthy senior: moderate protein, restrained fat, and long-term feeding-trial backing.',
+    why: 'The dependable, vet-familiar baseline for a healthy senior: 18.7% protein on a dry-matter basis (per Hill\u2019s), restrained fat, and long-term feeding-trial backing.',
     url: 'https://amzn.to/4yZUm4W',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-senior-dogs/',
@@ -52,7 +52,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Science Diet Adult Sensitive Stomach & Skin',
-    why: 'Digestibility-first with prebiotic fiber: the vet-recommended line behind the strongest owner-reported stool improvements we found.',
+    why: 'A line built around digestibility, with prebiotic fiber: the first pick in our less poop guide.',
     url: 'https://www.amazon.com/dp/B003MW7790?tag=dogtur0f-20',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-less-poop/',
@@ -61,7 +61,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Science Diet Adult Sensitive Stomach & Skin',
-    why: 'A vet-recommended digestibility line with prebiotic fiber: our first suggestion for gassy, sensitive-stomach seniors.',
+    why: 'A vet-recommended digestibility line with prebiotic fiber: one of the picks for gassy, sensitive stomachs in our Boston Terrier guide.',
     url: 'https://www.amazon.com/dp/B003MW7790?tag=dogtur0f-20',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-dog-food-for-boston-terrier/',
@@ -97,7 +97,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Hill\u2019s Prescription Diet w/d Multi-Benefit',
-    why: 'A veterinary high-fiber diet (~22% fiber dry-matter) for dogs whose gut issues need more than an over-the-counter formula.',
+    why: 'A veterinary high-fiber diet (14.4% fiber dry matter in the dry food, per Hill\u2019s) for dogs whose gut issues need more than an over-the-counter formula.',
     url: 'https://amzn.to/4rEcWgm',
     plain: false,
     guideHref: '/senior-dog-nutrition/best-high-fiber-dog-food/',
@@ -115,7 +115,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'Big Barker 7" Orthopedic (Large)',
-    why: 'Dense layered foam that passes the press test for a 70-lb senior: buy for the joints your Golden will have at twelve.',
+    why: '7 inches of layered foam with a 10-year warranty against flattening: buy for the joints your Golden will have at twelve.',
     url: 'https://amzn.to/4hz38jj',
     plain: false,
     guideHref: '/senior-dog-gear/best-dog-beds-for-golden-retrievers/',
@@ -133,7 +133,7 @@ export const RECOMMENDED: RecommendedProduct[] = [
   },
   {
     name: 'simplehuman 50L Semi-Round (Slide Lock)',
-    why: 'A locking-lid stainless can that actually defeats a determined senior scavenger: the slide lock is the whole game.',
+    why: 'A stainless can with a slide lock on the lid. No can is fully dog proof, so a latched cabinet is still safer.',
     url: 'https://amzn.to/4AJkkv7',
     plain: false,
     guideHref: '/senior-dog-gear/dog-proof-trash-cans/',

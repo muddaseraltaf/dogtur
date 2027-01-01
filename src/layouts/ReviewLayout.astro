@@ -1,5 +1,6 @@
 ---
 import { extractFaq, faqJsonLd } from '../lib/faq.mjs';
+import { articleJsonLd, breadcrumbJsonLd } from '../lib/schema.mjs';
 // ReviewLayout: for review / comparison pages (money pages).
 // Adds disclosure, methodology link, and honest Article JSON-LD
 // (comparison roundups are articles, not single-product Reviews).
@@ -23,33 +24,8 @@ const d = entry.data;
 const SITE = 'https://dogtur.com';
 const published = d.status === 'published';
 
-const reviewLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: d.title,
-  description: d.description,
-  author: { '@type': 'Organization', name: 'Dogtur Editorial Team', url: `${SITE}/about/` },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Dogtur',
-    url: SITE,
-    logo: { '@type': 'ImageObject', url: `${SITE}/favicon.svg` },
-  },
-  mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}/${d.sectionSlug}/${d.slug}/` },
-  inLanguage: 'en',
-  ...(d.published && { datePublished: d.published.toISOString().slice(0, 10) }),
-  ...(d.updated && { dateModified: d.updated.toISOString().slice(0, 10) }),
-};
-
-const crumbLd = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' },
-    { '@type': 'ListItem', position: 2, name: d.sectionName, item: `${SITE}/${d.sectionSlug}/` },
-    { '@type': 'ListItem', position: 3, name: d.title },
-  ],
-};
+const reviewLd = articleJsonLd(d);
+const crumbLd = breadcrumbJsonLd([[d.sectionName, `/${d.sectionSlug}/`], [d.title]]);
 ---
 <BaseLayout
   title={`${d.title} | Dogtur`}

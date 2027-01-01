@@ -19,13 +19,6 @@ minutes: 12
 updated: 2026-11-30
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 Trim a senior dog's nails in tiny amounts, with the dog lying or sitting on a non-slip surface, and stop at the first flinch or the first bead of blood. If the nails are already long enough to touch the floor, or the dog cannot stand comfortably while you hold a paw, a groomer or a veterinary visit is the safer first trim. You can maintain them at home after someone else has brought them back to a short length.
 
 Our [grooming guide](/senior-dog-grooming/senior-dog-grooming-daily-care-guide/) already makes the medical point: VCA Hospitals describes nails that touch the ground as too long, and long nails change how the foot meets the floor. That matters more when a dog is arthritic. Pain signs that are not "just the nails" are in [how to tell if a senior dog is in pain](/senior-dog-mobility/how-to-tell-senior-dog-in-pain/). A brush for thin skin is a different job ([brushes for senior dogs](/senior-dog-grooming/best-brushes-senior-dogs-thinning-skin/)).

@@ -19,13 +19,6 @@ minutes: 13
 updated: 2026-11-30
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 Care for a Dachshund by keeping the back out of the jump: ramps to the couch and the car, a low bed, a lean body, and a lift under the chest and hips if you have to pick the dog up. None of that prevents intervertebral disc disease. It removes some of the everyday loads you can actually control. A dog who cries, drags the back legs, or will not walk needs a veterinary emergency visit, not a new ramp.
 
 This is a living-with guide, not a food review. Age brackets for a small dog are in [what age is a senior dog](/senior-dog-health/what-age-is-a-senior-dog/). Joint and back basics that apply to any breed are the [mobility guide](/senior-dog-mobility/senior-dog-mobility-guide/). The ramp math is the [ramp calculator](/tools/dog-ramp-calculator/) and the product filter is [best dog ramps](/senior-dog-gear/best-dog-ramps-senior-dogs/).

@@ -124,7 +124,7 @@ LupinePet's care page says to avoid chemicals such as DEET, which can make Bioth
 
 ## Waterproof collars for large dogs and strong pullers
 
-Search interest here ("best dog collar waterproof for large dogs") is mostly about two worries: will the collar fit a thick neck, and will it survive a hard pull.
+Owners of large dogs usually have two worries: will the collar fit a thick neck, and will it survive a hard pull.
 
 - **Fit range.** LupinePet's Splash (Biothane) lists neck ranges up to 25"–31" in 3/4" and 1" widths. Ruffwear's page aims its Confluence collar at medium-to-large water dogs. Always measure the neck and check the chart.
 - **Hardware matters more than webbing.** Large dogs stress the buckle and D-ring first. Prefer solid brass, stainless or aluminum over plastic. The Tuff Pupper's brass hardware and lifetime guarantee against defects are why it's listed for powerful dogs.

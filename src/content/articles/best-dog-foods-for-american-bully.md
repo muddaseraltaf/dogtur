@@ -73,7 +73,7 @@ Those protein numbers are well above the legal floor. AAFCO sets the minimum at 
 
 ## Is there really such a thing as "bully-specific" dog food?
 
-No — and this is the claim competitors almost never challenge. AAFCO has no breed-specific nutrient profile, so there is no official standard a food must meet to be "for Bullies." What brands like Bully Max sell is a standard high-protein, high-calorie adult formula (their 30/20 is 30% protein, 20% fat, ~535 kcal/cup, per [Bully Max's own nutrition tables](https://shop.bullymax.com/collections/bully-max-dog-food)) dressed in bully branding. Judge every food on protein, fat, calorie density, and the AAFCO statement — the rest is marketing.
+No. AAFCO has no breed-specific nutrient profile, so there is no official standard a food must meet to be "for Bullies." What brands like Bully Max sell is a standard high-protein, high-calorie adult formula (their 30/20 is 30% protein, 20% fat, ~535 kcal/cup, per [Bully Max's own nutrition tables](https://shop.bullymax.com/collections/bully-max-dog-food)) dressed in bully branding. Judge every food on protein, fat, calorie density, and the AAFCO statement — the rest is marketing.
 
 ## How much protein does a Bully need to hold muscle?
 
@@ -117,7 +117,7 @@ Practical takeaway: if you feed grain-free, check that the formula isn't just gr
 
 ## Joint stress under a heavy frame
 
-The single biggest nutritional lever for a heavy frame is weight: lean body condition does more for joints than any supplement. Glucosamine, chondroitin, and EPA/DHA are reasonable supporting ingredients but don't reverse arthritis. A Bully who is stiff after rest or reluctant on stairs needs a vet visit.
+The single biggest nutritional lever for a heavy frame is weight: lean body condition does more for joints than any supplement. [Glucosamine, chondroitin, and EPA/DHA](/senior-dog-mobility/best-joint-supplements-senior-dogs/) are reasonable supporting ingredients but don't reverse arthritis. A Bully who is stiff after rest or reluctant on stairs needs a vet visit.
 
 ## Formulas compared on label and spec
 

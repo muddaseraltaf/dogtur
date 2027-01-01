@@ -46,28 +46,27 @@ A stroller does not replace pain care. It lets a dog who still wants to be outsi
 ## Key takeaways
 
 - Buy under the weight limit, not at it. A 48-pound dog does not belong in a stroller rated to 50 pounds once you add a bed and a water bottle.
-- Entry matters more than cup holders. The Dark Lilac No-Zip Expedition that was in stock lists front and rear doors and a 150-pound maximum.
-- The older Fog Expedition page (B073WXCYKH) has the large review count and no cart. The Pet Rover Prime colors we opened were unavailable or 404. Those are not the buttons.
+- Entry matters more than cup holders. The Dark Lilac No-Zip Expedition lists front and rear doors and a 150-pound maximum.
 - A detachable carrier is not an airline cabin bag unless the listing says it is approved. The HPZ Pet Rover Prime text we read says the carrier is **not** for airline in-cabin travel.
 - Jogging strollers are for pavement and your fitness, not for a dog who is unsteady. Confirm tire type on the live page. Listings contradict each other.
 - Never give human painkillers so a dog can "make it" without the stroller.
 
 ## At a glance
 
-We have not pushed these strollers. Specs are from the product pages we could read on 30 November 2026. Where the page was messy, the row is a search, not a single ASIN.
+We have not pushed these strollers. Specs are from the product pages we could read on 30 November 2026.
 
 | Stroller | Best for | What the listing actually says | Watch out for |
 |-----|----------|--------------------------------|---------------|
-| <a class="amazon-link" href="https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Expedition, Dark Lilac</a> | Large or injured dogs | In stock with a cart when we opened it; dual zipperless entry; listed 150 lb maximum; about 26 lb; gel-filled tires | This color has only a handful of ratings. The Fog listing has far more reviews and no offer |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Pet Gear NO-Zip, Mountain Lilac</a> | Seniors under 40 lb who need two doors | In stock with a price; dual entry; listed 40 lb maximum; cabin about 26 x 15 x 20 in | About 4.9 stars from only about 22 ratings on this color. 40 lb is a ceiling |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B0GQW8S5ZL?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Happy Trails No-Zip, Cotton Candy</a> | Dogs under 30 lb | In stock when we opened it; zipperless; listed 30 lb maximum; about 14 lb; 24 x 11 x 22 in on the spec table | This color had about 5 ratings. A 30 lb limit is a ceiling |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B0GH8XDGN1?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Jogger, extra large</a> | A wider three-wheel frame | In stock; listed 90 lb maximum; about 35 lb; no-zip; 12 in front wheel | The listing disagrees with itself on whether the tires are airless or air-filled. About 12 ratings |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0GZ8Y5C3P?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Expedition, Dark Lilac</a> | Large or injured dogs | Dual zipperless entry; listed 150 lb maximum; about 26 lb; gel-filled tires | This color has only a handful of ratings |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Pet Gear NO-Zip, Mountain Lilac</a> | Seniors under 40 lb who need two doors | Dual entry; listed 40 lb maximum; cabin about 26 x 15 x 20 in | About 4.9 stars from only about 22 ratings on this color. 40 lb is a ceiling |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0GQW8S5ZL?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Happy Trails No-Zip, Cotton Candy</a> | Dogs under 30 lb | Zipperless; listed 30 lb maximum; about 14 lb; 24 x 11 x 22 in on the spec table | This color had about 5 ratings. A 30 lb limit is a ceiling |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0GH8XDGN1?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">No-Zip Jogger, extra large</a> | A wider three-wheel frame | Listed 90 lb maximum; about 35 lb; no-zip; 12 in front wheel | The listing disagrees with itself on whether the tires are airless or air-filled. About 12 ratings |
 
 ## How we picked: an honest note
 
-Dogtur has not folded, weighed, or walked these strollers. There is no pavement test and no senior dog sitting in one for this guide. We read manufacturer text on Amazon: entry style, posted weight limit, stated product weight, and whether a carrier claims airline approval. Review summaries on those pages are other owners, attributed as such. A stroller we could not pin to a stable ASIN is a tagged search, not a fake product link.
+Dogtur has not folded, weighed, or walked these strollers. There is no pavement test and no senior dog sitting in one for this guide. We read manufacturer text on Amazon: entry style, posted weight limit, stated product weight, and whether a carrier claims airline approval. Review summaries on those pages are other owners, attributed as such.
 
-Hands-on fold and curb tests are the original element still missing. Until then, treat this as a spec filter.
+Treat this guide as a spec filter.
 
 ## What to measure before you buy
 
@@ -86,9 +85,9 @@ If the dog cannot step in, a [ramp](/senior-dog-gear/best-dog-ramps-senior-dogs/
 
 ## Strollers worth a closer look
 
-### Pet Gear No-Zip Expedition, Dark Lilac — the large cabin that had a cart
+### Pet Gear No-Zip Expedition, Dark Lilac — the large cabin
 
-The color that was actually for sale (ASIN B0GZ8Y5C3P) is the Dark Lilac No-Zip Expedition. When we opened it, the page showed a price, an Add to Cart button, and In Stock. The listing is the same dual-entry zipperless design: front or rear loading so a long dog does not have to turn around, a 150-pound maximum, about 26 pounds, two interior tethers, and gel-filled tires. This color's own rating count is small. The older Fog page (B073WXCYKH) showed about 4.5 stars from roughly 919 ratings, including praise for large seniors and complaints about front wheels, and it had **no featured offer**. We are linking the color with a cart, not the color with the bigger review pile and no buy button.
+The color we link (ASIN B0GZ8Y5C3P) is the Dark Lilac No-Zip Expedition. The listing describes a dual-entry zipperless design: front or rear loading so a long dog does not have to turn around, a 150-pound maximum, about 26 pounds, two interior tethers, and gel-filled tires. This color's own rating count is small. The older Fog page (B073WXCYKH) showed about 4.5 stars from roughly 919 ratings, including praise for large seniors and complaints about front wheels.
 
 **Worth a closer look if:** the dog is too long or too heavy for a 30- or 40-pound cabin, and you can store a large fold. It is a poor fit for a walk-up unless you have tried the folded size in the stairwell.
 
@@ -99,11 +98,11 @@ The color that was actually for sale (ASIN B0GZ8Y5C3P) is the Dark Lilac No-Zip 
 
 ### Pet Gear NO-Zip, Mountain Lilac — dual entry under 40 pounds
 
-The page we opened (ASIN B09BBSBJTR, Mountain Lilac 2023) was in stock, with a price and a delivery date. The listing gives a 40-pound maximum, dual front-and-back entry so you do not have to lift the dog, a zipperless latch, and an interior of about 26 by 15 by 20 inches. That is a wider cabin than the Happy Trails and a much lower weight limit than the Expedition. This color showed about 4.9 stars from only about 22 ratings. An older view of a related Pet Gear page carried a much larger rating count; we are using the count on the page that was for sale.
+The page we opened (ASIN B09BBSBJTR, Mountain Lilac 2023) gives a 40-pound maximum, dual front-and-back entry so you do not have to lift the dog, a zipperless latch, and an interior of about 26 by 15 by 20 inches. That is a wider cabin than the Happy Trails and a much lower weight limit than the Expedition. This color showed about 4.9 stars from only about 22 ratings. An older view of a related Pet Gear page carried a much larger rating count; we are using the count on the page we link.
 
 Forty pounds is the ceiling. A reviewer who owns both this stroller and an Expedition said a 41-pound senior was snug in the smaller one. If your dog is near 40 pounds and long, use the towel test before you skip the Expedition.
 
-We did not keep a Pet Rover Prime button. The black page (B07HYZGS53) was unavailable, another color was unavailable, and a taupe ASIN 404'd. Those pages said the detachable carrier is not for airline in-cabin travel. Do not assume any stroller carrier is a plane bag.
+We looked at the HPZ Pet Rover Prime too and do not link it. Its pages said the detachable carrier is not for airline in-cabin travel. Do not assume any stroller carrier is a plane bag.
 
 **Worth a closer look if:** the dog is honestly under 40 pounds and you want two doors. The review sample on this color is small. It is the wrong stroller for a 60-pound dog.
 
@@ -112,9 +111,9 @@ We did not keep a Pet Rover Prime button. The black page (B07HYZGS53) was unavai
   <p><a class="affiliate-btn" href="https://www.amazon.com/dp/B09BBSBJTR?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 </div>
 
-### Pet Gear No-Zip Happy Trails, Cotton Candy — the small cabin that was in stock
+### Pet Gear No-Zip Happy Trails, Cotton Candy — the small cabin
 
-The page we opened (ASIN B0GQW8S5ZL, model A8100NZCC) is the Cotton Candy Happy Trails. It was in stock. The listing gives a 30-pound maximum, a stroller weight of about 14 pounds, a folded size around 32 by 17.75 by 10.5 inches, and dimensions of 24 by 11 by 22 inches. It describes a zipperless entry, a safety tether, an elevated paw rest, a panoramic window, and 600-denier water-resistant fabric. Four wheels. This color showed about 3.6 stars from only about 5 ratings. That sample is too small to treat as a verdict. Older Happy Trails colors have larger review counts on other ASINs; we are linking the page that was actually for sale, not a color we could not pin.
+The page we opened (ASIN B0GQW8S5ZL, model A8100NZCC) is the Cotton Candy Happy Trails. The listing gives a 30-pound maximum, a stroller weight of about 14 pounds, a folded size around 32 by 17.75 by 10.5 inches, and dimensions of 24 by 11 by 22 inches. It describes a zipperless entry, a safety tether, an elevated paw rest, a panoramic window, and 600-denier water-resistant fabric. Four wheels. This color showed about 3.6 stars from only about 5 ratings. That sample is too small to treat as a verdict. Older Happy Trails colors have larger review counts on other ASINs; the numbers here are for the color we link.
 
 Thirty pounds is the ceiling, not the target. A 28-pound dog plus a pad is already over. The cabin is narrow (about 11 inches on that dimension line). A long senior who cannot turn around may still hate it even if the scale says yes. Use Pet Gear's own towel test: fold a towel to the cabin length and width and set the dog on it before you trust the number.
 
@@ -127,7 +126,7 @@ Thirty pounds is the ceiling, not the target. A 28-pound dog plus a pad is alrea
 
 ### Pet Gear No-Zip Jogger, extra large — wider, heavier, and the tire line disagrees with itself
 
-The Salt extra-large jogger we opened (ASIN B0GH8XDGN1, model 8400XLS) was in stock. The page lists a 90-pound maximum, a stroller weight of about 35 pounds, three wheels, a 12-inch front wheel, a no-zip entry, and dimensions around 35 by 27 by 42.5 inches, which reads like the whole stroller rather than the cabin. The listing does not agree with itself about the tires. The title and a highlight say airless. A bullet says air-filled rubber. Those are different tires, and we are not choosing a winner from conflicting lines. Read the current bullets and the photos on the page you buy.
+The Salt extra-large jogger we opened (ASIN B0GH8XDGN1, model 8400XLS) lists a 90-pound maximum, a stroller weight of about 35 pounds, three wheels, a 12-inch front wheel, a no-zip entry, and dimensions around 35 by 27 by 42.5 inches, which reads like the whole stroller rather than the cabin. The listing does not agree with itself about the tires. The title and a highlight say airless. A bullet says air-filled rubber. Those are different tires, and we are not choosing a winner from conflicting lines. Read the current bullets and the photos on the page you buy.
 
 Twelve ratings at the time we looked, shown as 5 stars, is not a test. It is a small sample. Thirty-five pounds is a lot of stroller to lift into a car before the dog is even in it. A 90-pound rating does not mean an 85-pound arthritic dog will be comfortable or that the frame will feel stable on a curb. Jogging with a senior who is in the stroller because walking hurts is still a bad plan. This is a roll, not a run.
 
@@ -193,7 +192,7 @@ Also wait if the only stroller that fits the weight will not fit the apartment s
 
 ### What dog stroller is best for a large senior?
 
-One with a posted limit well above the dog's weight and an entry the dog can walk through. The Dark Lilac No-Zip Expedition that had a cart lists 150 pounds and front-and-rear doors. The older Fog color has more reviews and did not have an offer. Try the folded size against your car before you depend on it.
+One with a posted limit well above the dog's weight and an entry the dog can walk through. The Dark Lilac No-Zip Expedition lists 150 pounds and front-and-rear doors. Try the folded size against your car before you depend on it.
 
 ### Are dog strollers safe for arthritic dogs?
 
@@ -217,11 +216,11 @@ Pay the dog for one paw, then two, on a non-slip mat at home, with the brake on.
 
 ### Is a pet stroller allowed on a plane?
 
-Assume no until the airline says yes. Detachable "car seat" carriers we looked at were labeled not for airline in-cabin travel, and those colors were not for sale. Call the airline with the dog's measurements before you book.
+Assume no until the airline says yes. Detachable "car seat" carriers we looked at were labeled not for airline in-cabin travel. Call the airline with the dog's measurements before you book.
 
 ### The big stroller is out of stock. Should I buy a smaller one and hope?
 
-No. An undersized cabin is how dogs get hurt and how frames tip. The Dark Lilac Expedition is the large cabin that had a cart when we looked. If that page later has no offer, wait for a listing that clears the dog's weight. Do not drop to the 30- or 40-pound model and hope.
+No. An undersized cabin is how dogs get hurt and how frames tip. If the large stroller is sold out, wait for a listing that clears the dog's weight. Do not drop to the 30- or 40-pound model and hope.
 
 ---
 

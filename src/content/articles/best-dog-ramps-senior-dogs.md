@@ -69,7 +69,7 @@ The best ramp is long enough to keep the incline gentle, wide enough for your do
 
 ## What hundreds of verified owners report
 
-Before the product-by-product breakdown, here's quantitative signal no competitor pulls: public aggregated ratings for the main ramps on this list, with the recurring themes from written reviews. These are verified-purchase ratings — owner experience, not controlled testing.
+Before the product-by-product breakdown, here is what buyers say: public aggregated ratings for the main ramps on this list, with the recurring themes from written reviews. These are verified-purchase ratings — owner experience, not controlled testing.
 
 | Ramp (checked Sept 30, 2026) | Rating | Ratings | The recurring pattern in written reviews |
 |---|---|---|---|

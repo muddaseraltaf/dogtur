@@ -22,13 +22,6 @@ hero: "/images/senior-dog-mental-stimulation-enrichment.jpg"
 heroAlt: "A grey-muzzled senior dog stands in a bright kitchen, sniffing a row of small ceramic cups in a simple scent game."
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 The useful mental workout for an old dog is short, successful, and mostly done with the nose: find the kibble, lick the mat, practice one cue the dog already knows. It is not a long hike, a hard puzzle, or a cure for dementia.
 
 This is the idea list. The product closer is [best puzzle toys for senior dogs](/senior-dog-behavior/best-puzzle-toys-senior-dogs/). Behavior changes that are new, sudden, or worse at night belong in the [behavior guide](/senior-dog-behavior/senior-dog-behavior-changes-guide/) and the [dementia signs guide](/senior-dog-behavior/dog-dementia-signs-canine-cognitive-dysfunction/), then with your veterinarian. Age in human years is a rough label; the [dog age calculator](/tools/dog-age-calculator/) is a conversation starter, not a diagnosis.

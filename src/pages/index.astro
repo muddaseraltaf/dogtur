@@ -7,6 +7,7 @@ import { getCollection } from 'astro:content';
 import { SECTIONS } from '../data/sections';
 import { TOOLS } from '../data/tools';
 import { RECOMMENDED } from '../data/recommended';
+import AmazonSentence from '../components/AmazonSentence.astro';
 import ProductCard from '../components/ProductCard.astro';
 
 const SITE = 'https://dogtur.com';
@@ -152,7 +153,7 @@ const topProducts = RECOMMENDED.filter((p) => p.image).slice(0, 4);
           <h2>Our most recommended products</h2>
           <a class="see-all sans" href="/recommended-products/">See the full list →</a>
         </div>
-        <p class="home-note">The top pick from each buying guide. Amazon links are affiliate links; they never decide what we recommend.</p>
+        <p class="home-note">One pick from each buying guide. We have not tested them. Amazon links are affiliate links; they never decide what we recommend. <AmazonSentence /></p>
         <div class="product-grid">
           {topProducts.map((p) => <ProductCard product={p} />)}
         </div>

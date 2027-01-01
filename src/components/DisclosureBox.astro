@@ -1,10 +1,13 @@
 ---
 // DisclosureBox: short affiliate disclosure shown at the top of every
-// review/comparison (money) page. Required by the editorial policy.
+// review/comparison (money) page, and on any other page with Amazon links.
+// Required by the editorial policy.
+import AmazonSentence from './AmazonSentence.astro';
 ---
 <aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
   <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
   through links on this page, we may earn a commission at no extra cost to you.
+  <AmazonSentence />
   Commissions never influence our rankings. Picks come from published research,
   labels and specs, and owner reviews; we have not hands-on tested them unless the page says so.
   <a href="/affiliate-disclosure/">Read our full disclosure</a>.

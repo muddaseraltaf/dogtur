@@ -1,5 +1,6 @@
 ---
 // How much exercise does my dog need? Math + breed data in src/lib/dog-exercise.mjs (tested).
+import AmazonSentence from '../../components/AmazonSentence.astro';
 import ToolLayout from '../../layouts/ToolLayout.astro';
 import { BREEDS, TYPES, BANDS } from '../../lib/dog-exercise.mjs';
 
@@ -159,10 +160,12 @@ const faq = [
     <a href={amz('dog puzzle feeder')} rel="nofollow sponsored noopener" target="_blank" class="amazon-link">puzzle feeder</a>
     are ideal for rainy days, older dogs and flat-faced breeds. More ideas in our <a href="/senior-dog-behavior/senior-dog-mental-stimulation-enrichment/">mental stimulation guide for senior dogs</a> and <a href="/senior-dog-behavior/best-puzzle-toys-senior-dogs/">puzzle toys for senior dogs</a>.
   </p>
+  <p class="small-note">The snuffle mat and puzzle feeder links are affiliate links. <AmazonSentence /></p>
 
   <h2>Related guides and tools</h2>
   <ul>
     <li><a href="/senior-dog-gear/best-waterproof-dog-collars/">Waterproof dog collars</a> that don’t stay wet and smelly after rainy walks.</li>
+    <li><a href="/senior-dog-gear/best-dog-umbrella/">Dog umbrellas: do leash umbrellas work?</a></li>
     <li><a href="/senior-dog-mobility/best-joint-supplements-senior-dogs/">Joint supplements for senior dogs</a>: what the evidence says.</li>
     <li><a href="/tools/dog-age-calculator/">Dog age calculator</a>: is your dog a senior yet for its size?</li>
     <li><a href="/tools/">All free dog tools</a>.</li>

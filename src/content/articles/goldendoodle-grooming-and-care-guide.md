@@ -19,13 +19,6 @@ minutes: 13
 updated: 2026-11-30
 ---
 
-<aside class="disclosure-box" role="note" aria-label="Affiliate disclosure">
-  <strong>Affiliate disclosure:</strong> Dogtur is reader-supported. When you buy
-  through links on this page, we may earn a commission at no extra cost to you.
-  Commissions never influence our rankings.
-  <a href="/affiliate-disclosure/">Read our full disclosure</a>.
-</aside>
-
 A Goldendoodle stays comfortable if you brush to the skin on a schedule, not if you buy a new brush the week the coat mats. The coat is not a Golden Retriever coat with curls added. A brush that works on a Golden's feathering can skate over a doodle mat and leave it underneath. Plan on line brushing, a metal comb as the test, regular professional grooms, and a bath only when the coat is already brushed out.
 
 The daily skeleton is the [grooming guide](/senior-dog-grooming/senior-dog-grooming-daily-care-guide/). The short tool list is the [DIY grooming kit](/senior-dog-grooming/diy-dog-grooming-kit/). Golden Retriever brushes are a useful comparison and the wrong shopping list if you stop there: [best brush for a Golden Retriever](/senior-dog-grooming/best-brush-for-golden-retriever/). Shampoo, when the skin is dry or the bottle is full of perfume, is [shampoos for sensitive skin](/senior-dog-grooming/best-shampoos-senior-dogs-sensitive-skin/).

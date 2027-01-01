@@ -57,12 +57,12 @@ Start with the diet, not the pocket. Our [senior dog food guide](/senior-dog-nut
 |-----|----------|----------------------|---------------|
 | <a class="amazon-link" href="https://www.amazon.com/dp/B07217Y7YW?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Zuke's Mini Naturals beef, 6 oz</a> | Training, sore mouths | Soft, about 2 kcal each on the listing, all life stages, no corn/wheat/soy, beef first | Still a treat; flavor may not suit a novel-protein diet |
 | <a class="amazon-link" href="https://www.amazon.com/dp/B0007A0AQM?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Zuke's Mini Naturals chicken, 6 oz</a> | Same job, chicken | Listing describes the same soft, low-calorie training bite with chicken | Do not use if chicken is a known problem food for this dog |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B001BSBFUO?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Greenies Pill Pockets, chicken capsule</a> | Hiding a capsule | In stock when we opened it; soft pouch; listing says under 25 kcal; all life stages | Wheat flour and dried corn syrup are on the ingredient list we saw. The bag prints a daily limit |
-| <a class="amazon-link" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">POPBLOSSOM mold</a> | You want to control the ingredient list | In-stock silicone paw and bone mold. The food rules are on the recipe page | A mold is not a lower-calorie guarantee |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B001BSBFUO?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Greenies Pill Pockets, chicken capsule</a> | Hiding a capsule | Soft pouch; listing says under 25 kcal; all life stages | Wheat flour and dried corn syrup are on the ingredient list we saw. The bag prints a daily limit |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">POPBLOSSOM mold</a> | You want to control the ingredient list | Silicone paw and bone mold. The food rules are on the recipe page | A mold is not a lower-calorie guarantee |
 
 ## How we picked: an honest note
 
-We have not fed these to senior dogs. We opened the Zuke's beef listing and read the calorie line, the life-stage line, and the "no corn, wheat, or soy" line. The chicken pouch is a sibling SKU described the same way in the product text we retrieved; if the live title does not match, do not buy it from habit. Pill pockets and bake molds are searches because those aisles reshuffle ASINs. Nothing here is a dental treatment. A soft treat does not fix periodontal disease. That conversation is with your veterinarian, and the daily mouth check is in the [grooming guide](/senior-dog-grooming/senior-dog-grooming-daily-care-guide/).
+We have not fed these to senior dogs. We opened the Zuke's beef listing and read the calorie line, the life-stage line, and the "no corn, wheat, or soy" line. The chicken pouch is a sibling SKU described the same way in the product text we retrieved; if the live title does not match, do not buy it from habit. Nothing here is a dental treatment. A soft treat does not fix periodontal disease. That conversation is with your veterinarian, and the daily mouth check is in the [grooming guide](/senior-dog-grooming/senior-dog-grooming-daily-care-guide/).
 
 ## What "soft" needs to mean
 
@@ -98,7 +98,7 @@ The pieces are intentionally small. That is the point for training and for a dog
 
 ### Zuke's Mini Naturals chicken — same shape, different meat
 
-The chicken 6 oz pouch (ASIN B0007A0AQM) was in stock when we opened it. The title says soft and chewy, real chicken, about 2 calories each, no corn, wheat, or soy, all life stages. If your dog itches on chicken, this is the one to skip, not the one to "try a few."
+The title of the chicken 6 oz pouch (ASIN B0007A0AQM) says soft and chewy, real chicken, about 2 calories each, no corn, wheat, or soy, all life stages. If your dog itches on chicken, this is the one to skip, not the one to "try a few."
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B0007A0AQM?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0007A0AQM.01._SCLZZZZZZZ_SX300_.jpg" alt="Zuke's Mini Naturals chicken training treats" width="120" height="120" loading="lazy" /></a>
@@ -107,7 +107,7 @@ The chicken 6 oz pouch (ASIN B0007A0AQM) was in stock when we opened it. The tit
 
 ### Greenies Pill Pockets, chicken, capsule size
 
-The pouch we opened (ASIN B001BSBFUO) is Greenies Pill Pockets, chicken, large or capsule size, 7.9 ounces, about 30 pieces. It was in stock. The page showed about 4.7 stars from roughly 23,000 ratings. The listing says the pieces are soft, all life stages, and under 25 calories each, and that a built-in pouch hides a capsule. The ingredient list on that page starts with chicken and also includes wheat flour, wheat gluten, and dried corn syrup.
+The pouch we opened (ASIN B001BSBFUO) is Greenies Pill Pockets, chicken, large or capsule size, 7.9 ounces, about 30 pieces. The page showed about 4.7 stars from roughly 23,000 ratings. The listing says the pieces are soft, all life stages, and under 25 calories each, and that a built-in pouch hides a capsule. The ingredient list on that page starts with chicken and also includes wheat flour, wheat gluten, and dried corn syrup.
 
 The package calls itself veterinarian-recommended based on a survey of U.S. veterinarians. We have not seen that survey. We are not upgrading the sentence into our own claim. The Q&A on the page prints a daily limit by body weight. Follow the pouch and your vet. We are not repeating that limit as a dose we calculated. A dog on several medications can eat several pockets a day without anyone calling them treats. They are treats. Tell the clinic, especially on a weight or kidney plan.
 
@@ -122,7 +122,7 @@ Wheat and corn syrup matter if your vet has the dog avoiding them. Chicken matte
 
 ### Bake a softer bite
 
-If the bag is too long for the diet you are running, a pumpkin-oat dot from [homemade dog treat recipes](/senior-dog-nutrition/homemade-dog-treat-recipes/) is the alternative. The mold that was in stock is the POPBLOSSOM paw-and-bone set (ASIN B07GRGD52Q): two silicone pieces, listed as BPA-free, with a stated range of about −40 °F to 446 °F. It is optional. A teaspoon on parchment makes the same food.
+If the bag is too long for the diet you are running, a pumpkin-oat dot from [homemade dog treat recipes](/senior-dog-nutrition/homemade-dog-treat-recipes/) is the alternative. The mold we looked at is the POPBLOSSOM paw-and-bone set (ASIN B07GRGD52Q): two silicone pieces, listed as BPA-free, with a stated range of about −40 °F to 446 °F. It is optional. A teaspoon on parchment makes the same food.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B07GRGD52Q?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B07GRGD52Q.01._SCLZZZZZZZ_SX300_.jpg" alt="Silicone paw and bone treat mold" width="120" height="120" loading="lazy" /></a>

@@ -54,7 +54,7 @@ This page sits under our [senior dog behavior guide](/senior-dog-behavior/senior
 - Supervise every session. Every listing we opened says the toy is not indestructible and should not be left with the dog.
 - Plush hide-and-seek toys are for light chewers only. Hide-A-Squirrel's own page says it is not a chew toy.
 - Keep the food inside the treat budget. Use the [dog calorie calculator](/tools/dog-calorie-calculator/) and count puzzle food as part of the day's calories, not extra.
-- The snuffle mat we could actually buy on 30 November 2026 was the Vivifying 26 by 16.5 inch felt mat. A PAW5 page we had opened earlier (B01N1FV55I) was the right kind of product and had no offer. Do not wait on an empty listing.
+- The snuffle mat in this guide is the Vivifying 26 by 16.5 inch felt mat.
 
 ## At a glance
 
@@ -62,7 +62,7 @@ Facts below are from the Amazon listing we opened. We have not put these toys in
 
 | Toy | Best for | Why it fits an older dog | Watch out for |
 |-----|----------|--------------------------|---------------|
-| <a class="amazon-link" href="https://www.amazon.com/dp/B0B77K8PZK?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Vivifying snuffle mat</a> | Nose work on the floor | 26 x 16.5 in felt, 8 hide spots, non-slip back claimed, machine wash, in stock when we opened it | Listing says not for large aggressive chewers; reviewers say it curls and can tear |
+| <a class="amazon-link" href="https://www.amazon.com/dp/B0B77K8PZK?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Vivifying snuffle mat</a> | Nose work on the floor | 26 x 16.5 in felt, 8 hide spots, non-slip back claimed, machine wash | Listing says not for large aggressive chewers; reviewers say it curls and can tear |
 | <a class="amazon-link" href="https://www.amazon.com/dp/B087DNRV39?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Nina Ottosson Puppy Tornado</a> | A first spinning puzzle | Level 2, about 9.8 inches, holds 1/2 cup, sliding bones and layers | Some dogs solve it in seconds; plastic parts can be chewed |
 | <a class="amazon-link" href="https://www.amazon.com/dp/B0002AR0I8?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">KONG Classic, Large</a> | Licking, crate time | Hollow rubber you stuff; no sliding parts; large size for average chewers | Wrong size is a choke risk; power chewers destroy the red formula |
 | <a class="amazon-link" href="https://www.amazon.com/dp/B0002I0O60?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Hide-A-Squirrel, Medium</a> | Soft hide-and-seek | Three squeaky squirrels in a plush trunk; low physical demand | Not a chew toy; stuffing and squeakers come out |
@@ -100,15 +100,15 @@ A practical session: scatter a tablespoon of the dog's own kibble in a mat, sit 
 
 ## Toys worth a closer look
 
-### Vivifying snuffle mat — the floor mat that was actually for sale
+### Vivifying snuffle mat — a felt mat for the floor
 
-The page we opened on 30 November 2026 (ASIN B0B77K8PZK) is a Vivifying felt snuffle mat, model 20220721, listed at 26 by 16.5 inches, with eight places to hide food, a claimed non-slip back, roll-up straps, and machine or hand washing. It was in stock, sold by Vivifying Direct, and showed about 4.1 stars from roughly 1,978 ratings. The listing says it suits small dogs, cats, and rabbits and is **not** recommended for large aggressive chewers. A later line in the description also says "large medium small," which contradicts the bullet. Believe the clearer warning: if your dog shreds fabric, this is the wrong mat.
+The page we opened on 30 November 2026 (ASIN B0B77K8PZK) is a Vivifying felt snuffle mat, model 20220721, listed at 26 by 16.5 inches, with eight places to hide food, a claimed non-slip back, roll-up straps, and machine or hand washing. It showed about 4.1 stars from roughly 1,978 ratings. The listing says it suits small dogs, cats, and rabbits and is **not** recommended for large aggressive chewers. A later line in the description also says "large medium small," which contradicts the bullet. Believe the clearer warning: if your dog shreds fabric, this is the wrong mat.
 
 The review summary on that page is useful and mixed. People say dogs stay with it for a while and that it slows a meal. They also say the mat arrives rolled and will not lie flat, that the felt is stiff at first (the maker says to machine-wash it once), and that some dogs tear it. One comment said the material felt hard on a dog's nose. That is a reason to watch the first session. If the dog paws the mat up or mouths the felt, take it away.
 
 We are not repeating the listing's claim that a snuffle mat prevents digestive problems. Slowing a gulp can be pleasant. It is not a treatment for bloat or for any disease.
 
-**Worth a closer look if:** the dog is small or medium, does not shred toys, and you want nose work with no standing required. Skip it for a power chewer, and do not leave it damp in a crate. An earlier PAW5 mat (B01N1FV55I) was the same category and had no offer when we opened it, which is why it is not the button.
+**Worth a closer look if:** the dog is small or medium, does not shred toys, and you want nose work with no standing required. Skip it for a power chewer, and do not leave it damp in a crate.
 
 <div class="product-cta">
   <a class="product-cta-img" href="https://www.amazon.com/dp/B0B77K8PZK?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener"><img src="https://m.media-amazon.com/images/P/B0B77K8PZK.01._SCLZZZZZZZ_SX300_.jpg" alt="Vivifying felt snuffle mat" width="120" height="120" loading="lazy" /></a>
@@ -156,7 +156,7 @@ This is a fine rainy-day game for a gentle senior who carries toys. It is a bad 
 
 ### LickiMat Classic Soother — licking, not a puzzle
 
-The turquoise Classic Soother we opened (ASIN B086TZSK7R) is a rubber lick mat about 7.87 inches square. It was in stock. The page showed about 4.4 stars from roughly 2,604 ratings. The maker's own text says it is not a chew toy, to supervise, and that a known chewer should get the brand's Tuff version instead. Reviewers split on durability: some dogs lick it for a while, and a lot of owners report thin rubber that tears.
+The turquoise Classic Soother we opened (ASIN B086TZSK7R) is a rubber lick mat about 7.87 inches square. The page showed about 4.4 stars from roughly 2,604 ratings. The maker's own text says it is not a chew toy, to supervise, and that a known chewer should get the brand's Tuff version instead. Reviewers split on durability: some dogs lick it for a while, and a lot of owners report thin rubber that tears.
 
 The listing also claims the mat releases endorphins, cleans teeth, and is recommended by vets. We are not treating those sentences as findings. What we can say is narrower: a flat textured mat lets a dog lick a thin smear of food while lying down, which is an easy job for sore joints and sore teeth. Spread a little of the dog's own wet food or plain pumpkin. Skip xylitol peanut butter. Stick it to a tray if it slides; this model is not described as having suction cups. Take it away when the food is gone.
 
@@ -260,7 +260,7 @@ You need pieces the dog can eat with the teeth it has, inside the day's calorie 
 
 ### The snuffle mat I want says unavailable. What now?
 
-That happened on the PAW5 page we opened. Use a tagged search for a non-slip washable snuffle mat, read the current title, and avoid anything with long loose strings.
+Search for another non-slip washable snuffle mat, read the current title, and avoid anything with long loose strings.
 
 ---
 

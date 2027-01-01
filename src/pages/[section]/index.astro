@@ -7,6 +7,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { SECTIONS } from '../../data/sections';
 import { TOOLS } from '../../data/tools';
+import { breadcrumbJsonLd } from '../../lib/schema.mjs';
 
 export async function getStaticPaths() {
   return SECTIONS.map((s) => ({ params: { section: s.slug }, props: { section: s } }));
@@ -49,7 +50,7 @@ const itemListLd = {
   title={`${section.name} | Dogtur`}
   description={`${section.blurb} Research-based guides and honest reviews from Dogtur.`}
   canonical={`${SITE}/${section.slug}/`}
-  jsonLd={itemListLd}
+  jsonLd={[itemListLd, breadcrumbJsonLd([[section.name]])]}
 >
   <div class="wrap">
     <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: section.name }]} />

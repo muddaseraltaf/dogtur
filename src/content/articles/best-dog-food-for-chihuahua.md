@@ -74,7 +74,7 @@ Four traits drive the choice.
 
 ## Foods worth considering
 
-> **How we picked:** These are small-breed formulas from established brands that fit the needs above on paper. We have not tested them ourselves and do not rank them. Check the current ingredient panel and adequacy statement, and confirm the choice with your vet.
+> **How we picked:** These are small-breed formulas from established brands that fit the needs above on paper. We have not tested them ourselves and do not rank them. The numbers in the list at the top are not a ranking. Check the current ingredient panel and adequacy statement, and confirm the choice with your vet.
 
 **<a class="amazon-link" href="https://www.amazon.com/dp/B00IK5SPHM?tag=dogtur0f-20" target="_blank" rel="nofollow sponsored noopener">Royal Canin Breed Health Nutrition Chihuahua Adult</a>.** A breed-specific formula for purebred Chihuahuas 8 months and older, with a small kibble shaped for the breed's jaw. Royal Canin's listing says it uses digestible proteins and controlled fiber to reduce stool odor and adds omega-3 fatty acids and biotin for skin and coat. These are manufacturer claims. A natural first choice if you want kibble made for this exact mouth.
 

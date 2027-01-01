@@ -88,7 +88,7 @@ Fiber is the part of plant ingredients a dog's own enzymes can't digest. Insolub
 
 ## High fiber for anal glands and scooting
 
-This is the page's most-searched question ("best high fiber dog food for anal gland problems", "best dog food to prevent scooting"), so here is the honest version.
+Can fiber help with anal gland problems and scooting? Here is what the evidence says.
 
 **What the glands do.** Dogs have two small anal sacs beside the anus that hold a smelly fluid. Normally a firm stool presses on them and they empty a little with each bowel movement. Cornell's Riney Canine Health Center [lists](https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/anal-sac-diseases) a low-fiber diet, soft stools or chronic diarrhea, constipation and obesity among the risk factors, and says impaction (sacs that don't empty well) is one of the most common problems and can progress to inflammation, infection or abscess.
 

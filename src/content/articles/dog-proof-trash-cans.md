@@ -66,7 +66,7 @@ There's also a genuine safety dimension. Trash holds cooked bones that can splin
 
 **A locking lid is the defining feature — without one, a can is merely dog-resistant, and only until the dog figures out the pedal or the sensor.** The lock types that work: a manual slide lock (simplehuman's 50-liter semi-round has one), a pedal with a locking position, or a sensor lock like iTouchless's PetGuard that disables motion activation entirely. Beyond the lock, look for weight and a wide base so a large dog can't tip it, odor control (a tight seal plus a carbon filter) that reduces the smell broadcasting temptation, and sizing that matches your household — an overflowing can is trash on the floor no matter how good the lock is.
 
-One thing competitors underplay: clever dogs learn pedals. A step pedal with no lock is a puzzle a smart dog will eventually solve, so if your dog has already worked out one can, only a true locking mechanism — not a heavier lid — should be on your shortlist.
+Clever dogs learn pedals. A step pedal with no lock is a puzzle a smart dog will eventually solve, so if your dog has already worked out one can, only a true locking mechanism — not a heavier lid — should be on your shortlist.
 
 ## Cans worth considering
 

@@ -98,7 +98,7 @@ The debate: a Purdue study led by Dr. Larry Glickman (JAVMA 2000) associated rai
 
 ## Comfort and body support: wraps, warmth, and joints
 
-**The category competitors almost entirely miss: small, targeted supports for the specific aches aging produces.**
+**Small, targeted supports can help with the specific aches aging produces.**
 
 **Joint wraps.** [Canine Arthritis Resources and Education](https://caninearthritis.org/article/assistive-devices/) notes compression around an arthritic wrist or ankle can ease pain and reduce swelling — neoprene carpal/tarsal wraps from makers like OrthoPets, Thera-Paw, and DogLeggs (measure carefully; go custom when needed). Wraps that hold ice or heat packs against sore joints work well for icing/heating sessions — but aren't for wearing between them. CARE does *not* recommend wraps for other joints: they'd slip, rub, and restrict motion.
 
